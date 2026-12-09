@@ -124,8 +124,8 @@ Detailed slate with beats in [SEASON-1.md](SEASON-1.md) (Day 14).
 | Case | Working title | Books | Core question |
 |---|---|---|---|
 | 01 | The Cyclops Case | IX | A home invasion, a maiming, a curse: who wronged whom first? |
-| 02 | The Witch of Aiaia | X | Did Circe commit a crime, or defend her island? |
-| 03 | The Ambush at Telepylos | X | Why did eleven ships die and one escape? |
+| 02 | The Ambush at Telepylos | X | Why did eleven ships die and one escape? |
+| 03 | The Witch of Aiaia | X | Did Circe commit a crime, or defend her island? |
 | 04 | The Man Who Fell from the Roof | X, XI | Elpenor's death, and testimony from the dead |
 | 05 | The Strait | XII | The Sirens and Scylla: a choice to sacrifice six men |
 | 06 | The Cattle of the Sun | XII, I | The crime that sank the last ship |
@@ -155,5 +155,5 @@ Vertical 1080x1920; captions burned in; no property names.
 ## 14. Open items for the Owner (Day 9)
 1. Approve "The Examiner" narrator persona.
 2. Approve content limits in Section 9 (especially the maids in Case 12).
-3. Approve the 12-case slate order (Case 01 as the pilot, Case 07 as the mid-season crew case).
+3. Approve the 12-case slate order (Case 01 as the pilot, Case 07 as the mid-season crew case; Cases 02 to 06 follow the voyage in the poem's order).
 4. Approve the disclosure line wording (pending counsel).

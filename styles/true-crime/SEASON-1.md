@@ -9,8 +9,8 @@ Book numbers refer to Homer's *Odyssey* (Roman numerals). Plot facts below are f
 | # | Title (working) | Books | Hook question | Suspects or explanations | Twist | Verdict direction | Risk flags |
 |---|---|---|---|---|---|---|---|
 | 01 | **The Cyclops Case** | IX | Six men were eaten in a cave. Who broke the law first: the guests or the host? | Polyphemus (murder, violation of guest-friendship); Odysseus (trespass, eating stores, reckless taunt); the crew (wanted to take the cheeses and go; overruled) | The giant's curse predicts the rest of the poem almost exactly: lose all men, arrive late, in another's ship, trouble at home | Polyphemus guilty of murder; Odysseus guilty of the recklessness that turned an escape into a curse | Cannibalism: narrate only. Blinding: one shadowed frame, no wound |
-| 02 | **The Witch of Aiaia** | X | Twenty-two men walked into a house. None of them walked out on two legs. | Circe (drugging, transformation); Eurylochus (abandoned his men?); Odysseus (threat of force, a year's delay) | The men come back younger and taller than before | Circe's act is assault; the "trial" ends in a negotiated oath, not justice | Sexual content stated, not shown |
-| 03 | **The Ambush at Telepylos** | X | Eleven ships entered a harbor. One captain tied up outside. | The Laestrygonians; Odysseus (moored apart and did not warn?); fate after the wind-bag disaster | Odysseus's ship survives only because he alone stayed outside the harbor | The giants are the killers; the open question is foresight versus self-preservation | Mass death: wide, distant shots only |
+| 02 | **The Ambush at Telepylos** | X | Eleven ships entered a harbor. One captain tied up outside. | The Laestrygonians; Odysseus (moored apart and did not warn?); fate after the wind-bag disaster | Odysseus's ship survives only because he alone stayed outside the harbor | The giants are the killers; the open question is foresight versus self-preservation | Mass death: wide, distant shots only |
+| 03 | **The Witch of Aiaia** | X | Twenty-two men walked into a house. None of them walked out on two legs. | Circe (drugging, transformation); Eurylochus (abandoned his men?); Odysseus (threat of force, a year's delay) | The men come back younger and taller than before | Circe's act is assault; the "trial" ends in a negotiated oath, not justice | Sexual content stated, not shown |
 | 04 | **The Man Who Fell from the Roof** | X, XI | The youngest man on the crew died, and no one noticed he was gone. | Accident (wine, sleep, a roof); negligence (no headcount); the crew's haste | The first ghost to meet Odysseus in the underworld is the man they forgot | Accidental death; the crew's failure is that no one looked back | Low |
 | 05 | **The Strait** | XII | He knew six men would die. He chose not to tell them. | Scylla; Odysseus (withheld the warning); Circe (gave the advice) | Odysseus was told fighting was useless and armed himself anyway | A captain's choice to sacrifice six to save the rest, made without the crew's consent | Monster attack shown as shadow and water only |
 | 06 | **The Cattle of the Sun** | XII, I | They were starving. They were warned twice. Then the captain fell asleep. | Eurylochus (incitement); the crew (the act); Odysseus (asleep again); Helios and Zeus (the punishment) | The poem's first lines already give the verdict: the men died by their own folly | The crew is guilty as the poem says; the case asks whether starving men are fully responsible | Ritual sacrifice: described, no animal harm shown |
@@ -23,7 +23,7 @@ Book numbers refer to Homer's *Odyssey* (Roman numerals). Plot facts below are f
 
 ## Notes per case for the Researcher
 - **01:** Maron's wine (gift from a priest spared at Ismarus); the name trick ("Noman" in Butler); the rams; the prayer to Poseidon. Confirm the count of men taken (12) and eaten (6).
-- **03:** Confirm the king's name (Antiphates) and the spring where the scouts met his daughter.
+- **02:** Include the wind-bag of Aeolus (the crew opens it while Odysseus sleeps) as the setup: the storm it releases leads, by way of a refusal from Aeolus, to Telepylos. Confirm the king's name (Antiphates) and the spring where the scouts met his daughter.
 - **06:** Confirm Book I opening reference to the cattle of the Sun-god and Zeus's speech on mortals blaming gods.
 - **07:** Build the ledger from Books IX to XII: Cicones (losses per ship), Cyclops, Laestrygonians, Elpenor, Scylla, Thrinacia. Show "number not given" where the poem gives none.
 - **10:** Confirm the ambush location (the island between Ithaca and Samos) and the number of men.
@@ -33,8 +33,8 @@ Book numbers refer to Homer's *Odyssey* (Roman numerals). Plot facts below are f
 | Case | Short 1 | Short 2 | Short 3 |
 |---|---|---|---|
 | 01 | "He told a giant his name was Nobody" | "Six men in six meals" (narration only) | "The curse that wrote the rest of the story" |
-| 02 | "Why didn't the drug work on him?" | "22 men, 1 house" | "They came back younger" |
-| 03 | "The one ship that tied up outside" | "The giant's daughter at the well" | "11 ships in one afternoon" |
+| 02 | "The one ship that tied up outside" | "The giant's daughter at the well" | "11 ships in one afternoon" |
+| 03 | "Why didn't the drug work on him?" | "22 men, 1 house" | "They came back younger" |
 | 04 | "The man nobody missed" | "His one request from the dead" | "The roof, the wine, the morning" |
 | 05 | "He didn't warn them" | "Wax in their ears, ropes on him" | "Why he armed himself anyway" |
 | 06 | "Warned twice" | "The captain fell asleep (again)" | "The Sun threatened to go dark" |
