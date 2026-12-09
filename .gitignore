@@ -1,0 +1,8 @@
+episodes/*/gen/
+episodes/*/out/
+episodes/*/music.wav
+episodes/_smoke/
+__pycache__/
+.pytest_cache/
+secrets/
+.env

@@ -1,0 +1,7 @@
+shot_id,kind,duration_s,prompt,model,narration_id,text
+s01,video,5,"wide shot, cave mouth at night, sea behind, oil lamp glow, late Bronze Age Aegean, low-key lighting",kling30_std,n1,
+s02,card,2,,,,CASE 01
+s03,still,6,"oil lamp on a rough stone ledge, cheese racks in shadow, desaturated sea-green and charcoal",,n2,
+s04,video,6,"huge shadow on a cave wall, firelight, no face visible",veo31_fast_1080,,
+s05,still,6,"ship pulling away at dawn, giant silhouette on a cliff",,n3,
+s06,card,5,,,,THE CYCLOPS CASE

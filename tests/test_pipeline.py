@@ -1,0 +1,96 @@
+"""Unit tests that run without network or API keys."""
+import datetime as dt
+import shutil
+
+import pytest
+
+from pipeline import captions, config, episode, ledger, providers
+
+
+def test_ledger_log_and_totals(tmp_path):
+    p = tmp_path / "ledger.csv"
+    d = dt.date(2027, 1, 5)
+    ledger.log("fal", "video s01", 0.50, "s01e01", path=p, today=d)
+    ledger.log("fal", "video s01 retry", 0.25, "s01e01", note="discarded", path=p, today=d)
+    ledger.log("mock", "video", 9.0, "s01e01", kind="mock", path=p, today=d)
+    assert ledger.month_total("2027-01", p) == pytest.approx(0.75)
+    assert ledger.episode_total("s01e01", p) == pytest.approx(0.75)
+
+
+def test_budget_alert_and_stop(tmp_path, monkeypatch):
+    p = tmp_path / "ledger.csv"
+    monkeypatch.setattr(config, "MONTHLY_BUDGET_USD", 100.0)
+    month = dt.date.today().strftime("%Y-%m")
+    ledger.log("x", "spend", 80.0, path=p)
+    warnings = []
+    ledger.check(path=p, month=month, warn=warnings.append)
+    assert warnings and "80%" in warnings[0]
+    with pytest.raises(ledger.BudgetStop):
+        ledger.check(next_cost=25.0, path=p, month=month, warn=lambda m: None)
+    # publishing is allowed past 100%
+    ledger.check(next_cost=25.0, publishing=True, path=p, month=month, warn=lambda m: None)
+
+
+def test_episode_cap(tmp_path, monkeypatch):
+    p = tmp_path / "ledger.csv"
+    monkeypatch.setattr(config, "MONTHLY_BUDGET_USD", 10_000.0)
+    ledger.log("fal", "video", 200.0, "s01e02", path=p)
+    with pytest.raises(ledger.BudgetStop, match="150%"):
+        ledger.check("s01e02", "crime", next_cost=2.0, path=p, warn=lambda m: None)
+
+
+def _write(path, text):
+    path.write_text(text)
+    return path
+
+
+def test_read_shots_validates(tmp_path):
+    ok = _write(tmp_path / "ok.csv", "shot_id,kind,duration_s,prompt,model,narration_id,text\n"
+                "a,video,5,p,kling30_std,n1,\nb,card,2,,,,TITLE\n")
+    shots = episode.read_shots(ok)
+    assert [s.kind for s in shots] == ["video", "card"]
+    bad_kind = _write(tmp_path / "b1.csv", "shot_id,kind,duration_s,prompt,model,narration_id,text\na,gif,5,,,,\n")
+    with pytest.raises(ValueError, match="kind"):
+        episode.read_shots(bad_kind)
+    no_model = _write(tmp_path / "b2.csv", "shot_id,kind,duration_s,prompt,model,narration_id,text\na,video,5,p,,,\n")
+    with pytest.raises(ValueError, match="model"):
+        episode.read_shots(no_model)
+    dup = _write(tmp_path / "b3.csv", "shot_id,kind,duration_s,prompt,model,narration_id,text\na,card,2,,,,x\na,card,2,,,,y\n")
+    with pytest.raises(ValueError, match="duplicate"):
+        episode.read_shots(dup)
+
+
+def test_narration_rejects_em_dash(tmp_path):
+    f = _write(tmp_path / "n.csv", "seg_id,text\nn1,One — two\n")
+    with pytest.raises(ValueError, match="em dash"):
+        episode.read_narration(f)
+
+
+def test_segment_starts():
+    shots = [episode.Shot("a", "card", 2), episode.Shot("b", "still", 3, narration_id="n1"),
+             episode.Shot("c", "still", 4, narration_id="n1"), episode.Shot("d", "still", 1, narration_id="n2")]
+    assert episode.segment_starts(shots) == {"n1": 2.0, "n2": 9.0}
+
+
+def test_captions():
+    assert captions.ts(3725.5) == "01:02:05,500"
+    segs = [episode.Segment("n1", "word " * 30)]
+    srt = captions.build(segs, {"n1": 1.0}, {"n1": 12.0})
+    blocks = [b for b in srt.split("\n\n") if b.strip()]
+    assert blocks[0].startswith("1\n00:00:01,000 --> ")
+    assert all(len(line) <= 42 for b in blocks for line in b.splitlines()[2:])
+
+
+def test_live_provider_needs_key(monkeypatch):
+    monkeypatch.delenv("FAL_KEY", raising=False)
+    with pytest.raises(RuntimeError, match="FAL_KEY"):
+        providers.get("video", mock=False)
+    assert providers.get("video", mock=True).name == "mock"
+
+
+@pytest.mark.skipif(shutil.which("ffmpeg") is None, reason="ffmpeg not installed")
+def test_card_segment_renders(tmp_path):
+    from pipeline import assemble
+    from pipeline.media import duration
+    out = assemble.shot_segment(episode.Shot("t", "card", 1.0, text="CASE 01: it's 100%"), None, tmp_path / "t.mp4")
+    assert duration(out) == pytest.approx(1.0, abs=0.1)
