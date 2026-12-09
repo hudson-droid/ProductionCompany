@@ -1,13 +1,13 @@
 # PROGRESS
 
-**Last updated:** 2026-12-09 about 10:30 CT (session 2)
+**Last updated:** 2026-12-09 afternoon CT (session 2)
 
 ## Two-minute summary
 - **Done:** business plan with cost model, legal section, and style evaluation; governance (master) document; roadmap; 15 agent context files; connectors list; 35 dated daily tasks in ClickUp ([Odyssey Studio: Daily Launch Tasks](https://app.clickup.com/12612296/v/l/li/1800340000003822)).
 - **Recommendation:** launch one hub channel (working name *Polytropos*) with a **myth true-crime case file** flagship, then a scholarly documentary series in month 2. Episode 1 can be public **2027-01-05**.
 - **Economics (estimates):** about $134 per 20-minute flagship episode ($6.68 per finished minute, failed generations included); about $791/month at launch; base case reaches monetization in month 10 and first profit in month 22, peak cash need about $21,000.
 - **Your next steps** are below under "Needs a human in the loop" (13 steps, about 8.5 hours total). Start with the Mac Mini today. Days 10 to 12 (bake-off, voice, music) are not listed yet because they need the API keys from Day 3 first.
-- **Session 2 so far:** Cases 02 and 03 pass independent QC (19/20 each, v0.3); documentary Book I script passes (17/20, v0.3); Showrunner daily-run SOP and weekly review SOP written, with tested report generators; launch kit and 48-hour report template drafted; Case 04 (Elpenor) passes (19/20, v0.3); Case 05 and documentary Book II being written. Five more steps now need you (Days 25, 31, 32, 33, and three proposals added to Day 8).
+- **Session 2 so far:** Cases 02 and 03 pass independent QC (19/20 each, v0.3); documentary Book I script passes (17/20, v0.3); Showrunner daily-run SOP and weekly review SOP written, with tested report generators; launch kit and 48-hour report template drafted; Cases 04 (Elpenor) and 05 (The Strait) pass (19/20 each, v0.3); documentary Book II passes (18/20, v0.3). Six more steps now need you (Days 25, 31, 32, 33, a new Jan 13 script skim, and three proposals added to Day 8). The Mac Mini quotation task now covers all seven scripts.
 
 ## Finished
 | Item | Link |
@@ -32,6 +32,8 @@
 | Weekly finance and autonomy report generators (`python3 -m pipeline weekly`, `autonomy`), autonomy log, first autonomy review (all stages L1); 13 tests pass | [pipeline/reports.py](pipeline/reports.py), [reports/](reports/) |
 | Launch kit draft (Day 27 AI part) and 48-hour analytics template (Day 30) | [docs/launch/LAUNCH-KIT.md](docs/launch/LAUNCH-KIT.md), [reports/TEMPLATE-48h.md](reports/TEMPLATE-48h.md) |
 | Case 04 (Elpenor): script v0.3; v0.1 failed independent QC (19/20 with one S2: it claimed the poem never speaks well of Elpenor), v0.2 passed 19/20, v0.3 applies the last S3 fixes; compliance pass with conditions; Season 1 hook and Shorts for Case 04 revised | [episodes/s01e04/](episodes/s01e04/) |
+| Case 05 (The Strait): script v0.3; v0.1 failed independent QC (18/20 with one S2: it left out the crew's fear at Charybdis), v0.2 passed 19/20; compliance pass with conditions | [episodes/s01e05/](episodes/s01e05/) |
+| Documentary Book II ("Telemachus Faces the Assembly"): beat map, script v0.3; v0.1 passed 17/20, v0.2 passed 18/20; compliance pass with conditions | [episodes/d01e02/](episodes/d01e02/) |
 | Banned-name and quotation proposals P1 to P3 (for Day 8) | [sops/BANNED-NAMES-PROPOSED.md](sops/BANNED-NAMES-PROPOSED.md) |
 | Storyboard tool and styled graphic cards in the pipeline | [pipeline/storyboard.py](pipeline/storyboard.py), [pipeline/assemble.py](pipeline/assemble.py) |
 | Cost ledger template | [finance/ledger.csv](finance/ledger.csv) |
@@ -40,8 +42,7 @@
 All files: GitHub `hudson-droid/ProductionCompany`, branch `claude/exciting-noether-r36i5t`.
 
 ## Started, not finished
-- **Case 05 (The Strait):** beat map and script v0.1 being written; independent review follows.
-- **Book II (documentary):** beat map and script being drafted ahead (production waits for your Day 31 decisions).
+- **Next in the loop:** Case 06 (The Cattle of the Sun).
 - **Quotations and line ranges:** every on-screen quotation card (Cases 01 to 04, Book I) is a placeholder until the Mac Mini quotation task runs (gutenberg.org is blocked here). Line ranges are from memory until checked against Murray 1919.
 - **Cross-check of market and pricing figures across sources:** stopped mid-run in session 1, per your stop. Plan figures are single-sourced from the research files (each cited).
 
@@ -65,8 +66,9 @@ All files: GitHub `hudson-droid/ProductionCompany`, branch `claude/exciting-noet
 | 15 | Approve the documentary style bible and Book I script; decide five items incl. series title. Tagged 2026-12-09 ~10:05 CT | 30 min | [Day 31: Review the documentary series style bible and Book 1 script](https://app.clickup.com/t/1k5ct92wt7e) |
 | 16 | On the Mac Mini: create the Showrunner's daily scheduled task, sit with the first run, approve promotions. Tagged 2026-12-09 ~09:10 CT | 45 min | [Day 32: Turn on the Showrunner's daily scheduled run](https://app.clickup.com/t/1k5ct92wt7f) |
 | 17 | Read the first weekly review and approve next week's plan (report needs real data that week). Tagged 2026-12-09 ~09:10 CT | 30 min | [Day 33: Weekly review](https://app.clickup.com/t/1k5ct92wt7g) |
+| 18 | Skim Cases 04 and 05 and documentary Book II (all passed independent QC) and approve or give notes. Created and tagged 2026-12-09 afternoon CT | 40 min | [Extra (Jan 13): Skim the scripts for Cases 04 and 05 and documentary Book II](https://app.clickup.com/t/1k5ct92ww8x) |
 
-Day 8 (row 8) was updated 2026-12-09 ~10:25 CT: three new proposals (P1 Circe novel, P2 dashes in Butler quotes, P3 Pound's Canto I wording); now 35 min.
+Row 13 (quotation task) was widened 2026-12-09 to Cases 01 to 05 and Books I and II (Case 05 W3 and W4 from Murray 1919). Day 8 (row 8) was updated 2026-12-09 ~10:25 CT: three new proposals (P1 Circe novel, P2 dashes in Butler quotes, P3 Pound's Canto I wording); now 35 min.
 
 ## Decisions made on your behalf (and why)
 1. **Repository:** your repo `hudson-droid/ProductionCompany` was reachable, so everything is there (branch `claude/exciting-noether-r36i5t`, the session's assigned branch).
@@ -91,11 +93,12 @@ Day 8 (row 8) was updated 2026-12-09 ~10:25 CT: three new proposals (P1 Circe no
 20. **Added `.claude/settings.json` allowing ClickUp tools** at your request, to stop approval prompts.
 
 ## New tasks generated (and why)
-- [Extra (Dec 17): Fill verbatim Butler quotations and line references for Cases 01 to 03](https://app.clickup.com/t/1k5ct92wu1q): this cloud session cannot reach gutenberg.org, and QC and compliance both require verbatim public-domain quotations before script lock. Tagged for you (10 min to start it on the Mac Mini).
+- [Extra (Jan 13): Skim the scripts for Cases 04 and 05 and documentary Book II](https://app.clickup.com/t/1k5ct92ww8x): scripts written ahead of the launch plan need your L1 approval before production, and no existing task covered them.
+- [Extra (Dec 17): Fill verbatim Butler quotations and line references](https://app.clickup.com/t/1k5ct92wu1q) (now Cases 01 to 05 and Books I and II): this cloud session cannot reach gutenberg.org, and QC and compliance both require verbatim public-domain quotations before script lock. Tagged for you (10 min to start it on the Mac Mini).
 
 ## Work log
 - 2026-12-09: Research (4 parallel agents), governance, business plan, cost model, roadmap, agent files, connectors, ClickUp list with 35 tasks.
 - 2026-12-09: Day 5 AI part (lawyer brief, 5-firm shortlist, Gmail draft without recipient), Day 6 AI part (10 names ranked; availability checks blocked by this session's network, moved to Mac Mini), Day 8 AI part (QC rubric, banned-names list, QC and Compliance agent files linked). Days 5, 6, 8 tagged "needs a human in the loop" with Claude Code prompts.
 - 2026-12-09: Day 9 (style bible, voice guide), Day 14 (Season 1 slate), Day 13 (pipeline package, tests, mock smoke render: fixed two defects the smoke test caught, master cut short by the caption stream and loudness measured on the cut file), Day 15 (pilot beat map, script v0.1, independent QC fail, v0.2 rewrite). Days 9, 13, 14 tagged "needs a human in the loop".
 - 2026-12-09: Pilot re-scored 18/20 (pass) and fixed to v0.3; storyboard tool, styled cards, pilot packaging draft; Cases 02 and 03 written (season order corrected); new quotation task created; Day 15 tagged.
-- 2026-12-09 (session 2): Cases 02 and 03 independently reviewed (fail), revised, re-scored 19/20 (pass), v0.3; Day 25 tagged. Documentary style bible and Book I script, passed 17/20 twice, v0.3; Day 31 tagged. Days 32 and 33 AI parts (SOPs, report generators, tests); both tagged. Launch kit and 48-hour template. Proposals P1 to P3; Day 8 updated. Case 04 written, reviewed (19/20, one S2), revised to v0.2; ledger wording standardized across Cases 02 to 04.
+- 2026-12-09 (session 2): Cases 02 and 03 independently reviewed (fail), revised, re-scored 19/20 (pass), v0.3; Day 25 tagged. Documentary style bible and Book I script, passed 17/20 twice, v0.3; Day 31 tagged. Days 32 and 33 AI parts (SOPs, report generators, tests); both tagged. Launch kit and 48-hour template. Proposals P1 to P3; Day 8 updated. Case 04 written, reviewed (19/20, one S2), revised to v0.2, passed 19/20, v0.3; ledger wording standardized across Cases 02 to 04. Case 05 written, failed 18/20 (one S2), v0.2 passed 19/20, v0.3. Book II written, passed 17/20 then 18/20, v0.3; style bible Parry and Lord dates corrected. New task created for the Jan 13 skim; quotation task widened.
