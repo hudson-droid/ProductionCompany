@@ -221,3 +221,125 @@ Not applicable at script stage. Advisory for G6: the SEASON-1 Shorts title "The 
 5. Researcher: D9 (verify all ranges, using the answers above as a starting point) and D10 (W1 to W4 verbatim, glossed, dash-free).
 
 **Verdict: G1 FAIL, 19/20, one open S2 (D1).** The fix is two sentences. Re-submit v0.2 for re-score; with D1 fixed and no new S1/S2, a pass at 19 to 20 is expected (judgment). Not lockable until D9 and D10 are closed and compliance Condition 1 is met.
+
+## Re-score of v0.2 (independent reviewer, 2026-12-09)
+
+**Item reviewed:** `episodes/s01e04/script.md` v0.2 (Writer agent, 2026-12-09), its "Changes in v0.2" table, and `beat-map.md` v0.2.
+**Reviewer:** QC Inspector (independent instance; did not write v0.1, v0.2, the beat map, or the v0.1 review above). Date: 2026-12-09.
+**References:** `sops/QC-RUBRIC.md`; `styles/true-crime/STYLE-BIBLE.md`; `sops/BANNED-NAMES.md`; `sops/BANNED-NAMES-PROPOSED.md` (P1 to P3, not yet in force); the v0.1 review above and `compliance.md`; `episodes/s01e01/script.md` (v0.3), `episodes/s01e02/script.md` and `episodes/s01e03/script.md` (current versions) for cross-episode consistency only; `styles/true-crime/SEASON-1.md` (Case 04 rows).
+**Fidelity basis:** the reviewer's own knowledge of *Odyssey* Books I, II, IX, X, XI and XII. All Greek line numbers are approximate and **from memory**, to verify against Murray 1919 (original edition). Greek wording and any wording attributed to other English versions below is also **from memory** and was not checked against a text in this session. Everything marked "Judgment" is the reviewer's opinion. Script line numbers refer to v0.2.
+
+### Summary
+
+| Gate | Status | Score |
+|---|---|---|
+| G1 Script | **PASS** (0 open S1/S2) | **19 / 20** (v0.1: 19 / 20, FAIL on D1) |
+| G2 Compliance | See `compliance.md`, "Re-check of v0.2 (2026-12-09)": PASS WITH CONDITIONS | pass/fail |
+| G3 to G6 | Not applicable (no media yet) | n/a |
+
+Defects: **S1: 0. S2: 0 open** (D1 fixed). **S3 open: 5** (D9 and D10 pending research; D11 to D13 new, all short writer fixes). D2 to D8 fixed.
+Missed defects (Owner-found S1/S2 that QC missed): none recorded. For the record (not "missed defects" under the rubric, since none is Owner-found or S1/S2): D11 and the parts of D13 at lines 177, 194, 207 and 208 were already in v0.1 and the v0.1 review did not log them; D12 is wording the v0.1 compliance review endorsed (its Condition 5).
+Projection: with 19/20 here, G3 to G6 need 61/80 (about 76%) to reach 80/100.
+**Not yet lockable:** D9 (line ranges) and D10 (W1 to W4) are pending research, and compliance Condition 1 is open.
+
+### Word count and runtime
+
+Method unchanged from the v0.1 review. The reviewer's own counter reproduces the v0.1 figure (2,895) from the v0.1 file in git (commit 02d1f70) and gives the same section figures for v0.2 as the Writer's footer.
+
+| Section | v0.1 words | v0.2 words | v0.2 minutes at 150 wpm | Style bible target |
+|---|---|---|---|---|
+| Cold open | 60 | 60 | 0.4 (about 24 s) | 0:45 |
+| 1. The Scene | 441 | 441 | 2.9 | about 3 min |
+| 2. The Timeline | 526 | 527 | 3.5 | about 4 min |
+| 3. The Evidence | 544 | 579 | 3.9 | about 4 min |
+| 4. The Suspects | 552 | 554 | 3.7 | about 4 min |
+| 5. The Twist | 322 | 322 | 2.1 | about 2 min |
+| 6. The Verdict | 379 | 382 | 2.5 | about 2 min |
+| Next case | 71 | 71 | 0.5 (about 28 s) | 20 to 30 s |
+| **Total** | **2,895** | **2,936** | **19.6 min** | 2,700 to 3,600 words; 18 to 25 min |
+
+With W1 to W4 at the 40-word cap: at most about 3,096 words (20.6 min). Within target. Footer note (not a defect): the footer says "crime by word 22"; the crime sentence ends at word 12 and the consequence at word 22, as the v0.1 review recorded.
+
+### Hook check
+
+Lines 14 to 16 unchanged from v0.1: crime by word 12 (about 5 s), question complete by word 37 (about 14.8 s). **Pass**, with no margin; the G5 advisory from v0.1 stands (no pre-roll; the case stamp after the question).
+
+### Status of v0.1 defects and compliance flags
+
+| ID | Sev. | Status | Evidence in v0.2 |
+|---|---|---|---|
+| D1 | S2 | **Fixed** | 130: "the only character sketch of Elpenor the poem gives" and "the one portrait he paints". 132: "For Elpenor, the captain has no such praise. Later, among the dead, he will call him his comrade and weep for him. [XI] But the portrait comes first." This matches the poem: he calls him "my comrade" (XI ~51), weeps and pities him (XI ~55), and calls the ghost his comrade's phantom (XI ~83), all from memory. 164: "The captain's version, in Book Ten". Related absolutes scoped: 54 ("the poem's whole sketch of who he was"), 152 ("that morning"). Re-read for any remaining claim that the captain never speaks well of him: none. 56 ("the whole character reference") and 185 ("the only character reference we have") are now true as scoped, because Elpenor's own "a man of hard fortune" (236) describes his luck, not his character. 224 ("The man left unwept is wept for at last") now agrees with 132. |
+| D2 | S3 | **Fixed** | 154: "Go back to Ismarus, the raid at the start of Case 01. One detail we did not show you then. As the ships fled..." Matches S01E01 (line 40, Ismarus as the first stop; line 48, "finally escapes"; no roll call shown). 252: "even in flight". "Called out three times to each", not "by name", kept (IX ~64 to 65, from memory). |
+| D3 | S3 | **Fixed** | 201: "when Odysseus met him among the dead". No longer presupposes the open question. |
+| D4 | S3 | **Fixed** | 82: "He sprang to his feet." Scan: no "jump" or "leap" anywhere in the script (see `compliance.md`, C6). |
+| D5 | S3 | **Fixed** | 176: "on meat without end and sweet wine" (X ~468, from memory). Agrees with 34. |
+| D6 | S3 | **Fixed** | 262: "The word Elpenor uses for that mound is sema. [XI]"; 266: "A marker, Elpenor said, so that people not yet born would learn of him. The word also means a sign. In our reading, that sign includes us." The pun is now the Examiner's, labeled, not put in Elpenor's mouth. Word at XI ~75 still to verify (D9). |
+| D7 | S3 | **Fixed for Case 04** | V notes 30 and 268 match the series-standard wording now in S01E02 (lines 34, 304) and S01E03 (lines 29, 284); Writer note 287 corrected. Advisory only: S01E01's end card (line 326) keeps its origin wording ("Dead so far: 78 (77 unnamed)" plus the Antiphus note); the content agrees. |
+| D8 | S3 | **Fixed** | V 214: "sword drawn and held out over it". Matches 216 and 240. |
+| D9 | S3 | **Open, pending research** | "Verified" columns still empty. Housekeeping: beat map line 5 still says the ranges are "not from a QC review (this episode has none yet)"; this is now stale (the v0.1 review's "Writer unsure" table above gives answers from memory). |
+| D10 | S3 | **Open, pending research** | W1 to W4 still placeholders; V notes carry the full rules. |
+| C6 | Low | **Fixed** | See D4 and `compliance.md` re-check. |
+| C12 | Low | **Partly fixed** | Both SEASON-1 Shorts entries dropped and two good replacements adopted, but one replacement repeats the C12 problem (D12 below; `compliance.md` C17). `styles/true-crime/SEASON-1.md` still lists the old hook (line 14) and old Shorts (line 38). |
+
+### Fresh read: requested focus
+
+| Check | Result |
+|---|---|
+| Details the poem does not give, stated as fact | None new. Inferences carried from v0.1 and accepted there ("high enough that a man needed a long ladder", 60; "moving below", 82; "a stone pillar", 254; "whom he did not even know had died", 220) remain fair readings of the text (judgment). No invented time, duration, age, motive or witness. |
+| Interpretation labeled in words | Pass, with one gap: the two accounts in Exhibit four are compared as if independent, without saying that both come through Odysseus (D11). All other readings carry "our reading", "in our reading", "the text never says", "as far as we can find". |
+| Later-tradition material | None. No ferryman, coin, river, three-headed dog, Avernus, judges or torments; "Hades" and "Persephone" are not used in narration. Writer note 289 confirms later tradition and modern retellings of Elpenor are not referenced. |
+| Cross-episode contradictions | Case 01 Ismarus (D2) now consistent. Case 03 end state (S01E03 286 to 306: the year, the crew raise leaving, he agrees at once, that night he asks Circe, the teaser) consistent with 34 to 42. Polites (S01E03 85) consistent with 132. Circe's wand and cup (S01E03 95, 121) consistent with 62. Narrator frame consistent. One framing gap against S01E01 line 264 and S01E02 line 292 (D11). |
+| Em dashes (U+2014) | **None** in the script or beat map (byte scan; no en dashes either; both files are pure ASCII). |
+| Figures marked [Book] or [E] | Every figure in narration is cited at its first use. Four repeats in The Suspects lack a marker on their own line (D13). Ledger V notes cited ([II, IX, X], [X], [XII]). No estimates in this episode. |
+| Modern-translation wording; Pound's Canto I | None recognized (judgment, from memory). Overlaps with Canto I as the reviewer recalls it ("long ladder", "unwept, unburied", "remember me") are literal renderings of the Greek shared by Butler and Murray. Pound's distinctive phrases ("a man of no fortune", "a name to come", "Ill fate and abundant wine", "set my oar up", from memory) are absent. One cadence echo is logged as a compliance advisory, not a G1 defect (`compliance.md` C18: "a man of hard fortune", 236). |
+
+### Fidelity of changed lines
+
+| Line(s) | Claim | Verdict | Approx. Greek lines (from memory) |
+|---|---|---|---|
+| 54, 56 | The poem's whole sketch of who he was: youngest, not very brave, not steady in mind | Correct | X ~552 to 553 |
+| 82 | He sprang to his feet | Correct | X ~557 |
+| 130 | Only character sketch; the one portrait he paints | Correct | X ~552 to 555 |
+| 132 | Polites praised; later, among the dead, he calls Elpenor comrade and weeps for him | Correct | X ~224 to 225; XI ~51, ~55 |
+| 152 | Never says anyone wept for Elpenor that morning; Book Eleven: unwept | Correct | X ~566 to 568; XI ~54 |
+| 154, 252 | Ismarus: as the ships fled, called out three times to each of the dead on the plain | Correct | IX ~62 to 66 |
+| 164 | The captain's version, in Book Ten | Correct; see D11 on framing | X ~552 to 553 |
+| 176 | Meat without end and sweet wine | Correct | X ~468 |
+| 201 | When he met him among the dead, he wept, promised, kept it at the first chance | Correct | XI ~55, ~80; XII ~8 to 15 |
+| 262, 266 | Sema is Elpenor's word for the mound; a marker so those not yet born would learn of him; also a sign (labeled) | Correct to the reviewer's memory | XI ~75 to 76 |
+| V 214 | Sword drawn and held out over the pit | Correct | XI ~48 to 50, ~82 |
+
+### New defects (v0.2)
+
+- **D11 (S3), lines 20, 162 to 164 (context 32, 150).** Quote: "This case has a witness we have never had before. The victim." (20); "So the two accounts agree on what happened. In our reading, they disagree on why. The captain's version, in Book Ten, points at the man... The victim's version points at a god, and at the wine." (164). **Finding:** Elpenor's statement reaches us only as Odysseus's report at the Phaeacian feast (the whole of Book XI is his narration inside the IX ~1 to 38 frame). The script says so for W2 (150: "it is the narrator speaking, years later") and in 32 ("Our witness, as in every case so far, is Odysseus"), but not for the victim's statement. The series has set this principle: Case 01 says "Polyphemus never gets to testify, except through the words Odysseus chooses to repeat" (S01E01 line 264), and Case 02 notes "Odysseus is telling this story to strangers, after the fact" (S01E02 line 292). Presenting the two versions as independent accounts that "agree" overstates the corroboration; the near-identical wording the script itself points out (162) is what one narrator repeating himself would produce. Not a factual error about the poem (it does give Elpenor direct speech), so S3. The cold-open hook can stay. **Fix:** after 162 add: "Remember, though: like every word in this case, his statement reaches us through Odysseus, retold at the feast. [XI]" and in 164: "So the two accounts, both in Odysseus's telling, agree on what happened." (about +22 words).
+- **D12 (S3; packaging note, line 6; changes table, line 303).** Quote: "They called every name. Except his." **Finding:** (a) the poem's Ismarus rite is calling out three times to each of the dead (IX ~64 to 65, from memory); it does not say they called names, which is why the script (154) and the beat map (cross-reference table, Ismarus row: "not 'by name'") avoid the word, and the series ledger lists those dead as unnamed (77 unnamed). (b) "Except his" states as fact that a calling took place and he was skipped; the poem records no calling on Aiaia at all (154, 194: "the poem records nothing"). This repeats the C12 problem: a Short that states the case's open question as fact. Not narration, so S3 at script stage; it would be a G6 Accuracy S2 if shipped. **Fix:** replace with "At Ismarus they looked back. On Aiaia?" or "Three calls for the dead. None recorded for him." Keep "Did anyone miss him?" and "His one request from the dead".
+- **D13 (S3), lines 177, 194, 207, 208.** Quotes: "the whole crew drank on Aiaia for a year" (177); "called out three times to each of their dead" (194); "a year of wine" (207); "Opportunity: a year." (208). **Finding:** each figure is cited at first use (34 and 176 [X]; 154 [IX]) but carries no marker where it is repeated in The Suspects, while neighbouring lines do (176, 200, 209). House rule: every figure marked sourced or estimated. **Fix:** add [X] after 177 and 208 (207 can share it), and [IX] after the 194 sentence.
+
+### G1 score (20)
+
+| Criterion | Points | Reason |
+|---|---|---|
+| Hook | 4 / 4 | Unchanged: crime by word 12, open question complete by word 37 (about 15 s). |
+| Fidelity | 3 / 4 | D1 (S2) and every v0.1 fidelity S3 (D2, D3, D5, D6) fixed correctly; no new factual error found; interpretation labeled throughout. Lost a point for: the victim's statement treated as an independent account (D11); four repeated figures without markers (D13); line ranges still unverified (D9). |
+| Style | 4 / 4 | Full case-file structure; three quotation cards in The Evidence and one in the Twist; two honesty cards (58, 140); five complete suspects; verdict labeled with four counter-evidence points; one Greek term, explained; no em dashes; death told in one plain sentence, never shown. |
+| Originality | 4 / 4 | Judgment, from memory: all narration original; shared renderings are literal translations of short Greek phrases; no Pound wording. Assumes W1 to W4 filled verbatim (D10). |
+| Length and flow | 4 / 4 | 2,936 words (19.6 min) before quotations, up to about 20.6 min with cards; clear act turns; the timeline paused at the pit and resumed in the Twist; labeled verdict; teaser about 28 s. |
+| **Total** | **19 / 20** | Pass bar (at least 16/20 and zero open S1/S2): **met**. |
+
+### Style bible Section 13 checks (v0.2)
+
+| Check | Result |
+|---|---|
+| Hook within 15 s | **Pass** (about 14.8 s) |
+| At least one "What the text says / What it doesn't" card | **Pass** (58, 140) |
+| On-screen quotations verbatim Butler or Murray, cited | **Pending** (D10). SEMA card (V 264) is a gloss; word at XI ~75 to verify (D9) |
+| No face close-ups requiring lip-sync | **Pass at script level** |
+| Verdict labeled as interpretation | **Pass** (246, 248, 258) |
+
+### Fix requests (v0.3 or pre-lock edit)
+
+1. Writer: D11 (two sentences), D12 (one packaging title), D13 (four citation markers). None blocks G1.
+2. Writer or Showrunner: update beat map line 5 (stale note); ask the Showrunner to strike the old Case 04 hook and Shorts in `styles/true-crime/SEASON-1.md` (lines 14, 38) or mark them superseded, so Packaging does not pull them.
+3. Researcher: D9 (verify all ranges against Murray 1919, including sema at XI ~75 and the pillar at XII ~14) and D10 (W1 to W4 verbatim, glossed, dash-free).
+
+**Re-score verdict: G1 PASS, 19/20, zero open S1/S2.** D1 is fixed: the script no longer claims Odysseus never speaks well of Elpenor and now states that he calls him comrade and weeps for him in Book XI. Script may proceed to storyboard. Not lockable until D9 and D10 are closed and compliance Condition 1 is met; D11 to D13 recommended before lock.

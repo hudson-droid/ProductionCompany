@@ -97,3 +97,48 @@ Section 9 allows killing "narrated; aftermath implied" and forbids "visible woun
 - C8: consider a proposal P3 in `sops/BANNED-NAMES-PROPOSED.md` covering Ezra Pound's Canto I wording for Elpenor (prompts, packaging and on-screen text). Counsel to confirm the copyright position outside the US if the Owner wants certainty.
 
 **Verdict: PASS WITH CONDITIONS.** No High flags; Medium C1 escalated. Script may proceed to v0.2 and storyboard; it may not lock until Condition 1 is met.
+
+## Re-check of v0.2 (2026-12-09)
+
+**Item reviewed:** `episodes/s01e04/script.md` v0.2 and `beat-map.md` v0.2. Still no shot prompts, voice list, music records or packaging.
+**Reviewer:** Compliance Reviewer (independent instance; did not write v0.1, v0.2, or the v0.1 review above). Date: 2026-12-09.
+**Checked against:** as for v0.1, plus `sops/BANNED-NAMES-PROPOSED.md` P3 (Pound's Canto I wording; proposed, not yet in force) and `styles/true-crime/SEASON-1.md` (Case 04 rows). Not legal advice. Phrase checks against modern translations and modern retellings rely on the reviewer's memory; no licensed texts were available.
+
+### Status of v0.1 flags C6 and C12
+
+| ID | Grade | Status | Evidence |
+|---|---|---|---|
+| C6 | Low | **Fixed** | Line 82 now reads "He sprang to his feet." Case-insensitive scan of the whole script: no "jump", "leap", "chose" or similar near the roof or anywhere else. The death remains "accidental" (250) and he "forgot the ladder" (82, 250). Packaging note (line 6) now carries Condition 4 ("No Short, title or thumbnail uses the fall or suggests he chose to fall"). Condition 4 met at script level; it stays open for Shorts, captions, titles and thumbnails. |
+| C12 | Low | **Partly fixed** | Line 6 drops both SEASON-1 Shorts-bank entries ("The man nobody missed", "The roof, the wine, the morning") and adopts "Did anyone miss him?" and "His one request from the dead" (both compliant), plus no age words beyond "the youngest", no wine or cup as the selling image, no modern-retelling wording. But the third proposal, "They called every name. Except his.", states the open question as fact and misdescribes the Ismarus rite (new flag C17). Also, `styles/true-crime/SEASON-1.md` still lists the old slate hook ("no one noticed he was gone", line 14) and the old Shorts (line 38); the script note alone does not stop Packaging from using them. |
+
+### New flags (v0.2)
+
+| ID | Grade | Line(s) | Rule | Finding | Action |
+|---|---|---|---|---|---|
+| C17 | Low | 6 (packaging note); 303 | Gov 7.5; QC-RUBRIC G6 Accuracy; C12 | "They called every name. Except his." (a) The poem's Ismarus rite is calling out three times to each of the dead (IX ~64 to 65, from memory), not a calling of names; the script (154) and beat map deliberately avoid "by name", and the ledger counts those dead as unnamed. (b) "Except his" asserts that a calling took place on Aiaia and skipped him; the poem records none (script 154, 194). Same problem C12 raised about "The man nobody missed". This reviewer departs from the v0.1 review's Condition 5, which endorsed the title. QC logs it as D12 (S3). | Condition 5 amended: do not use this title. Use "At Ismarus they looked back. On Aiaia?" or "Three calls for the dead. None recorded for him." Showrunner strikes or marks superseded the old Case 04 hook and Shorts in `SEASON-1.md` lines 14 and 38. |
+| C18 | Low (advisory) | 236 | Gov 7.3; BANNED-NAMES-PROPOSED P3 (proposed) | "Heap up a mound for me on the shore of the grey sea, for a man of hard fortune, so that people not yet born will learn of him." Judgment, from memory: Pound's Canto I renders this line as "A man of no fortune, and with a name to come". The script's wording is a literal rendering of the Greek (roughly "of an unlucky man, for those to come to learn of") and does not use either banned phrase, so it is not a breach, and C8 cleared it. But "a man of hard fortune" keeps Pound's "a man of ... fortune" frame at the same point in the same speech, in the scene P3 exists to protect. | Optional, recommended: "for an unlucky man". Never use the line in a Short, card or packaging in either form. |
+
+### Fresh scan of v0.2
+
+**Banned-names scan (script and beat map, case-insensitive).** "Odysseus": 32 hits on 31 script lines (the poem's hero, allowed; never next to "film", "movie", "2026", "trailer", "cast", a studio, director or game title). "Circe": the poem's character, allowed; no reference to the 2018 novel or any adaptation (P1 not triggered). "Ulysses": script V note 160 (twice) and beat map line 79; Butler's name form in gloss instructions only, allowed (C10). "2026": header dates only, false positives. No inspiration property, modern adaptation title, modern translator, real person, or "in the style of" / "voice like" wording. No "Pound", "Canto", "no fortune", "name to come" or "Avernus".
+
+**Dashes.** No em dashes (U+2014) or en dashes in the script or beat map; both files are pure ASCII.
+
+**Modern-translation and modern-retelling wording (Conditions 2 and P3).** The v0.2 rewrites (54, 82, 130, 132, 152, 154, 164, 176, 201, 262, 266) are original (judgment, from memory). Shared renderings across the script remain literal translations of short Greek phrases, as C8 found. Pound check: "long ladder", "unwept and unburied" and "remember me" also occur in Canto I as the reviewer recalls it, but they are literal renderings common to Butler and Murray; Pound's distinctive phrases are absent. See C18 for the one cadence echo.
+
+**Content limits (Section 9).** Unchanged from v0.1 and compliant. The new V note 214 ("sword drawn and held out over it") shows no blood; Condition 3(c) (no blood in or near the pit in any frame) still governs the shot, since the narration says "over the blood" (216, 240).
+
+**Other.** Packaging note keeps "the youngest" as the only age word; no wine or cup as selling image (C5). The tone lines in C7 are unchanged. No new self-harm, sexual, animal or violence content.
+
+### Conditions status
+
+| # | Condition | Status |
+|---|---|---|
+| 1 | Witness statements W1 to W4 verbatim, glossed, no dashes; W1 and W3 end before the neck line | **Open** (before lock) |
+| 2 | No modern-translation or modern-retelling wording in v0.2 | **Met** (judgment, from memory); C18 advisory |
+| 3 | Visual limits | **Met in script V notes**; open for storyboard and prompts |
+| 4 | Self-harm: "sprang to his feet"; nothing implies he jumped or chose to die | **Met in script**; open for packaging, Shorts, captions |
+| 5 | Packaging | **Amended by C17**; open (G6) |
+| 6 to 9 | Brand check; not made for kids; disclosure; re-run G2 on later assets | Open |
+
+**Verdict: PASS WITH CONDITIONS.** No High flags. Medium C1 (witness statements and the P2 dash rule) remains escalated to the Owner. C6 fixed; C12 partly fixed, with the remainder carried as C17 (Low); C18 is advisory. Script may proceed to storyboard; it may not lock until Condition 1 is met.
