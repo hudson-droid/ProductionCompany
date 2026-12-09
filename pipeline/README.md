@@ -8,7 +8,7 @@ Turns an episode folder into a rendered master with captions, logging every gene
 | Episode tables (`shots.csv`, `narration.csv`) with validation | Done, tested |
 | Ledger and budget guards | Done, tested |
 | Mock providers (no keys, no network) | Done |
-| Assembly: shot normalization, stills push-in, text cards, concat, narration placement, music ducking, two-pass loudnorm to -14 LUFS, captions (.srt sidecar and embedded) | Done; `make smoke` passes in the cloud build session (30.0 s, -14.0 LUFS, true peak -4.6 dBTP) |
+| Assembly: shot normalization, stills push-in, styled text cards (papyrus quotations, red case stamps, plain titles), concat, narration placement, music ducking, two-pass loudnorm to -14 LUFS, captions (.srt sidecar and embedded) | Done; `make smoke` passes in the cloud build session (30.0 s, -14.0 LUFS, true peak -4.6 dBTP) |
 | QC frame extraction (4 per clip; 1 every 2 s on master) | Done |
 | Live providers: fal.ai (video, image), ElevenLabs (narration) | Written, **not yet run**: request shapes and model IDs are UNVERIFIED until keys exist (Days 3, 4) and the bake-off picks models (Day 10) |
 | Music | Mock only; real tracks come from Day 12 (`episodes/<id>/music.wav`) |
@@ -42,7 +42,7 @@ You are on Hudson Hufham's Mac Mini, helping finish Day 13 of the Odyssey Studio
 
 Repo: GitHub hudson-droid/ProductionCompany, branch claude/exciting-noether-r36i5t (clone or pull it). Read first: docs/00-GOVERNANCE.md (master; never edit without Hudson's permission, especially Sections 9 and 10), pipeline/README.md, PROGRESS.md.
 
-Already done (in a cloud session): the pipeline package, 9 passing unit tests, and a passing mock smoke render. Not done: anything on the Mac Mini, and any live API call.
+Already done (in a cloud session): the pipeline package, 11 passing unit tests, and a passing mock smoke render. Not done: anything on the Mac Mini, and any live API call.
 
 Do this:
 1. Install ffmpeg and pytest if missing (brew install ffmpeg; pip3 install pytest). Run `make test` and `make smoke`; fix anything that fails on macOS.

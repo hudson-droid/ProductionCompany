@@ -109,3 +109,11 @@ def test_storyboard_build():
     assert all("Sound" not in s["prompt"] for s in shots)
     assert all(s["duration_s"] <= storyboard.MAX_SHOT + 0.01 for s in shots if s["kind"] != "card")
     assert any(s["kind"] == "video" for s in shots)
+
+
+def test_card_styles():
+    from pipeline import assemble
+    assert assemble.card_style("CASE 01") == "stamp"
+    assert assemble.card_style("{{W1}}") == "papyrus"
+    assert assemble.card_style("A long quotation that clearly runs past sixty characters in total length here") == "papyrus"
+    assert assemble.card_style("THE CYCLOPS CASE") == "plain"

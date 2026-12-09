@@ -18,8 +18,40 @@ SCALE = (f"scale={config.WIDTH}:{config.HEIGHT}:force_original_aspect_ratio=incr
          f"crop={config.WIDTH}:{config.HEIGHT},setsar=1")
 
 
-def _esc(text: str) -> str:
-    return text.replace("\\", "\\\\").replace(":", "\\:").replace("'", "’").replace("%", "\\%")
+CARD_STYLES = {
+    # name: (background filter source, text color, font size, extra filters)
+    "papyrus": ("color=c=0xCDB98E", "0x3B2A1A", 54, "noise=alls=28:allf=u,boxblur=2:1,vignette=PI/4"),
+    "stamp": ("color=c=0x141414", "0xB3261E", 120, "noise=alls=10:allf=t"),
+    "plain": ("color=c=0x141414", "0xE8DCC0", 64, "noise=alls=6:allf=t"),
+}
+
+
+def card_style(text: str) -> str:
+    t = text.strip()
+    if t.startswith(("{{W", "\u201c", '"')) or len(t) > 60:
+        return "papyrus"
+    if t.upper().startswith(("CASE ", "OUR VERDICT", "VERDICT")):
+        return "stamp"
+    return "plain"
+
+
+def card(shot, out: Path):
+    """Render a text card in the series style; long text is wrapped and drawn from a file."""
+    import textwrap
+    text = (shot.text or shot.prompt).strip()
+    style = card_style(text)
+    bg, color, size, extra = CARD_STYLES[style]
+    width_chars = 34 if style == "papyrus" else 28
+    wrapped = "\n".join(textwrap.wrap(text, width_chars)) or " "
+    txt = out.with_suffix(".txt")
+    txt.write_text(wrapped)
+    d = shot.duration_s
+    draw = (f"drawtext=textfile='{txt}':fontcolor={color}:fontsize={size}:line_spacing=18:"
+            f"x=(w-text_w)/2:y=(h-text_h)/2")
+    vf = f"{extra},{draw},fade=in:0:6,fade=out:st={max(0.0, d - 0.25):.2f}:d=0.25"
+    run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i",
+         f"{bg}:s={config.WIDTH}x{config.HEIGHT}:d={d}:r={config.FPS}", "-vf", vf, *V_OUT, str(out)])
+    return out
 
 
 def shot_segment(shot, src, out: Path):
@@ -33,10 +65,7 @@ def shot_segment(shot, src, out: Path):
               f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s={config.WIDTH}x{config.HEIGHT}:fps={config.FPS}")
         run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-i", str(src), "-vf", vf, "-t", str(d), *V_OUT, str(out)])
     else:  # card
-        vf = (f"drawtext=text='{_esc(shot.text or shot.prompt)}':fontcolor=0xE8DCC0:fontsize=64:"
-              f"x=(w-text_w)/2:y=(h-text_h)/2,fade=in:0:6")
-        run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i",
-             f"color=c=0x141414:s={config.WIDTH}x{config.HEIGHT}:d={d}:r={config.FPS}", "-vf", vf, *V_OUT, str(out)])
+        card(shot, out)
     return out
 
 
