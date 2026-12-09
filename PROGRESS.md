@@ -37,6 +37,12 @@ All files: GitHub `hudson-droid/ProductionCompany`, branch `claude/exciting-noet
 - Working the task loop (see "Work log" below). Pilot script: v0.1 failed independent QC (14/20); v0.3 passes (18/20). On-screen quotations are placeholders until Butler's text can be fetched (gutenberg.org is blocked from this cloud session).
 - **Cross-check of market and pricing figures across sources:** the cross-check agent was stopped mid-run, so figures in the plan are single-sourced from the research files (each cited). Not restarted, per your stop. Re-run when you want it.
 
+- **Paused 2026-12-09 at your request** (new session for ClickUp permissions). Where it stopped:
+  - Day 31: documentary style bible v0.1 written ([styles/documentary/STYLE-BIBLE.md](styles/documentary/STYLE-BIBLE.md)); Book 1 script not started; ClickUp task not yet tagged.
+  - Cases 02 and 03: an independent QC/compliance review was still running at pause. If `episodes/s01e02/qc.md` and `episodes/s01e03/qc.md` exist, commit them, apply their fix requests, and re-score; if not, re-run the review.
+  - Day 25 ClickUp task not yet updated or tagged (scripts for Cases 02 and 03 exist).
+  - Next after that: Book 1 script, Day 32 Showrunner schedule SOP, Day 33 weekly review template.
+
 ## Needs a human in the loop (do in this order)
 | # | Step | Your time | ClickUp task (has the Claude Code prompt) |
 |---|---|---|---|
