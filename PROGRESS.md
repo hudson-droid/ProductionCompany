@@ -7,7 +7,7 @@
 - **Recommendation:** launch one hub channel (working name *Polytropos*) with a **myth true-crime case file** flagship, then a scholarly documentary series in month 2. Episode 1 can be public **2027-01-05**.
 - **Economics (estimates):** about $134 per 20-minute flagship episode ($6.68 per finished minute, failed generations included); about $791/month at launch; base case reaches monetization in month 10 and first profit in month 22, peak cash need about $21,000.
 - **Your next steps** are below under "Needs a human in the loop" (13 steps, about 8.5 hours total). Start with the Mac Mini today. Days 10 to 12 (bake-off, voice, music) are not listed yet because they need the API keys from Day 3 first.
-- **Session 2 so far:** Cases 02 and 03 pass independent QC (19/20 each, v0.3); documentary Book I script passes (17/20, v0.3); Showrunner daily-run SOP and weekly review SOP written, with tested report generators; launch kit and 48-hour report template drafted; Case 04 (Elpenor) v0.1 failed 19/20 on one S2, v0.2 written, independent re-score running. Five more steps now need you (Days 25, 31, 32, 33, and three proposals added to Day 8).
+- **Session 2 so far:** Cases 02 and 03 pass independent QC (19/20 each, v0.3); documentary Book I script passes (17/20, v0.3); Showrunner daily-run SOP and weekly review SOP written, with tested report generators; launch kit and 48-hour report template drafted; Case 04 (Elpenor) passes (19/20, v0.3); Case 05 and documentary Book II being written. Five more steps now need you (Days 25, 31, 32, 33, and three proposals added to Day 8).
 
 ## Finished
 | Item | Link |
@@ -31,6 +31,7 @@
 | Showrunner daily scheduled-run SOP (Day 32 AI part) and weekly review SOP (Day 33 AI part) | [sops/SHOWRUNNER-SCHEDULE.md](sops/SHOWRUNNER-SCHEDULE.md), [sops/WEEKLY-REVIEW.md](sops/WEEKLY-REVIEW.md) |
 | Weekly finance and autonomy report generators (`python3 -m pipeline weekly`, `autonomy`), autonomy log, first autonomy review (all stages L1); 13 tests pass | [pipeline/reports.py](pipeline/reports.py), [reports/](reports/) |
 | Launch kit draft (Day 27 AI part) and 48-hour analytics template (Day 30) | [docs/launch/LAUNCH-KIT.md](docs/launch/LAUNCH-KIT.md), [reports/TEMPLATE-48h.md](reports/TEMPLATE-48h.md) |
+| Case 04 (Elpenor): script v0.3; v0.1 failed independent QC (19/20 with one S2: it claimed the poem never speaks well of Elpenor), v0.2 passed 19/20, v0.3 applies the last S3 fixes; compliance pass with conditions; Season 1 hook and Shorts for Case 04 revised | [episodes/s01e04/](episodes/s01e04/) |
 | Banned-name and quotation proposals P1 to P3 (for Day 8) | [sops/BANNED-NAMES-PROPOSED.md](sops/BANNED-NAMES-PROPOSED.md) |
 | Storyboard tool and styled graphic cards in the pipeline | [pipeline/storyboard.py](pipeline/storyboard.py), [pipeline/assemble.py](pipeline/assemble.py) |
 | Cost ledger template | [finance/ledger.csv](finance/ledger.csv) |
@@ -39,7 +40,8 @@
 All files: GitHub `hudson-droid/ProductionCompany`, branch `claude/exciting-noether-r36i5t`.
 
 ## Started, not finished
-- **Case 04 (Elpenor):** [beat map and script](episodes/s01e04/) v0.1 scored 19/20 but failed on one S2 (it claimed the poem never describes Elpenor except as a drunk, while Book XI has Odysseus call him comrade and weep). v0.2 applies every fix request; independent re-score running.
+- **Case 05 (The Strait):** beat map and script v0.1 being written; independent review follows.
+- **Book II (documentary):** beat map and script being drafted ahead (production waits for your Day 31 decisions).
 - **Quotations and line ranges:** every on-screen quotation card (Cases 01 to 04, Book I) is a placeholder until the Mac Mini quotation task runs (gutenberg.org is blocked here). Line ranges are from memory until checked against Murray 1919.
 - **Cross-check of market and pricing figures across sources:** stopped mid-run in session 1, per your stop. Plan figures are single-sourced from the research files (each cited).
 
