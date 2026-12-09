@@ -1,6 +1,6 @@
 # S01E03 The Witch of Aiaia (script v0.2)
 
-**Series:** The Ithaca Files (working) | **Case:** 03 | **Target runtime:** 20 min | **Status:** script v0.2, Writer agent, 2026-12-09. Addresses QC D1 to D13; pending W1 to W3 verbatim fill, independent G1 re-score and G2 re-check. D14 (beat-map line ranges) and D15 (W1 to W3) are with the Researcher. Owner skim (Day 25).
+**Series:** The Ithaca Files (working) | **Case:** 03 | **Target runtime:** 20 min | **Status:** script v0.3 (v0.2 re-scored 19/20 pass), Writer agent, 2026-12-09. Addresses QC D1 to D13; pending W1 to W3 verbatim fill, independent G1 re-score and G2 re-check. D14 (beat-map line ranges) and D15 (W1 to W3) are with the Researcher. Owner skim (Day 25).
 **Format:** `[V: ...]` visual note; `[X]` book citation; narration is everything else. Narrator: The Examiner.
 **Content note for Storyboard:** the poem says Odysseus shares Circe's bed after her oath. The bed is named three times only: Hermes' instructions (Exhibit four), her invitation and the act (Timeline). The act is one plain sentence. Never depict (style bible Section 9; compliance Condition 3): no bed, bedroom, embrace, undressing, bathing figures, or Circe and Odysseus together in an intimate frame anywhere in this episode. Circe is always fully clothed in period wool and linen and never sexualized. No human-to-pig morphing, no stag kill, no sword contact. No visual of a figure contemplating death (compliance Condition 4).
 
@@ -126,7 +126,7 @@ She strikes him with her wand: go and lie in the sty with the others. He draws h
 
 She cries out, runs in under the blade, and clasps his knees. Hermes had always told her that a man named Odysseus would come one day, on his way home from Troy. No man has ever resisted her drugs before, she says, so this must be him. [X]
 
-That is the second prophecy so far to name Odysseus in advance. The Cyclops had one too. [IX]
+That is the second prophecy on this voyage to name Odysseus in advance. The Cyclops had one too. [IX]
 
 She asks him to put the sword away and come to her bed, so that they can trust each other. He refuses until she swears the great oath of the gods that she will plan no more harm against him. She swears it. [X] Only then, Odysseus says, does he go to her bed. [X]
 
@@ -138,7 +138,7 @@ Afterward, her four handmaids, nymphs of the springs and groves, prepare a bath 
 
 No decent man, he tells her, could eat while his companions are penned up as animals. If she wants him to eat, she must free them. [X]
 
-She drives the pigs out of the sties and rubs each one with a different drug. The bristles fall away, and they are men again, younger than before, taller, and better to look at. [X]
+She drives the pigs out of the sties and rubs each one with a second drug. The bristles fall away, and they are men again, younger than before, taller, and better to look at. [X]
 
 [V: The sty door opening onto morning light. Upright silhouettes against the light. No morphing.]
 
@@ -183,7 +183,7 @@ Aeolus: a month of feasting and a priceless gift. Kept the law, then refused a s
 The Laestrygonians: a king, a queen, a city, and a scout eaten on arrival. Broke the law.
 Circe: a beautiful house, a perfect meal, and a wand. Broke the law, and then, under a sword and an oath, became, in our reading, the best host of the voyage.
 
-Three of the four hosts have turned on their guests. So far on this voyage, in our reading, the most dangerous place to be is someone else's home.
+Of the four hosts in these cases, three have turned on their guests. In our reading, so far the most dangerous place to be is someone else's home.
 
 [V: Evidence board, four suspect cards. Red thread.]
 
@@ -216,7 +216,7 @@ Our assessment: not guilty. His caution made the rescue possible. Hold on to him
 **Suspect four: the gods.**
 Charge: running the whole thing.
 Motive: the poem does not say why Hermes helps.
-Means: a plant no mortal can dig, and a prophecy that told Circe this would happen.
+Means: a plant mortals can hardly dig, and a prophecy that told Circe this would happen.
 Opportunity: always.
 Defense: Hermes saved the men, and no one died. Whatever the gods arranged here ended in a rescue, not a funeral.
 Our assessment: Circe was told Odysseus would come. Hermes told Odysseus how to beat her. Both sides were briefed by the same god. In our reading, that looks less like a crime than a script.
@@ -271,7 +271,7 @@ Circe: guilty of drugging and holding her guests captive, a clear breach of the 
 
 Odysseus: not guilty in Circe's house. He went alone, at real risk, to save men who were already lost to him. It is the best thing he has done in three cases.
 
-Eurylochus: not guilty. He was right about the house the first time. His second warning, that she would make beasts of them all, proves wrong: they feast there for a year. Whether he is right about the Cyclops is the question Case 01 left open.
+Eurylochus: not guilty. He was right about the house the first time. His second warning, that she would make beasts of them all, proves wrong: they feast there for a year. Is he right about the Cyclops? Case 01 called staying in the cave the wrong call, but found the Cyclops guilty of the killing. Eurylochus puts both on the captain.
 
 And the gods: the case is open. When both the culprit and the rescuer have been told the ending in advance, it is hard to say anyone chose freely at all.
 
@@ -287,7 +287,7 @@ And then they stay a full year, feasting on endless meat and sweet wine. [X]
 
 [V: Seasons turning outside the polished house: leaves, rain, spring light. The ship pulled up and idle on the beach.]
 
-Once again, it is the crew, not the captain, who first say it is time to go home. They ask him, in effect, whether he has forgotten Ithaca. He agrees at once. [X]
+Once again, it is the crew, not the captain, who first say it is time to leave. They ask him, in effect, whether he has forgotten Ithaca. He agrees at once. [X]
 
 That night Odysseus kneels to Circe and asks her to keep her promise and send them home. She agrees, but first, she says, they must make another journey: to the house of the dead, to consult a prophet. [X]
 
@@ -329,3 +329,6 @@ Case 04. The Man Who Fell from the Roof.
 - **D13:** 2,582 to 2,895 narration words.
 - **D14, D15 (Researcher):** not writer fixes. Beat map updated with the missing beats and the reviewer's approximate line numbers, labeled as unverified. W1 to W3 V notes updated: verbatim Butler, 40 words max, excerpts without dashes or trimmed at the dash with an ellipsis, Latin names glossed in brackets outside the quote.
 - **Compliance:** Condition 3 and 4 limits written into the content note and V notes (no bed or bathing visuals, Circe clothed and not sexualized, no morphing, no stag kill, no sword contact, empty room for the despair line). Bed now named three times; "sat on the bed and wept" became "sat and wept". QC's optional polish taken: "the invitation" became "the bargain".
+
+## Changes in v0.3 (2026-12-09)
+Applies the v0.2 re-score S3 requests D16 to D19 in `qc.md` (host count scoped, Case 01 verdict restated, second drug, moly wording, prophecy scope, crew asks to leave). No other changes.

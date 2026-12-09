@@ -59,3 +59,66 @@ No High flags. Four Medium flags escalate to the Owner (C1 to C4). The script ma
 - C2: "business of men" wording may track a modern translation via the cited lecture; reword (cheap fix).
 - C3: series title "The Odyssey, Book by Book" versus the 2026 film; approve the Section 2 allowance and consider "Homer's Odyssey, Book by Book".
 - C4: standing ruling that bibliographic citations of real scholars and their book titles in descriptions are a permitted use under Gov 7.5, with the safeguards in Condition 4.
+
+## Re-check of v0.2 (2026-12-09)
+
+**Item reviewed:** `episodes/d01e01/script.md` v0.2 (commit 47c5703), every changed or added line (diffed against v0.1, commit 3c720c8), the V notes, the "Description sources" block and the "Changes in v0.2" table; `beat-map.md` (unchanged).
+**Reviewer:** Compliance Reviewer, independent instance (did not write the script or the v0.1 review). Date: 2026-12-09.
+**Sources reachable this session:** Project Gutenberg eBook #1727 (confirmed: *The Odyssey*, translator Samuel Butler) and the Perseus Digital Library text of A. T. Murray's *Odyssey* (1919, as stated on its title page there) and *Iliad* (1924). Phrase checks against modern translations still rely on the reviewer's memory, since no licensed text was available; where memory is uncertain this section says so. This is not legal advice.
+
+### Verdict: **PASS WITH CONDITIONS** (unchanged)
+
+No High flags. Open Medium flags escalated to the Owner: C1, C3, C4 (carried over) and new **C13**. C2 is closed as raised and replaced by C13. The script may proceed to storyboard; it may not lock until Conditions 1 to 4 are met. QC G1 is separate (`qc.md` re-score: PASS, 17/20).
+
+### Status of C1 to C12
+
+| ID | Grade | Status | Note |
+|---|---|---|---|
+| C1 | Medium | **Open (progress)** | Cards still unfilled. Gutenberg #1727 is now reachable and verified as Butler. Confirmed: Butler opens "Tell me, O Muse,"; Butler's Zeus speech uses "Mercury" (now in the line 38 note); Butler's Telemachus sentence contains a dash, plus a footnote marker, immediately before "for it is I who am master here". Candidate excerpts below. |
+| C2 | Medium | **Closed as raised; see C13** | "the business of men" removed from lines 146 and 156. The replacement wording raises a smaller question of the same kind. |
+| C3 | Medium | **Open (Owner)** | Script header now "Homer's Odyssey, Book by Book (working... Owner to confirm)". Still needed: the Owner's ruling on the BANNED-NAMES Section 2 allowance and on the series title. Not yet propagated: `beat-map.md` line 3 and the style bible's working title still read "The Odyssey, Book by Book" (internal documents, not packaging; update when the Owner rules). The header's quoted old title and its "2026-12-09" date are scan false positives (a history note and a date, not packaging). |
+| C4 | Medium | **Open (Owner/counsel)** | Description sources unchanged. Condition 4 safeguards still apply. |
+| C5 | Low | **Resolved** | Line 44 card is verbatim Butler, "Tell me, O Muse...", cited "Butler (1900), Book I". Verified against Gutenberg #1727. |
+| C6 | Low | **Reduced** | "learned their minds" (old line 46) was cut with the proem trim. Lines 82, 86 and 114 unchanged; still Low, optional rewording as before. See C14 for one new literal phrase. |
+| C7 | Low | Unchanged | Re-run at casting and shot prompts. |
+| C8 | Low | **Resolved in the script** | Line 44 V note now "card styled as an opening page". Residual: the "Changes in v0.2" table (line 235) quotes the removed phrase "in the style of"; the table must not be copied into Storyboard prompts. |
+| C9 | Low | Unchanged, re-checked | New violent content is narration only: Athena's "think how to kill these men, by cunning or in the open" and Orestes' fame (line 92). The new V note at line 150 shows torches, a door and a bolt, no figures. Within the content limits; Condition 5 stands. |
+| C10 | Low | Unchanged, re-checked | New V note (150): "No faces". Compliant. |
+| C11 | Low | Unchanged | Draft AI line unchanged; Conditions 6 and 7. |
+| C12 | Low | Unchanged | Case 09 pointer unchanged. |
+
+### New flags
+
+| ID | Grade | Line(s) | Rule | Finding | Action |
+|---|---|---|---|---|---|
+| C13 | **Medium** | 146, 156 | Gov 7.1, 7.3 | v0.2 reads "talking in public is for men to see to, and for him above all, since the power in this house is his" (146) and "war is for men to see to" (156). Neither public-domain translation uses these words: Murray 1919 has "but speech shall be for men, for all, but most of all for me; since mine is the authority in the house" (verified); Butler has "for speech is man's matter, and mine above all others... for it is I who am master here" (verified); Murray's *Iliad* VI has "but war shall be for men" (verified). From memory, not verified, the passage as quoted in the Mary Beard lecture cited in this episode's description ends with words very close to "for mine is the power in this household", and the verb "see to" may come from a modern translation of one or both passages. The words are the literal sense of the Greek and short, so the real risk is small. The reviewer is unsure, so per `agents/compliance/CONTEXT.md` this is graded Medium and escalated; the fix costs one sentence. | Condition 2 (updated). Reword from Murray (public domain): line 146 "...because speech is for men, all of them, and for him most of all, since the authority in this house is his."; line 156 "There Hector says that war is for men." (QC D16.) |
+| C14 | Low | 154 | Gov 7.1, 7.3 | "wrapped in a sheep's fleece... planning the journey the goddess showed him". Murray 1919 has "wrapped in a fleece of wool, he pondered in his mind upon the journey which Athena had shewn him" (verified), so the sentence follows public-domain Murray closely. The reviewer cannot rule out that a modern translation also uses "sheep's fleece" here; it is the literal Greek and not distinctive. | None required. Optional: Butler's "covered with a woollen fleece". |
+
+All other new lines were checked for wording that tracks a translation: "bite their lips at his boldness", "master of his own house", "by cunning or in the open", "the fame Orestes won", "She nursed him as a baby", "the worth of twenty oxen", "folds his tunic, hangs it on a peg". Each follows the literal Greek and, where close to a translation, is close to Murray 1919 or Butler 1900, which are public domain. No line was recognized as copied from a modern copyrighted translation.
+
+### Candidate verbatim card text (for the Researcher; Condition 1)
+
+Copied from Gutenberg #1727 Book I. They are candidates only: the Researcher confirms each word against the file, records the location in the beat map, and fills the cards. The source file uses typographic apostrophes and quotation marks; keep them as in the file.
+
+- `{{Q1}}` (beat map: proem, I ~6 to 9), 35 words: "...do what he might he could not save his men, for they perished through their own sheer folly in eating the cattle of the Sun-god Hyperion; so the god prevented them from ever reaching home." (The sentence in Butler begins "but do what he might"; the leading ellipsis marks the cut.)
+- `{{Q2}}` (Zeus, I ~32 to 34), 19 words: "See now, how men lay blame upon us gods for what is after all nothing but their own folly." No Roman names. Note: Butler compresses the Greek and omits "beyond what is ordained", which the narration at line 126 supplies from the Greek (Murray: "beyond that which is ordained"); acceptable.
+- `{{Q3}}` (Telemachus, I ~356 to 359), 32 words: "Go, then, within the house and busy yourself with your daily duties, your loom, your distaff, and the ordering of your servants; for speech is man's matter, and mine above all others..." The ellipsis replaces the dash and the clause after it; Butler's footnote marker after "others" is an editorial mark, not text, and is left out. This satisfies the house dash rule without an Owner ruling. No Roman names in this excerpt (the longer speech has Jove, Ulysses and "Danaans").
+
+### Banned-names scan (v0.2, script and beat map, case-insensitive)
+
+Hits: "Odyssey" (title line 1, header line 3, line 12, description line 212, Changes table line 234; all refer to the poem; the header's "2026" is a date, false positive, C3); "Ulysses" (line 38, Butler's name form for Odysseus, not the 1954 film; allowed as neutral factual reference); "in the style of" (line 235, Changes table quoting the removed phrase, false positive, C8). No hits for any translator name, any Section 1 property, presenter or studio, "voice like", or any film, cast, trailer or game reference.
+
+### Conditions, status after v0.2
+
+1. Quotation cards: **open**; source now reachable, candidates above; the `{{Q3}}` dash is handled by the ellipsis.
+2. Reword lines 146 and 150 (now 146 and 156): **partly met**; "business of men" removed; complete when C13 is reworded as above.
+3. Owner rules on titles: **open** (C3).
+4. Owner or counsel rules on source citations: **open** (C4).
+5. to 8. Before publish: not yet applicable; unchanged.
+
+### Escalations to the Owner (Medium), updated
+
+- C1: quotation text pending; now unblocked (Gutenberg reachable).
+- C3: series title; approve the Section 2 allowance and "Homer's Odyssey, Book by Book".
+- C4: standing ruling on bibliographic citations of real scholars.
+- C13 (new): replacement wording at lines 146 and 156 may still echo the cited lecture's quotation or a modern translation; one-line fix from Murray 1919.

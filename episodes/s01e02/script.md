@@ -1,6 +1,6 @@
 # S01E02 The Ambush at Telepylos (script v0.2)
 
-**Series:** The Ithaca Files (working) | **Case:** 02 | **Target runtime:** 20 min | **Status:** draft v0.2, Writer agent, 2026-12-09. Addresses QC D1 to D16; pending W1 to W3 verbatim fill, independent G1 re-score and G2 re-check. Also applies compliance Conditions 3 and 4 in the V notes and updates the W1 to W3 guidance per Condition 1. Beat map updated for D17 (reviewer line numbers, unverified). Owner skim (Day 25).
+**Series:** The Ithaca Files (working) | **Case:** 02 | **Target runtime:** 20 min | **Status:** draft v0.3 (v0.2 re-scored 19/20 pass), Writer agent, 2026-12-09. Addresses QC D1 to D16; pending W1 to W3 verbatim fill, independent G1 re-score and G2 re-check. Also applies compliance Conditions 3 and 4 in the V notes and updates the W1 to W3 guidance per Condition 1. Beat map updated for D17 (reviewer line numbers, unverified). Owner skim (Day 25).
 **Format:** `[V: ...]` visual note; `[X]` book citation; `[E: ...]` estimate note; narration is everything else. Narrator: The Examiner.
 
 ---
@@ -35,7 +35,7 @@ Almost everything in this file comes from one stretch of his account, Book Ten o
 
 When we left him, he had escaped the Cyclops with twelve ships and a curse on his head. He had shouted his real name, and a blind giant had asked his father, the god of the sea, to make sure Odysseus came home late, alone, and in misery. [IX]
 
-This case is about the day that curse began to look like a prophecy. Whether it caused anything, the text never says. But by the end of this case, eleven of those twelve ships will be gone.
+This case is about the day that curse began to look like a prophecy. The poem says the sea god heard that prayer. Whether he had a hand in this case, the text never says. But by the end of this case, eleven of those twelve ships will be gone.
 
 [V: A floating island on a calm sea, its shore ringed by a wall of bronze glinting in low sun.]
 
@@ -91,7 +91,7 @@ This time, Aeolus throws him out. A man so plainly hated by the gods, he says, h
 
 Notice the shift. In Case 01, the host broke the law of guests. Here, a host keeps it perfectly the first time, and then refuses outright the second, on the grounds that the gods have turned against this guest. Remember that judgment. It will matter.
 
-[V: Timeline graphic: "Storm back to Aeolia (time not given)", then "+6 days", then "Day 7: Telepylos".]
+[V: Timeline graphic: "Storm back to Aeolia (time not given)", then "6 days rowing", then "7th day of rowing: Telepylos".]
 
 **Six days.** No wind now. The men row, and the rowing wears them down. [X]
 
@@ -151,9 +151,9 @@ In fairness to the captain, the poem twice says he shared out the spoils equally
 
 And here is the gap. Nothing in the poem says their captain ever told them what was in it. Their guess suggests he did not.
 
-Odysseus gives his own verdict, twice. Even before the voyage begins, he tells his listeners they were lost through their own folly. He says it again when the men are back at the oars. [X] He never says whose.
+Odysseus gives his own verdict, twice. Even before the voyage begins, he tells his listeners: we were lost through our own folly. We, he says. He counts himself in. He says it again when the men are back at the oars. [X] He never says which of them he means.
 
-[V: WHAT THE TEXT SAYS / WHAT IT DOESN'T. Left: Odysseus says, twice, that they were lost through their own folly. Right: He never says whose. (Paraphrase card in our own words, no quotation marks. If the Researcher confirms Butler 1900's wording at X ~27 and ~79, the left column may quote Butler verbatim with the citation "Butler (1900), Book X", same rules as W1 to W3.)]
+[V: WHAT THE TEXT SAYS / WHAT IT DOESN'T. Left: Odysseus says, twice, that we were lost through our own folly. Right: He counts himself in. He never says which of them he means. (Paraphrase card in our own words, no quotation marks. If the Researcher confirms Butler 1900's wording at X ~27 and ~79, the left column may quote Butler verbatim with the citation "Butler (1900), Book X", same rules as W1 to W3.)]
 
 **Exhibit two: the scouts.** Near the city they meet a young woman drawing water at a spring. She is the daughter of the king. She is strong, the poem says. She points them to her father's house. [X]
 
@@ -238,15 +238,15 @@ Motive: fear. He believes the gods hate this man.
 Means: his control of the winds.
 Opportunity: they came to his door and asked.
 Defense: he had already given them everything, and they threw it away.
-Our assessment: a host who kept the guest law perfectly once, and was not obliged to keep it twice. Not guilty, in our reading. Case 01 already showed us, in Odysseus's own account, Zeus refusing his offering. But this is the first time anyone tells Odysseus to his face that the gods hate him. [X]
+Our assessment: a host who kept the guest law perfectly once, and was not obliged to keep it twice. Not guilty, in our reading. Case 01 already showed us, in Odysseus's own account, Zeus refusing his offering. But in his story, this is the first time anyone tells Odysseus to his face that the gods hate him. [IX] [X]
 
 **Suspect four: Odysseus.**
 Charge: failing to warn the other ships.
 Motive: unknown. That is the problem.
 Means: he was the commander of the fleet.
 Opportunity: the other ships moored inside, and he went his own way. The poem never says who chose. Then he climbed a lookout before anything happened.
-Defense: he saw no danger inland, only smoke. Mooring outside may have been ordinary caution. And on the voyage home, he says he kept the sheet so they would arrive sooner, not because he distrusted anyone.
-His record: twice in two cases, he has made a decision on his own and kept the reasons from his men: in the cave, and at this mooring. The text never says he told his crew what was in the bag. And this case begins with the one thing a captain at the sheet cannot afford: he fell asleep. At Aeolus's door, he blames his crew, and sleep. When he sums up the voyage, he speaks of their own folly, and never says whose. [X] It will not be the last time the poem puts a disaster beside a sleeping Odysseus. [XII]
+Defense: he saw no danger inland, only smoke. Mooring outside may have been ordinary caution. And on the voyage home, he says he kept the sheet so they would arrive sooner. He gives no other reason.
+His record: twice in two cases, he has made a decision on his own and kept the reasons from his men: in the cave, and at this mooring. The text never says he told his crew what was in the bag. And this case begins with the one thing a captain at the sheet cannot afford: he fell asleep. At Aeolus's door, he blames his crew, and sleep. Twice in his account he blames our own folly, his word, and never says whose. [X] It will not be the last time the poem puts a disaster beside a sleeping Odysseus. [XII]
 Our assessment: this is the hard one, and it is the subject of our twist.
 
 ## 5. THE TWIST
@@ -345,3 +345,6 @@ Case 03. The Witch of Aiaia.
 | D18 | Not filled (Researcher). W1 to W3 V notes now carry compliance Condition 1 guidance: verbatim Butler 1900, 40 words max, marked ellipses, no dashes on screen, Butler name forms glossed, W3 the least graphic sentence and never "like fish". |
 | Compliance C3, C4 | No visual of the Aeolus family or couples; the despair line is covered by the storm and a covered head, no figure at the rail, not for Shorts, titles or thumbnails. |
 | Compliance Condition 3 | Attack V notes: distant silhouettes only, empty doorway, no bodies, no blood; nothing violent in the first 30 s. |
+
+## Changes in v0.3 (2026-12-09)
+Applies the v0.2 re-score S3 requests D19 to D23 in `qc.md` (curse hedge, timeline labels, first-person "our own folly", scoped "first time", sheet motive). No other changes.

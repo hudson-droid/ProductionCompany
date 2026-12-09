@@ -164,3 +164,131 @@ Other checks: no em dashes in script or beat map (pass); The Reader uses "we" an
 5. Researcher: fill `{{Q1}}` to `{{Q3}}` verbatim (D12), add the missing beat-map rows and verify all line ranges against Murray 1919 (D14).
 
 Re-submit for a short G1 re-check after v0.2 and after the cards are filled.
+
+## Re-score of v0.2 (2026-12-09)
+
+**Item reviewed:** `episodes/d01e01/script.md` v0.2 (commit 47c5703), diffed word by word against v0.1 (commit 3c720c8); `beat-map.md` (unchanged in that commit).
+**Reviewer:** QC Inspector, independent instance (did not write v0.1, v0.2 or the beat map, and did not write the v0.1 review above). Date: 2026-12-09.
+**Fidelity basis, new this round:** both public-domain texts were reachable from this session today. (a) Project Gutenberg eBook #1727, confirmed as *The Odyssey*, translator Samuel Butler. (b) The Perseus Digital Library text of A. T. Murray's *Odyssey* (title page as given there: Harvard University Press / Heinemann, 1919) and Murray's *Iliad* (1924), English with Greek line markers every five lines. Where this section says **verified**, the claim was read against those texts; line numbers taken from the Perseus markers are accurate to about two lines, because the English does not break exactly at the Greek lines. Anything marked "from memory" was not checked against a source.
+**Script line numbers below refer to v0.2.**
+
+### Summary
+
+| Gate | Status | Score |
+|---|---|---|
+| G1 Script | **PASS** (0 S1, 0 S2 open) | **17 / 20** |
+| G2 Compliance | See `compliance.md`, re-check of v0.2 (PASS WITH CONDITIONS) | pass/fail |
+
+Open defects: **S1: 0. S2: 0. S3: 7** (D2 residue, D12, D13, D14, and new D15, D16, D17). Fixed: D1, D3, D4, D5, D7, D8, D9, D10. D6 and D11 are partly fixed; what remains of them is logged as D15 and D16 so it is counted once.
+
+### Status of D1 to D14
+
+| ID | Status | Evidence in v0.2 |
+|---|---|---|
+| D1 | **Fixed** | Line 72 "come to the house every day to feast while they wait"; line 182 "who come back every day"; line 154 "At nightfall the suitors go home". Verified: Murray I ~421 to 424, Butler "went home to bed each in his own abode". |
+| D2 | **Partly fixed** | Line 16 now "his mother's suitors"; title line 1 "A House Full of Suitors" (G6 decides). Not fixed: line 192, Section 5, still says "a house full of strangers". Same issue as v0.1 (the suitors are named nobles of Ithaca and the islands; the one stranger in the house is Athena). Fix: "a house full of his mother's suitors" or "a house full of uninvited guests". |
+| D3 | **Fixed** | Line 44 V note "Tell me, O Muse...", cited "Butler (1900), Book I". Verified: Butler (Gutenberg #1727) opens "Tell me, O Muse, of that ingenious hero"; Murray 1919 also opens "Tell me, O Muse,". |
+| D4 | **Fixed** | Line 46 "a goddess of song (in Greek myth, a daughter of Memory)". General mythological knowledge, correct. The parenthesis must be read as a light aside in the VO. |
+| D5 | **Fixed** | Line 34 gloss now labeled "Most readers take that to mean..."; line 66 names Ogygia. Verified: Murray I ~50 "where is the navel of the sea"; Butler renders the same words "in the very middle of the sea", which supports the reading given; Ogygia at Murray I ~85. |
+| D6 | **Partly fixed** | Lines 152 and 154 add an in-order account of I ~365 to 444 and introduce Eurycleia. Every claim verified (table below). But the coda sits inside Section 3, between passage three and its reading. See new D15. |
+| D7 | **Fixed** | Line 92 "think how to kill these men, by cunning or in the open... Remember, the guest says, the fame Orestes won"; line 94 ties it to Zeus's story. Verified: Murray I ~293 to 300 ("how thou mayest slay the wooers in thy halls whether by guile or openly"; "what fame the goodly Orestes won"), in that order, with "no longer of such an age" between them, as the script has it. |
+| D8 | **Fixed** | Line 176 "Later in the poem, as we will see in Book IX, Zeus himself is called the guardian of strangers and suppliants." Note, from memory and not verified this round: the idea also appears earlier (strangers and beggars "are from Zeus", VI ~207 to 208); "as we will see in Book IX" is still true, so no change needed. |
+| D9 | **Fixed** | Line 194 "When this book began". |
+| D10 | **Fixed** | Line 202 "takes his father's seat". Verified: Murray II ~14 "he sat down in his father's seat, and the elders gave place"; II ~26 to 27, no assembly since Odysseus left. |
+| D11 | **Partly fixed** | "the business of men" is gone from lines 146 and 156. The replacement wording raises a new, smaller wording question. See new D16 and compliance C13. |
+| D12 | **Pending research** | Line 38 now adds "Mercury for Hermes". Cards still unfilled. Two facts are now settled from Gutenberg #1727: Butler's Zeus speech does bring in "Mercury" (twice), so the name note is right; and Butler's Telemachus sentence for `{{Q3}}` does contain a dash (and a footnote marker) right before "for it is I who am master here". The card must stop before the dash with a marked ellipsis, or the Owner must rule that verbatim quotations are exempt from the house dash rule. Candidate verbatim excerpts for the Researcher are in `compliance.md` (re-check, C1). |
+| D13 | **Partly fixed** | Duplicate proem removed (line 46 now one sentence plus a pointer to the close reading). Section balance not improved: Section 2 is 873 words (5.8 min) against about 5; Section 4 is 362 words (2.4 min) against about 3 (the optional addition was not made); and Section 3 has grown to 685 words (4.6 min, about 5.1 min with the cards) against about 4, because of the coda. |
+| D14 | **Pending research** | `beat-map.md` was not changed. Still missing rows for "ten years at war, and nearly ten more" (line 36), "does not overstay" (line 168), and the Book II teaser (line 202). Progress this round: the beat map's ranges for beats 1 to 15, 29 to 31 and 33 to 40 match the Murray 1919 line markers on Perseus to within about two lines, including all five coda beats (36: I 365 to 382; 37: 383 to 398; 38: 399 to 420; 39: 421 to 442; 40: 443 to 444). The Researcher still records the Butler location for each card and verifies the rest. Also: the beat map header (line 3) still carries the old series title (see D17). |
+
+### New defects (v0.2)
+
+- **D15 (S3), lines 150 to 158, structure and flow.** The 165-word end-of-book coda (lines 152 and 154, with the V note at 150) is placed inside Section 3, after Penelope goes upstairs (148) and before "How should we read this? The lines closely echo another poem..." (156). Three effects. (a) The reading of passage three no longer follows the passage: after Antinous, Eurymachus, Eurycleia and the sheep's fleece, "this" and "The lines" in line 156 have lost their referent, and a viewer has to reach back about a minute to Telemachus's words to his mother. (b) Style bible Section 4 gives Section 3 "2 to 3 short public-domain passages on screen, each followed by what the Greek word or image does", and gives "what happens, in order" to Section 2. A plot recap of the end of the book now sits in the middle of the close reading, and Section 2 still stops at Athena's departure (line 100). (c) Section 3 runs about 5.1 min with the cards against about 4 (D13). The coda's content is correct and in order. This does not break the episode's structure badly enough to be an S2: every section is still present, and in order, and a viewer can follow. **Fix (Writer chooses):** minimum, move lines 150 to 154 to after line 158, so the reading follows the passage at once and the coda closes Section 3 as a bridge ("The rest of the day, in order." already works as an opener); better, tell the Penelope scene in two sentences at the end of Section 2, follow it with the coda there, keep passage three in Section 3 as card plus reading, and fund the roughly 150 words by trimming Section 2 elsewhere (D13). Optional either way: line 194 in Section 5 repeats three coda beats about a minute later; it can be cut to "By nightfall he has found his voice." or similar.
+- **D16 (S3; compliance C13, Medium), lines 146 and 156, wording.** The v0.2 rewording (which follows the v0.1 fix request) reads "talking in public is for men to see to, and for him above all, since the power in this house is his" and "war is for men to see to". Two points. (a) Originality: neither public-domain translation uses "power" here (Murray 1919: "since mine is the authority in the house"; Butler: "for it is I who am master here"). From memory, not verified, the passage as quoted in the Mary Beard lecture cited in the description ends with words very close to "for mine is the power in this household", and "see to" may be the verb of at least one modern translation of both passages. The phrases are the literal sense of the Greek and short, so the risk is small, but it is the same risk C2 was raised for, and the fix is cheap. (b) Fidelity: "talking in public" glosses the Greek word for speech (*mythos*) in a way that leans toward the reading the script later attributes to "some modern critics" (line 158). The plain rendering keeps the two readings balanced, as the style bible asks. **Fix:** follow Murray, which is public domain: line 146 "...because speech is for men, all of them, and for him most of all, since the authority in this house is his."; line 156 "There Hector says that war is for men." Verified Murray: *Od.* I ~358 to 359 "but speech shall be for men, for all, but most of all for me; since mine is the authority in the house"; *Il.* VI ~492 to 493 "but war shall be for men, for all, but most of all for me".
+- **D17 (S3), paperwork.** (a) The "Changes in v0.2" table calls the coda "140-word"; it is 165 words (96 + 69). (b) `beat-map.md` line 3 still shows the old series title "The Odyssey, Book by Book" (compliance C3). (c) The "Changes" table quotes the removed phrase "in the style of" (line 235), which trips the automated scan; harmless in the script file, but the table must not travel into Storyboard prompts. **Fix:** correct the count, update the beat map header, strip the Changes table from anything handed to Storyboard.
+
+**Optional note (not a defect):** line 152 "One of their leaders, Antinous". Book I names him but does not call him a leader; from memory, Book IV (~629, not verified) calls Antinous and Eurymachus the leaders of the suitors. As a plain identifier this is acceptable; "One of them, Antinous" avoids the question entirely.
+
+### Fidelity check of new and changed lines
+
+| Line | Claim | Verdict | Source checked |
+|---|---|---|---|
+| 16 | His mother's suitors eat his family's food | Correct | Murray I ~245 to 251 |
+| 34 | "Navel of the sea"; most readers take it as the middle of the open sea | Correct; reading labeled | Murray I ~50; Butler "in the very middle of the sea" |
+| 38 | Butler uses Ulysses, Jove, Minerva, Mercury | Correct (Book I also has Neptune and "son of Saturn"; they matter only if a card includes them) | Gutenberg #1727 |
+| 44 | Butler opens "Tell me, O Muse" | Correct | Gutenberg #1727 |
+| 46 | The Muse asked to tell of an unnamed man who could not save his crew | Correct | Murray I ~1 to 9 |
+| 66 | Hermes to Calypso on Ogygia | Correct | Murray I ~84 to 87 |
+| 72 | Suitors come every day to feast | Correct | Murray I ~421 to 424 (they go home at night) |
+| 92 | Then plan how to kill them, by cunning or openly; no longer a child; the fame Orestes won | Correct, in the poem's order | Murray I ~293 to 300 |
+| 94 | Zeus's story handed to the son as a model | Interpretation, fair; Athena holds up Orestes explicitly | Murray I ~298 to 302 |
+| 146 | Singers not to blame; go to your loom; speech for men, him most; the power (authority) is his | Correct content; wording see D16 | Murray I ~346 to 359 |
+| 152 | Feast quietly; assembly at dawn to tell them in public to leave | Correct | Murray I ~368 to 374 |
+| 152 | They bite their lips at his boldness | Correct | Murray I ~381 to 382 |
+| 152 | Antinous: may Zeus never make him king; Telemachus: he will be master of his own house | Correct | Murray I ~383 to 398 |
+| 152 | Eurymachus asks about the visitor; "a guest-friend of my father's", Mentes; knew it was a goddess | Correct | Murray I ~405 to 420 ("a friend of my father's house from Taphos") |
+| 154 | Suitors go home at nightfall | Correct | Murray I ~421 to 424 |
+| 154 | Eurycleia lights him with torches; nursed him; Laertes bought her for twenty oxen | Correct | Murray I ~427 to 435 |
+| 154 | Folds his tunic, hangs it on a peg, bolts the door | Correct | Murray I ~437 to 442 |
+| 154 | All night in a sheep's fleece, planning the journey the goddess showed him | Correct | Murray I ~443 to 444 |
+| 150 (V) | Silver handle; strap drawing the bolt | Correct; "wooden stair" is invented visual detail (his room is "high", I ~426), acceptable | Murray I ~425 to 442 |
+| 156 | Echo of Hector to Andromache, war there, speech here | Correct; wording see D16 | Murray *Il.* VI ~490 to 493 |
+| 176 | Zeus as guardian of strangers and suppliants, Book IX | Correct as flagged (from memory, IX ~270 to 271) | not checked this round |
+| 182 | Suitors come back every day | Correct | as line 72 |
+| 194 | "When this book began" | Correct | n/a |
+| 202 | Takes his father's seat; first assembly since Odysseus left | Correct | Murray II ~14, ~26 to 27 |
+
+No new factual error was found in the changed lines. No scholar, date or statistic was added.
+
+### Word count and runtime (v0.2)
+
+Method as in the v0.1 review: narration from COLD OPEN to the end of NEXT BOOK; excluded `[V: ...]` notes, all bracket citations, headings, `---`, header, footer, `{{Q1}}` to `{{Q3}}`, and the "Description sources" and "Changes in v0.2" tables. Two tokenizers (whitespace / word regex).
+
+| Section | v0.1 | v0.2 (whitespace / regex) | Minutes at 150 wpm | Style bible target |
+|---|---|---|---|---|
+| Cold open | 56 | 58 / 58 | 0.4 | 0:00 to 0:40 |
+| Title | 0 | 0 | (10 s ident) | 0:40 to 0:50 |
+| 1. Where we are | 170 | 181 / 181 | 1.2 | about 1 min |
+| 2. The book in brief | 876 | 873 / 874 | 5.8 | about 5 min |
+| 3. Close reading | 507 | 685 / 686 | 4.6 (about 5.1 with cards) | about 4 min |
+| 4. Behind the poem | 360 | 362 / 366 | 2.4 | about 3 min |
+| 5. Why it lasts | 212 | 211 / 211 | 1.4 | about 1.5 min |
+| Next book | 62 | 61 / 62 | 0.4 | 20 s |
+| **Total** | **2,243** | **2,431 / 2,438** | **16.2 min** | 12 to 18 min |
+
+The Writer's footer count (2,431, and every per-section figure) matches this count exactly. With the candidate Butler excerpts in `compliance.md` (35 + 19 + 32 = 86 words) the total is about 2,517 words, 16.8 min; at the 40-word cap per card, about 2,551 words, 17.0 min; plus the 10 s ident and image holds. Inside the range, but with about a minute of headroom left: do not add narration in v0.3 without cutting the same amount (the D15 "better" option is word-neutral only if Section 2 is trimmed).
+
+**Hook check:** unchanged; the question is words 1 to 11, about 4.4 s. Pass.
+
+### G1 score (20)
+
+| Criterion | Points | Reason |
+|---|---|---|
+| Hook | 4 / 4 | Unchanged and strong; question complete by about 4 s. |
+| Fidelity | 3 / 4 | Clear improvement: every v0.1 plot error except one is fixed, and every new or changed claim was verified against Murray 1919 and Butler 1900, not memory. One point still withheld: "a house full of strangers" survives at line 192 (D2); "talking in public" narrows the Greek toward one labeled reading (D16b); three claims still have no beat-map row (D14). |
+| Style | 3 / 4 | D8 fixed; voice, "we", named uncertainty and attributed readings all intact. Lost a point for D15 (plot coda inside the close reading, passage three no longer followed directly by its reading) and D13 (Section 2 and Section 3 both over target, Section 4 under). |
+| Originality | 3 / 4 | D3 fixed and verified verbatim. "The business of men" removed. Lost a point for D16 / C13: the replacement "the power in this house is his" and "for men to see to" may track the passage as quoted in the cited lecture or a modern translation (from memory, unverified); one-line fix from Murray. All other new lines are original paraphrase or follow Murray or Butler, which are public domain. |
+| Length and flow | 4 / 4 | 2,431 words, 16.2 min (about 16.8 to 17.0 with cards), inside 12 to 18. Section turns otherwise clear; ends on one plainly stated idea and a teaser to Case 09. The D15 flow break is scored once, under Style. |
+| **Total** | **17 / 20** | Pass bar met (at least 16/20, zero open S1/S2). |
+
+The score is unchanged from v0.1: the fixes landed, but D15 and D16 are new. If v0.3 applies D2, D15 (minimum option) and D16, the expected G1 is 19/20, with D14 the last open item.
+
+### Style bible Section 10 checks (v0.2)
+
+| Check | Result |
+|---|---|
+| Question within 15 s | Pass (about 4.4 s). |
+| No verdict language; readings attributed | Pass. Line 158 unchanged ("many readers", "some modern critics", "the poem does not settle the question"); see D16b for one gloss that leans. |
+| Every scholarly claim attributed or labeled | Pass. No new scholarly claim; line 34 gloss labeled "most readers". |
+| Book order; later-book material flagged | Pass. D8 fixed (line 176). Coda events are told in the poem's order. Optional note on "one of their leaders" above. |
+
+Other checks: no em dashes in the script (pass); new V note at 150 has no faces (pass); quotation card citations present on all three cards and on the opening card (pass, pending text); flagship pointer to Case 09 unchanged (pass).
+
+### Fix requests for Writer (v0.3), in priority order
+
+1. D16: lines 146 and 156 reworded from Murray as given above (also clears compliance C13 and Condition 2).
+2. D15: move lines 150 to 154 after line 158 (minimum), or restructure per the "better" option with a Section 2 trim.
+3. D2: line 192 "a house full of strangers".
+4. D17: coda word count in the Changes table; beat map header title.
+5. Researcher: fill `{{Q1}}` to `{{Q3}}` from Gutenberg #1727 (now reachable; candidates in `compliance.md`), handle the `{{Q3}}` dash (D12), add the missing beat-map rows and finish the line-range check (D14).
+
+Re-submit for a short G1 re-check after v0.3 and after the cards are filled.

@@ -174,3 +174,161 @@ Not applicable at script stage (no media, prompts, mix, render or packaging exis
 6. Researcher: D14 (Antiphus, series-wide), D17 (line ranges and beats), D18 (W1 to W3 verbatim).
 
 Re-submit for G1 re-score and G2 re-check after v0.2.
+
+## Re-score of v0.2 (2026-12-09)
+
+**Item reviewed:** `episodes/s01e02/script.md` v0.2 (Writer agent, 2026-12-09) and `beat-map.md` v0.2. Compared line by line with v0.1 (commit 59ade92) to find every new or changed line.
+**Reviewer:** QC Inspector (independent instance; did not write the script, the beat map or the v0.1 review). Date: 2026-12-09.
+**References:** Governance Sections 7 to 9; `sops/QC-RUBRIC.md`; `sops/BANNED-NAMES.md`; `styles/true-crime/STYLE-BIBLE.md`; the v0.1 review above; `episodes/s01e01/script.md` (cross-episode consistency only).
+**Fidelity basis:** the reviewer's own knowledge of *Odyssey* Books X, IX, II, XII (and I, V where noted). All line numbers are approximate Greek line numbers **from memory**; the Researcher must verify them against Murray 1919. Everything marked "Judgment" is the reviewer's opinion, not a sourced fact.
+
+### Summary
+
+| Gate | Status | Score |
+|---|---|---|
+| G1 Script | **PASS** (0 x S1, 0 x S2 open; at least 16/20) | **19 / 20** (v0.1: 15) |
+| G2 Compliance | See `compliance.md`, "Re-check of v0.2" (PASS WITH CONDITIONS) | pass/fail |
+| G3 to G6 | Not applicable (no media yet) | n/a |
+
+Defects: both S2s (D1, D2) are fixed. Of D3 to D16, all are fixed. D17 is partly fixed (beats added; line ranges still unverified) and D18 is pending research. **New: 5 x S3 (D19 to D23)**, all small precision items in new or changed lines; none blocks. Missed defects (Owner-found S1/S2 that QC missed): none recorded yet.
+Projection: with 19/20 here, G3 to G6 need 61/80 (76.3%) to reach 80/100.
+Script lock still waits on D18 (W1 to W3 verbatim fill) and compliance Condition 1. The Originality score assumes W1 to W3 are filled verbatim from Butler 1900 or Murray 1919; if not, this score is void.
+
+Overall judgment: a thorough revision. Every fix request was applied, most in the exact wording asked for, and the fixes add honest hedges ("as far as the poem tells us", "the poem never says who chose") rather than new claims. The new defects share one pattern: an absolute word ("never", "first", "their") a little stronger than the text allows. Worth a habit check by the Writer, since this is the same family as the v0.1 S2s, though much milder.
+
+### Word count and runtime
+
+Method identical to the v0.1 review: narration from COLD OPEN to the end of NEXT CASE; excluded `[V: ...]` notes (including nested brackets), `[X]`-style citations, `[E: ...]` notes, headings, `---`, the header, the footer and change table, and `{{W1}}` to `{{W3}}`. Spoken bold labels counted. The same script reproduces the v0.1 count of 2,599 exactly. Whitespace split gives 2,892 for v0.2; a `\b[\w']+\b` regex gives 2,898 (hyphenated words such as "ox-hide" split). The Writer's footer (2,892; by section identical) matches.
+
+| Section | v0.1 words | v0.2 words | Minutes at 150 wpm | Style bible target | Result |
+|---|---|---|---|---|---|
+| Cold open | 52 | 58 | 0.4 (23 s) | 0:45 | OK |
+| 1. The Scene | 292 | 428 | 2.9 | about 3 min | OK |
+| 2. The Timeline | 556 | 560 | 3.7 | about 4 min | OK |
+| 3. The Evidence | 496 | 599 | 4.0 | about 4 min | OK |
+| 4. The Suspects | 354 | 542 | 3.6 | about 4 min | OK |
+| 5. The Twist | 418 | 290 | 1.9 | about 2 min | OK |
+| 6. The Verdict | 366 | 350 | 2.3 | about 2 min | OK |
+| Next case | 65 | 65 | 0.4 (26 s) | 20 to 30 s | OK |
+| **Total** | **2,599** | **2,892** | **19.3 min** | 2,700 to 3,600 words; 18 to 25 min | **OK** |
+
+With W1 to W3 at the 40-word cap (up to 120 words) the total is at most about 3,012 words, about 20.1 min, plus title card, holds and the W2 re-show. Inside the target range with room to spare.
+
+### Hook check (first 40 words)
+
+| Element | Words | Approx. time at 150 wpm | Result |
+|---|---|---|---|
+| Attack named ("Giants attacked from the cliffs.") | ends word 19 | about 8 s | Pass |
+| Harm ("Only his ship escaped.") | ends word 23 | about 9 s | Pass |
+| Question ("Was that luck, good seamanship, or did he know something he never told his men?") | words 24 to 38 | ends about 15 s | Pass |
+
+**Result: PASS.** "By nightfall" is gone; the cold-open V note now labels the evening light as a mood choice and keeps pre-roll under about 1 s (G5 advisory carried forward).
+
+### G1 score (20)
+
+| Criterion | Points | Reason |
+|---|---|---|
+| Hook | 4 / 4 | Attack named by word 19, question complete by word 38 (about 15 s); no unsupported detail (D4 fixed). |
+| Fidelity | 3 / 4 | Both S2s fixed accurately: the sheet motive is now the poem's (speed), the guarding of the bag is gone, the crew's suspicion is grounded in their speech, and equal-shares counter-evidence is added (D1); the "first time" claim is narrowed and Case 01's rejected offering acknowledged (D2). D3 to D14 fixed. Lost one point for four small precision slips in new lines: D19 (curse "never says" too broad), D21 ("their own folly" for the poem's "our own folly"), D22 ("first time" unscoped, citation), D23 (defense adds "not because he distrusted anyone"). Beat-map ranges counted as pending research, not deducted, as in v0.1. |
+| Style | 4 / 4 | Section balance now matches style bible 4.1 within about 0.4 min per section; The Evidence carries W1, W3 and the W2 re-show (D15 fixed); six honesty cards; interpretations labeled ("in our reading", "our reading is"); one Greek term (*xenia*), explained, consistent with Case 01's card; persona and plural POV; no em or en dashes in script or beat map (checked by code point); violence told, not shown. D20 (timeline graphic label) is a small clarity item, not enough to cost a point. |
+| Originality | 4 / 4 | Judgment, from memory: every new line reads as original paraphrase. Shared renderings in new lines ("our own folly", "hated by the gods", "head covered", "reach home sooner") are literal renderings of the Greek common to public-domain Butler and Murray, used in reported speech, not quoted. Assumes W1 to W3 are filled verbatim per compliance Condition 1. |
+| Length and flow | 4 / 4 | 2,892 words, 19.3 min, inside 2,700 to 3,600; clear act turns; labeled verdict with counter-evidence; 26 s next-case hook (D16 fixed). |
+| **Total** | **19 / 20** | **Pass rule met: at least 16/20 and zero open S1/S2.** |
+
+### Defect status (D1 to D18)
+
+| ID | Sev. | Status | Evidence in v0.2 (line) | New error introduced? |
+|---|---|---|---|---|
+| D1 | S2 | **Fixed** | 58: "He gives it to no one else, he says, so they will reach home sooner" (matches X ~31 to 33). 70: crew sees gifts, a bag "stowed in the hold", "as far as the poem tells us, no one has told them what is in it" (X ~34 to 45). 146: "Our reading is that the pattern ... was real to them." 148, 232, 298: equal shares (IX ~41 to 42, ~548 to 551, correct). 150 and 249: honesty card and Suspect four item on the untold contents. V note 52: bag "bound in the hold". "Guard", "does not trust", "out of his sight" all removed. | One small overstatement in Suspect four's defense (D23). "Hold" for an open Homeric ship is a loose rendering of "hollow ship" (X ~23); judgment: acceptable, no defect. |
+| D2 | S2 | **Fixed** | 241: "Case 01 already showed us, in Odysseus's own account, Zeus refusing his offering. But this is the first time anyone tells Odysseus to his face that the gods hate him." Consistent with Case 01 script line 294 and with line 300 here. Judgment, from memory: in story order no one says this to his face before Aeolus (X ~72 to 75); Polyphemus's words (IX ~517 to 535) are a taunt and a prayer, not this. | Unscoped "first time" and a single [X] citation for a Book IX fact (D22). |
+| D3 | S3 | **Fixed** | 96, 98: "Six days." "The seventh day." (X ~80 to 81). V note 94: "Storm back to Aeolia (time not given)". | The graphic's "Day 7: Telepylos" follows "Day 10" on the same running timeline (D20). |
+| D4 | S3 | **Fixed** | 12: attack named by word 19; "By nightfall" removed. V notes 10, 206, 254: mood light, labeled. | None. |
+| D5 | S3 | **Fixed** | 38: "the day that curse began to look like a prophecy." 272: "looks as if it is coming true ... if it is". Causation no longer stated as fact. | The replacement "Whether it caused anything, the text never says" is broader than the text allows (D19). |
+| D6 | S3 | **Fixed** | 86: "He blames two things: his crew, and sleep." (X ~68 to 69, correct). 154, 156: "own folly" twice (X ~27, ~79); carried into 249. | Reported as "their own folly"; the Greek is first person plural, "our own" (D21). |
+| D7 | S3 | **Fixed** | 158: "She is strong, the poem says." (X ~105 to 106). V note 160 drops "tall". | None. |
+| D8 | S3 | **Fixed** | 122: "no ploughed land and no sign of people at work" (X ~98). 126: "In our reading, for Odysseus a land without ploughing is a land without law." | None. |
+| D9 | S3 | **Fixed** | 122: "Only after mooring does he climb"; 266: mooring precedes the lookout; 247 in the right order. | None. |
+| D10 | S3 | **Fixed** | 176: "went in himself with twelve men, and stayed against the wishes of his crew" (IX ~224 to 230). | None. |
+| D11 | S3 | **Fixed** | 249: "kept the reasons from his men"; consistent with 260. | None. (Judgment: "kept the reasons from his men" in the cave is an inference from silence, as with the bag; acceptable inside "His record".) |
+| D12 | S3 | **Fixed** | 247: "the other ships moored inside, and he went his own way. The poem never says who chose." Twist claim removed. | None. |
+| D13 | S3 | **Fixed** | 208: about forty-five on the surviving ship, "something like five hundred" [E], derivation noted; 304, 306 consistent. Arithmetic checks: 11 x 45 is about 500. | None. Advisory for the Researcher: the poem gives 22 only for Eurylochus's band (X ~208 to 209); the other band's size is implied equal, not stated. The [E] note's "two companies of 22" should say so. |
+| D14 | S3 | **Fixed** | 34, 304: "Carried forward: 78 (77 unnamed; one, Antiphus, named in Book II)". Matches Case 01 ledger (s01e01 script line 326) and II ~17 to 20. | None. |
+| D15 | S3 | **Fixed** | Section minutes 2.9 / 3.7 / 4.0 / 3.6 / 1.9 / 2.3 against targets 3 / 4 / 4 / 4 / 2 / 2. W1 (138) and W3 (186) in The Evidence, W2 re-shown at 198. | None. |
+| D16 | S3 | **Fixed** | 2,892 words (19.3 min). | None. |
+| D17 | S3 | **Partly fixed; remainder pending research** | Beat map rebuilt: 28 beats and 13 cross-references, including every item the v0.1 review listed; ranges are labeled "approx., from reviewer memory, verify against Murray 1919"; "Verified" column empty. Spot check from memory: all ranges plausible; "city of Lamus" (X ~81) correct. | No. Researcher still verifies every range. |
+| D18 | S3 | **Pending research** | W1 to W3 unfilled. V notes 116, 140, 188 and the beat map now carry Condition 1 guidance (verbatim, 40 words, marked ellipses, no on-screen dash, name gloss, W3 never "like fish"). | No. |
+
+### Fidelity check of new or changed lines (reviewer's knowledge, from memory)
+
+| Line | Claim | Verdict | Approx. Greek lines |
+|---|---|---|---|
+| 12 | Eleven ships in, one outside, giants attack from the cliffs, only his ship escapes | Correct | X ~91 to 132 |
+| 18 | The bag of winds turned the fleet back from its own shore | Correct | X ~46 to 55 |
+| 30 | Frame: Odysseus narrating at a feast, now cited [IX] | Correct | IX ~1 to 38 |
+| 38 | "Whether it caused anything, the text never says" | Too broad (D19): the god heard the prayer (IX ~536); Zeus says Poseidon keeps him wandering because of the Cyclops (I ~68 to 75) | IX ~536; I ~68 to 75 |
+| 44 | News of Troy and of the Greek ships; he tells it all in order | Correct | X ~14 to 16 |
+| 46 | Guest law called *xenia*, met in Case 01 | Correct; consistent with Case 01 (s01e01 lines 178 to 180) | n/a |
+| 50 | Aeolus binds the bag inside the ship himself | Correct | X ~23 to 24 |
+| 58 | Kept the sheet, gave it to no one, to reach home sooner | Correct | X ~31 to 33 |
+| 64 | Asleep, worn out after nine days at the sheet | Correct | X ~31 to 32 |
+| 70 | Crew: captain honored and given gifts everywhere; bag in the ship; they guess gold and silver; they come home from the same road empty-handed | Correct in substance; "no one has told them" is properly hedged | X ~34 to 45 |
+| 82 | Weighed throwing himself into the sea or enduring; endured; lay in the ship with head covered | Correct | X ~49 to 54 |
+| 84 | Goes to the hall with a herald and one companion; family at dinner; sits at the doorway; asks again | Correct | X ~59 to 69 |
+| 86 | Blames his crew and sleep | Correct | X ~68 to 69 |
+| 96, 98 | No wind; rowing wears them down; six days; Telepylos on the seventh | Correct (the poem says they went "night and day"; omission fine) | X ~77 to 81 |
+| 102 | Herdsmen calling to each other; two wages for a sleepless man ("at dusk" removed) | Correct | X ~82 to 86 |
+| 122 | After mooring, the lookout; no ploughed land, no people at work, only smoke | Correct | X ~97 to 99 |
+| 142 | The crew's complaint is about a captain honored everywhere | Correct in substance (interpretive framing, mild) | X ~38 to 42 |
+| 144 | Maron's gifts; cave entered hoping for more; "a heavy bag" | Correct; "heavy" is a small addition, acceptable | IX ~196 to 205, ~228 to 229 |
+| 148 | Spoils shared equally twice: Ismarus and the flocks | Correct | IX ~41 to 42, ~548 to 551 |
+| 152 | Nothing says he told them what was in the bag | Correct (inference labeled: "suggests") | X ~34 to 45 |
+| 154, 156, 249 | Lost through "their own folly", twice; "never says whose" | Twice is correct; person is wrong (D21): "we were lost through **our** own folly" (X ~27); "through **our** folly" (X ~79) | X ~27, ~79 |
+| 158 | Daughter is strong | Correct | X ~105 to 106 |
+| 176, 178 | Cave comparison; visitors "as far as the text shows" broke nothing | Correct | IX ~224 to 230 |
+| 190 | Spear the men like fish ("in the water" removed) | Correct | X ~124 |
+| 200 to 204 | Sword, cable cut, row; his ship clears the cliffs; none of the others | Correct | X ~126 to 132 |
+| 208 | About forty-five on the surviving ship; about 500 dead [E] | Labeled estimate; arithmetic sound (see D13 advisory) | X ~203 to 209; IX ~60 |
+| 224 | Not provoked "by anything the text records"; one scout killed | Correct | X ~100 to 117 |
+| 241 | Case 01 showed Zeus refusing his offering; Aeolus first to say to his face the gods hate him | Correct in story order; scope and citation (D22) | IX ~553 to 555; X ~72 to 75; cf. V ~339 to 340 |
+| 247 | Others moored inside, he went his own way, poem never says who chose; lookout after | Correct | X ~91 to 99 |
+| 248 | "not because he distrusted anyone" | Not in the text (D23); the poem gives a motive, it does not deny another | X ~32 to 33 |
+| 249 | A disaster beside a sleeping Odysseus later | Correct (Thrinacia) | XII ~338 to 373 |
+| 256 | "The question the poem never answers" | Correct | X ~95 to 96 |
+| 260 | In Case 01 he explained the cave, the wine, sparing the sleeping giant | Correct | IX ~213 to 215, ~228 to 229, ~299 to 305 |
+| 266 | Moored apart before seeing anything; then the lookout | Correct order | X ~95 to 99 |
+| 272 | Curse asked that he lose all his men; "looks as if it is coming true" | Correct; hedged | IX ~534 |
+| 292 | The ship sails on, men grieving and glad to be alive | Correct (better than v0.1) | X ~133 to 134 |
+| 296 | Herdsmen and short nights sent readers looking north | Correct as a reading ("for centuries" removed) | n/a |
+
+No error changes a character or a book. No new S1 or S2.
+
+### New defects (D19 to D23)
+
+Format: ID, severity, line(s), quote, finding, fix request.
+
+- **D19 (S3), line 38.** Quote: "Whether it caused anything, the text never says." **Finding:** broader than the text allows. From memory, the poem says the sea god heard the prayer (IX ~536), and in Book I Zeus says Poseidon keeps Odysseus wandering because of the Cyclops (I ~68 to 75). What the text never does is tie *this case's* disasters to the curse. Introduced by the D5 fix. **Fix:** "The poem says the sea god heard that prayer. Whether he had a hand in this case, the text never says."
+- **D20 (S3), V note 94 (timeline graphic).** Quote: "+6 days", then "Day 7: Telepylos". **Finding:** the same running graphic has already shown "Day 1" to "Day 10" (V notes 56, 68), so "Day 7" after "Day 10" reads as an error on screen. Introduced by the D3 fix (which followed the v0.1 review's own wording). **Fix:** "6 days rowing", then "7th day of rowing: Telepylos". Narration (96, 98) needs no change.
+- **D21 (S3), lines 154, 156 (card), 249.** Quotes: "he tells his listeners they were lost through their own folly"; card "Odysseus says, twice, that they were lost through their own folly. ... He never says whose."; "he speaks of their own folly, and never says whose." **Finding:** from memory, both statements are first person plural: "we were lost through our own folly" (X ~27) and "through our folly" (X ~79). Reported speech turns "our" into "their", which most listeners will hear as "the crew's", and "He never says whose" then hides the most useful fact: he counts himself in. That matters for Suspect four. Also, "When he sums up the voyage" (249) is not quite right; both remarks come during the account, not as a summary. **Fix:** 154: "Even before the voyage begins, he tells his listeners: we were lost through our own folly. We, he says. He counts himself in. He says it again when the men are back at the oars. [X] He never says which of them he means." Card (still a paraphrase card, no quotation marks): Left: "Odysseus says, twice, that we were lost through our own folly." Right: "He counts himself in. He never says which of them he means." 249: "Twice in his account he blames our own folly, his word, and never says whose." Researcher: confirm the person in Murray 1919 at X ~27 and ~79.
+- **D22 (S3), line 241.** Quote: "But this is the first time anyone tells Odysseus to his face that the gods hate him. [X]" **Finding:** judgment: true in story order. But in the poem's order, Ino says to his face that Poseidon is furious with him (V ~339 to 340), and Case 08 covers Book V, so an unscoped "first time" may clash later. Also the sentence before cites a Book IX fact (IX ~553 to 555) under [X] only. **Fix:** "... But in his story, this is the first time anyone tells Odysseus to his face that the gods hate him. [IX] [X]"
+- **D23 (S3), line 248.** Quote: "he says he kept the sheet so they would arrive sooner, not because he distrusted anyone." **Finding:** the poem gives the motive (X ~32 to 33); it does not deny distrust, and he does not say "not because he distrusted anyone". Read quickly, the sentence puts words in his mouth. Introduced by the D1 fix. **Fix:** "And on the voyage home, he says he kept the sheet so they would arrive sooner. He gives no other reason."
+
+Advisories (not defects): beat map row 28 and the [E] note at line 208 say "two companies of 22"; the poem states 22 only for Eurylochus's band (X ~208 to 209), so say "implied equal". The v0.2 change table says "No Greek word added", but *xenia* is new in v0.2 (line 46); it is explained, consistent with Case 01 and within the limit of 2, so no defect.
+
+### Style bible Section 13 checks (v0.2)
+
+| Check | Result |
+|---|---|
+| Hook: crime and question within 15 s | **Pass.** Attack by word 19, question by word 38 |
+| At least one "What the text says / What it doesn't" card | **Pass.** Six (150, 156, 174, 210, 258, 290) |
+| On-screen quotations verbatim Butler or Murray, cited | **Pending** (D18). Card 156 is a paraphrase card, correctly marked as such and without quotation marks |
+| No face close-ups requiring lip-sync | **Pass at script level.** Re-check at G3 |
+| Verdict labeled as interpretation | **Pass.** 276, 278, 302; counter-evidence at 292 |
+
+### Fix requests for Writer (v0.3, optional before lock; none blocks)
+
+1. D21: "our" folly, not "their" folly (lines 154, 156, 249).
+2. D19, D22, D23: narrow the three absolute claims (lines 38, 241, 248).
+3. D20: relabel the Telepylos timeline step.
+4. Researcher: D17 (verify all ranges against Murray 1919; add the "implied equal" note to row 28), D18 (W1 to W3 verbatim), and confirm the person ("our") at X ~27 and ~79.
+
+**Verdict: G1 PASS, 19/20 (v0.2). Open S1: 0. Open S2: 0. Open S3: 7 (D17 and D18 pending research; D19 to D23 new). Script lock waits on D18 and compliance Condition 1.**

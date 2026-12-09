@@ -1,6 +1,6 @@
 # D01E01 Odyssey Book 1: beat map
 
-**Series:** The Odyssey, Book by Book (working) | **Episode:** Book I | **Style bible:** [../../styles/documentary/STYLE-BIBLE.md](../../styles/documentary/STYLE-BIBLE.md)
+**Series:** Homer's Odyssey, Book by Book (working) | **Episode:** Book I | **Style bible:** [../../styles/documentary/STYLE-BIBLE.md](../../styles/documentary/STYLE-BIBLE.md)
 
 Source: Homer, *Odyssey* Book I. Line ranges are **approximate Greek line numbers given from the Writer agent's memory [E]**. The Researcher must verify each against Murray 1919 (original edition, which prints the Greek with line numbers) and record the matching Butler 1900 passage (Project Gutenberg #1727; prose, no line numbers). The build session cannot reach gutenberg.org; that check is routed to the Mac Mini task "Extra: Fill verbatim Butler quotations" (ClickUp 1k5ct92wu1q).
 

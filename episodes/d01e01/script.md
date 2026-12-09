@@ -1,6 +1,6 @@
-# D01E01 Odyssey Book 1: A House Full of Suitors (script v0.2)
+# D01E01 Odyssey Book 1: A House Full of Suitors (script v0.3)
 
-**Series:** Homer's Odyssey, Book by Book (working; was "The Odyssey, Book by Book", changed per compliance C3, Owner to confirm) | **Episode:** Book I | **Target runtime:** 15 min (style bible range 12 to 18) | **Status:** draft v0.2, Writer agent (documentary instance), 2026-12-09. v0.1 passed independent G1 (17/20) and G2 (pass with conditions); v0.2 applies QC fix requests D1 to D11 and D13. Pending: quotation cards {{Q1}} to {{Q3}} filled verbatim by the Researcher on the Mac Mini (D12), beat-map rows (D14), G2 re-check of new lines, Owner read (Day 31).
+**Series:** Homer's Odyssey, Book by Book (working; was "The Odyssey, Book by Book", changed per compliance C3, Owner to confirm) | **Episode:** Book I | **Target runtime:** 15 min (style bible range 12 to 18) | **Status:** draft v0.3 (v0.2 re-check: 17/20 pass; v0.3 applies re-check D15 to D17 and compliance C13), Writer agent (documentary instance), 2026-12-09. v0.1 passed independent G1 (17/20) and G2 (pass with conditions); v0.2 applies QC fix requests D1 to D11 and D13. Pending: quotation cards {{Q1}} to {{Q3}} filled verbatim by the Researcher on the Mac Mini (D12), beat-map rows (D14), G2 re-check of new lines, Owner read (Day 31).
 **Format:** `[V: ...]` visual note for Storyboard; `[I]` book citation (line ranges in `beat-map.md`); narration is everything else. Narrator: The Reader.
 
 ---
@@ -143,19 +143,20 @@ Telemachus answers her in front of the whole hall.
 
 [V: Penelope's figure turning on the stairs, seen from far below; the hall in warm shadow.]
 
-He tells her that singers are not to blame for their songs. Then he tells her to go back to her room, to her loom and her spinning, because talking in public is for men to see to, and for him above all, since the power in this house is his. [I]
+He tells her that singers are not to blame for their songs. Then he tells her to go back to her room, to her loom and her spinning, because speech is for men, all of them, and for him most of all, since the authority in this house is his. [I]
 
 And she goes. The poem says she was amazed, and took her son's words to heart, and wept for her husband until Athena sent sleep. [I]
+
+
+How should we read this? The lines closely echo another poem, the *Iliad*, where the hero Hector sends his wife Andromache back to her work. There Hector says that war is for men. Here Telemachus says the same of speech. [I; *Iliad* VI]
+
+Many readers take the scene as the first sign that Telemachus is becoming the man of the house, which is exactly what Athena came to bring about. Some modern critics read it very differently: as one of the oldest written scenes of a woman being told that her voice does not belong in public. The poem does not settle the question for us. What it does show is that this is the first time Telemachus has spoken with real authority, and the first person he uses it on is his mother.
 
 [V: Night. Torches carried up a wooden stair. A door with a silver handle; a leather strap drawing a bolt. No faces.]
 
 The rest of the day, in order. Telemachus tells the suitors to feast quietly tonight and come to an assembly at dawn, where he will tell them in public to leave. They bite their lips at his boldness. [I] One of their leaders, Antinous, says he hopes Zeus never makes this boy king of Ithaca. Telemachus answers that he will at least be master of his own house. [I] Another, Eurymachus, asks who the visitor was. A guest-friend of my father's, Telemachus says, named Mentes. In his heart, the poem tells us, he knew it was a goddess. [I]
 
 At nightfall the suitors go home. An old servant, Eurycleia, lights his way to bed with torches. She nursed him as a baby; his grandfather Laertes bought her, long ago, for the worth of twenty oxen. She folds his tunic, hangs it on a peg, and bolts the door behind her. [I] And all night, wrapped in a sheep's fleece, Telemachus lies awake, planning the journey the goddess showed him. [I]
-
-How should we read this? The lines closely echo another poem, the *Iliad*, where the hero Hector sends his wife Andromache back to her work. There Hector says that war is for men to see to. Here Telemachus says the same of speech. [I; *Iliad* VI]
-
-Many readers take the scene as the first sign that Telemachus is becoming the man of the house, which is exactly what Athena came to bring about. Some modern critics read it very differently: as one of the oldest written scenes of a woman being told that her voice does not belong in public. The poem does not settle the question for us. What it does show is that this is the first time Telemachus has spoken with real authority, and the first person he uses it on is his mother.
 
 ---
 
@@ -223,13 +224,13 @@ The murder Zeus remembers in this book, the killing of Agamemnon, is investigate
 | D3 | Opening card "Tell me, O Muse...", verbatim from verified Butler, cited |
 | D4 | Muse: "a goddess of song (in Greek myth, a daughter of Memory)" |
 | D5 | "Navel of the sea" gloss labeled as most readers' reading; Ogygia named |
-| D6 | 140-word in-order coda for the end of the book, Eurycleia introduced |
+| D6 | 165-word in-order coda (placed after the passage-three reading, v0.3, re-check D15) for the end of the book, Eurycleia introduced |
 | D7 | Athena's advice to kill the suitors stated; Orestes payoff added |
 | D8 | Zeus as guardian of strangers flagged as Book IX |
 | D9 | "When this book began" |
 | D10 | Teaser: "takes his father's seat" |
-| D11 | Lines on speech and war reworded from the Greek sense (compliance C2) |
+| D11 | Lines on speech and war reworded; v0.3 follows Murray 1919 wording per re-check D16 and compliance C13 |
 | D12, D14 | Researcher (Mac Mini); Mercury added to the name note |
 | D13 | Proem told once in Section 2, detail left to the close reading |
 | C3 | Working series title "Homer's Odyssey, Book by Book" pending Owner |
-| C8 | "in the style of" removed from the V note |
+| C8 | the stock phrase for imitating a named style removed from the V note (this table is not handed to Storyboard) |
