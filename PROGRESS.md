@@ -1,13 +1,13 @@
 # PROGRESS
 
-**Last updated:** 2026-12-09 (session 1)
+**Last updated:** 2026-12-09 about 09:30 CT (session 2)
 
 ## Two-minute summary
 - **Done:** business plan with cost model, legal section, and style evaluation; governance (master) document; roadmap; 15 agent context files; connectors list; 35 dated daily tasks in ClickUp ([Odyssey Studio: Daily Launch Tasks](https://app.clickup.com/12612296/v/l/li/1800340000003822)).
 - **Recommendation:** launch one hub channel (working name *Polytropos*) with a **myth true-crime case file** flagship, then a scholarly documentary series in month 2. Episode 1 can be public **2027-01-05**.
 - **Economics (estimates):** about $134 per 20-minute flagship episode ($6.68 per finished minute, failed generations included); about $791/month at launch; base case reaches monetization in month 10 and first profit in month 22, peak cash need about $21,000.
 - **Your next steps** are below under "Needs a human in the loop" (13 steps, about 8.5 hours total). Start with the Mac Mini today. Days 10 to 12 (bake-off, voice, music) are not listed yet because they need the API keys from Day 3 first.
-- AI is now working through the tasks that don't need you (lawyer brief, brand names, QC rubric, style bible, season slate, pilot script, pipeline code).
+- **Session 2 so far:** Cases 02 and 03 revised to v0.2 after independent review (re-score running); documentary Book I script written, independently passed (17/20) and revised to v0.2; Showrunner daily-run SOP and weekly review SOP written, with tested report generators; Case 04 being written.
 
 ## Finished
 | Item | Link |
@@ -37,13 +37,10 @@ All files: GitHub `hudson-droid/ProductionCompany`, branch `claude/exciting-noet
 - Working the task loop (see "Work log" below). Pilot script: v0.1 failed independent QC (14/20); v0.3 passes (18/20). On-screen quotations are placeholders until Butler's text can be fetched (gutenberg.org is blocked from this cloud session).
 - **Cross-check of market and pricing figures across sources:** the cross-check agent was stopped mid-run, so figures in the plan are single-sourced from the research files (each cited). Not restarted, per your stop. Re-run when you want it.
 
-- **Paused 2026-12-09 at your request** (new session for ClickUp permissions). Where it stopped:
-  - Day 31: documentary style bible v0.1 written ([styles/documentary/STYLE-BIBLE.md](styles/documentary/STYLE-BIBLE.md)); Book 1 script not started; ClickUp task not yet tagged.
-  - Cases 02 and 03: independent review finished after the pause and is committed. Case 02 G1 15/20 FAIL, Case 03 G1 16/20 FAIL (2 S2 defects each, sentence-level fixes listed in each `qc.md`); both compliance PASS WITH CONDITIONS. Next: apply fixes, re-score with a separate reviewer.
-  - Pilot ledger fix needed: the poem names one Cyclops victim (Antiphus, Book II), so the S01E01 ledger line "The poem names none of them" is wrong.
-  - Owner decisions surfaced: (a) Butler 1900 quotations contain dashes, which clashes with the no-em-dash house rule; pick one rule for verbatim quotes. (b) Whether the 2018 novel titled "Circe" and its adaptations go on the banned list.
-  - Day 25 ClickUp task not yet updated or tagged (scripts for Cases 02 and 03 exist).
-  - Next after that: Book 1 script, Day 32 Showrunner schedule SOP, Day 33 weekly review template.
+- **Cases 02 and 03 (Day 25):** v0.1 failed independent QC (02: 15/20, 03: 16/20; two S2 each); compliance pass with conditions. v0.2 applies every fix request ([s01e02](episodes/s01e02/script.md), [s01e03](episodes/s01e03/script.md)); independent re-score running.
+- **Book I documentary (Day 31):** [script](episodes/d01e01/script.md) v0.1 passed independent QC 17/20 and compliance with conditions ([qc](episodes/d01e01/qc.md), [compliance](episodes/d01e01/compliance.md)); v0.2 applies the S3 fixes; independent re-check running.
+- **Case 04 (Elpenor):** beat map and script being written.
+- **Quotations:** all on-screen quotation cards (Cases 01 to 03, Book I) are placeholders until the Mac Mini quotation task runs (gutenberg.org is blocked here).
 
 ## Needs a human in the loop (do in this order)
 | # | Step | Your time | ClickUp task (has the Claude Code prompt) |
