@@ -80,16 +80,21 @@
 | No prayer to Crataiis | "As far as we can find, the poem never says he did" |
 | The six are unnamed | "As far as we can find" (Verdict and ledger note) |
 | Sirens' appearance | "As far as we can find, the poem never describes them, so neither do we." Card: "No description of their bodies." v0.2 cut the "later artists" sentence; no later tradition used |
+| Circe's sum as advice | "She gives it as a reason, and she has just told him the choice of route is his" (QC D6; no longer "advice, not an order") |
+| The Cyclops escape as proof of trust | "In our reading" (QC D6) |
+| Only Odysseus knew of Scylla | Twist: "as far as the poem tells us" (QC D4); Timeline and Verdict: "The text never says" |
 | The verdict | Labeled INTERPRETATION on both cards, "What follows is our reading", four counter-evidence points, two open items |
 
 ## Witness statements (on-screen quotations)
 
-- **W1** (Evidence, Exhibit one): Circe's advice to keep close to Scylla's cliff and row past, because it is far better to lose six than the whole crew (beat 16), XII ~108 to 110.
-- **W2** (Evidence, Exhibit two): Odysseus's opening words to the crew, that it is not right for only one or two to know what Circe foretold, and that he will tell them so that knowing they may die or escape (beat 21), XII ~154 to 157. If Butler's sentence runs on into the Sirens, end at "escape" (or its equivalent) with a marked ellipsis.
-- **W3** (Evidence, Exhibit three): he said nothing of Scylla, for fear the men would stop rowing and huddle inside (beat 30), XII ~222 to 225.
-- **W4** (Twist): he forgot Circe's command not to arm, put on his armor, took two spears and went onto the foredeck, expecting Scylla to appear there first (beat 31), XII ~226 to 231, trimmed with marked ellipses.
+| ID | Section | Content | Approx. lines | Source to use | Status |
+|---|---|---|---|---|---|
+| **W1** | Evidence, Exhibit one | Circe's advice to keep close to Scylla's cliff and row past, because it is far better to lose six than the whole crew (beat 16) | XII ~108 to 110 | Butler 1900 or Murray 1919 (original edition). If Butler: he likely names "Neptune" in the sentence before (QC D11, from memory); gloss "[Neptune = Poseidon]" outside the quote if it falls inside the excerpt | Placeholder; Researcher fills verbatim and records source and location here |
+| **W2** | Evidence, Exhibit two | Odysseus's opening words to the crew: not right for only one or two to know what Circe foretold; he will tell them so that knowing they may die or escape (beat 21) | XII ~154 to 157 | Butler 1900 or Murray 1919 (original edition). End before the Sirens, with a marked ellipsis if the sentence runs on | Placeholder; Researcher fills verbatim and records source and location here |
+| **W3** | Evidence, Exhibit three | He said nothing of Scylla, for fear the men would stop rowing and huddle inside (beat 30) | XII ~222 to 225 | **Murray 1919 (original edition, not the 1995 revision), not Butler.** Per QC D11 and compliance C1 and Condition 1: Butler, as both reviewers recall it, renders the reason as "for I knew the men would not go on rowing if I did", where the Greek says "lest" (fear); a Butler card would sit above narration that says "It does not say the crew would have stopped rowing. It says he feared they would" and contradict it on screen. Murray, from memory, keeps "lest". Card citation: "Murray (1919), Book XII". If Murray cannot be used, return to the Writer to rewrite Exhibit three before any Butler fill | Placeholder; Researcher fills verbatim from Murray and records location here |
+| **W4** | Twist | He forgot Circe's command not to arm, put on his armor, took two spears and went onto the foredeck, expecting Scylla to appear there first (beat 31), trimmed with marked ellipses | XII ~226 to 231 | **Murray 1919 (original edition, not the 1995 revision), not Butler.** Per QC D11 and compliance C1 and Condition 1: Butler, as both reviewers recall it, renders "forgot" (*lanthanomen*, ~227) as "In one thing only did I disobey Circe's strict instructions", followed by a dash; a Butler card would contradict the Twist ("That he forgot her command"; "Forgot.") on screen and puts a dash inside the excerpt. Murray, from memory, keeps "forgot". Card citation: "Murray (1919), Book XII". If Murray cannot be used, return to the Writer to rewrite the Twist before any Butler fill | Placeholder; Researcher fills verbatim from Murray and records location here |
 
-Rules for the Researcher (as in Cases 01 to 04): verbatim Butler 1900 (Project Gutenberg #1727) or verbatim Murray 1919 (original edition), checked word for word against the source file. At most 40 words each. Choose excerpts without dashes, or trim at the dash with a marked ellipsis; add no words. Keep Butler's names ("Ulysses", and any other Latin form) and gloss them in brackets outside the quoted words ("[Ulysses = Odysseus]"); never change them inside the quotation. Each card carries "Butler (1900), Book XII". Record source and location here once filled. No quotation card for the Sirens' song or for the deaths of the six.
+Rules for the Researcher (as in Cases 01 to 04, plus compliance Condition 1): verbatim Butler 1900 (Project Gutenberg #1727) or verbatim Murray 1919 (original edition, not the 1995 revision), checked word for word against the source file; W3 and W4 from Murray, as above. At most 40 words each. Choose excerpts without dashes, or trim at the dash with a marked ellipsis (pending Owner approval of P2); add no words. Keep Latin name forms ("Ulysses", "Neptune", "Jove") as printed and gloss them in brackets outside the quoted words ("[Ulysses = Odysseus]", "[Neptune = Poseidon]", "[Jove = Zeus]"); never change them inside the quotation. Each card carries the citation of the translation actually used: "Butler (1900), Book XII" or "Murray (1919), Book XII". Record source and location in the table above once filled. No quotation card for the Sirens' song or for the deaths of the six. If Murray is used for any card, the description's sources line adds A. T. Murray (1919) (compliance Condition 8).
 
 ## Writer unsure (least certain first)
 
@@ -106,7 +111,12 @@ Rules for the Researcher (as in Cases 01 to 04): verbatim Butler 1900 (Project G
 11. Beat 7 and Scene: the poem gives no physical description of the Sirens and no names (from memory, fair confidence).
 12. Beat 33: the six are "the best in strength of hand"; beat 5: "twice-dying"; beat 10: the Argo and Hera; beat 25: Perimedes and Eurylochus.
 13. Ledger: the poem names none of Scylla's six (from memory, fair confidence).
+14. Beat 27 (new in v0.2, from QC): the men are afraid at the smoke ("in fear", ~203). Exhibit three, Suspect four and the Verdict lean on it. If it fails, restore the v0.1 wording of those lines and cut "The men are afraid".
+15. Beat 22 (new in v0.2, from QC): "I told my companions each thing" (~165) and the arrival at the island (~166 to 167). Exhibit two's counter-reading leans on it.
+16. Beat 21 (new in v0.2, from QC): the same verb at ~158 and ~160 (*anogei*, *enogei*). Exhibit two says "as far as we can tell"; if it fails, cut that sentence.
+
+QC (`qc.md`, "Answers to the Writer's least sure items") confirmed items 1 to 13 from memory; all remain unverified until the Researcher checks Murray 1919.
 
 ## Ledger of the dead (for the end card)
 
-Carried forward: 78 (77 unnamed; one, Antiphus, named in Book II), plus one scout and the crews of eleven ships at Telepylos (number not given), plus Elpenor (named). The strait: 6 (unnamed), XII ~244 to 259. As far as the Writer recalls, the poem names none of the six; the Researcher confirms.
+Carried forward: 78 (77 unnamed; one, Antiphus, named in Book II), plus one scout and the crews of eleven ships at Telepylos (number not given), plus Elpenor at Aiaia (named). The strait: 6 (unnamed), XII ~244 to 259. As far as the Writer recalls, the poem names none of the six; the Researcher confirms.
