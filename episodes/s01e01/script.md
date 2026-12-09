@@ -323,7 +323,7 @@ But even if you discount every detail Odysseus might have polished, one fact sur
 
 [V: Card: OUR VERDICT (INTERPRETATION). Polyphemus: GUILTY (murder). Odysseus: GUILTY (reckless endangerment). Zeus and Poseidon: case open. The crew: VICTIMS.]
 
-[V: Ledger of the dead, small text. Cicones: 72. The cave: 6. Unnamed dead so far: 78. Note: "The poem names none of them."]
+[V: Ledger of the dead, small text. Cicones: 72. The cave: 6. Dead so far: 78 (77 unnamed). Note: "One of the six, Antiphus, is named later, in Book II." [II]]
 
 ## NEXT CASE
 

@@ -271,3 +271,6 @@ No new S1 or S2 defects. No em dashes in script, beat map or this log. Originali
 **G1 PASS (18/20).** Open S1: 0. Open S2: 0. Open S3: 9, of which 3 are pending research (D13, D18, D21) and 6 are cheap writer fixes (D16 remainder, D22 to D26). Pending items are clearly marked placeholders covered by compliance Condition 1; they must close before script lock, and W1 to W4 must be re-checked at G1 and G2 once filled.
 
 **Fix requests before lock:** (1) Writer: D22 to D26, the W4 Ulysses gloss (D13), and the D16 card re-shows. (2) Researcher: fill W1 to W4 verbatim with citations and trims, then fill beat-map line ranges and the new sub-beats (D13, D18, D21). (3) QC: short re-check of the filled cards and of the hook timing at G5.
+
+## Post-pass note (2026-12-09)
+- **D27 (S3), ledger card, script line 326.** Found by the independent Case 02 and Case 03 reviews, not by this review: the card said "The poem names none of them", but one of the six cave dead, Antiphus son of Aegyptius, is named in Book II (approx. II 17 to 20, verify against Murray 1919). **Fixed** in script v0.3 (card now reads "Dead so far: 78 (77 unnamed)"). Severity S3, so it does not count as a missed S1/S2 defect for autonomy purposes.
