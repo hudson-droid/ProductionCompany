@@ -1,6 +1,6 @@
 # D01E02 Odyssey Book 2: Telemachus Faces the Assembly (script v0.2)
 
-**Series:** Homer's Odyssey, Book by Book (working; Owner to confirm, see d01e01 compliance C3) | **Episode:** Book II | **Target runtime:** about 15.5 min (style bible range 12 to 18) | **Status:** draft v0.2, Writer agent (documentary instance), 2026-12-09. v0.1 passed independent G1 (17/20, 0 S1, 0 S2) and G2 (pass with conditions); v0.2 applies QC fix requests D1 to D10 and D12 to D14 (D15 in part) and compliance C4, C5 and Condition 2 wording. Pending: G1 re-check and G2 re-check of changed lines (Condition 2); quotation cards {{Q1}} to {{Q3}} filled verbatim by the Researcher on the Mac Mini (D11, Condition 1); beat-map line ranges and new rows verified against Murray 1919 and 1924 (D15); Owner read (Day 31).
+**Series:** Homer's Odyssey, Book by Book (working; Owner to confirm, see d01e01 compliance C3) | **Episode:** Book II | **Target runtime:** about 16 min (style bible range 12 to 18) | **Status:** draft v0.2, Writer agent (documentary instance), 2026-12-09. v0.1 passed independent G1 (17/20, 0 S1, 0 S2) and G2 (pass with conditions); v0.2 applies QC fix requests D1 to D10 and D12 to D14 (D15 in part) and compliance C4, C5 and Condition 2 wording. Pending: G1 re-check and G2 re-check of changed lines (Condition 2); quotation cards {{Q1}} to {{Q3}} filled verbatim by the Researcher on the Mac Mini (D11, Condition 1); beat-map line ranges and new rows verified against Murray 1919 and 1924 (D15); Owner read (Day 31).
 **Format:** `[V: ...]` visual note for Storyboard; `[II]` book citation (line ranges in `beat-map.md`); `[E]` a figure from outside the poem (general scholarship or estimate), sourced or checked in the description before lock; narration is everything else. Narrator: The Reader.
 
 ---
@@ -41,67 +41,67 @@ As before, our quotations come from Samuel Butler's translation of 1900, which c
 
 [V: Dawn. A young man's sandaled feet on a stone path; a bronze spear point catching the light; two lean hunting dogs trotting at his heels. No face.]
 
-At dawn Telemachus sends heralds to call the people together. He walks to the meeting place with a bronze spear and two dogs at his heels, and the poem says Athena poured grace over him, so that everyone watched him come. He sits in his father's seat, and the elders make room. [II]
+At dawn Telemachus has heralds call the people together. He arrives with a bronze spear and two dogs at his heels; Athena, the poem says, poured grace over him, and everyone watched him come. He sits in his father's seat, and the elders make room. [II]
 
 [V: An old man's hands, knotted with age, resting on a walking stick. Morning light on stone.]
 
-The first to speak is an old man, Aegyptius. One of his sons, Antiphus, a spearman, sailed with Odysseus to Troy, and the poem tells us in passing what became of him: the Cyclops killed him in its cave, the last of the men it ate. [II] We will hear that story from Odysseus himself in Book IX. [IX] Another son, Eurynomus, is among the suitors. And still, the poem says, the old man grieves for the one who went away. [II]
+The first to speak is an old man, Aegyptius. One of his sons, Antiphus, a spearman, sailed with Odysseus to Troy, and the poem tells us in passing his fate: the Cyclops killed him in its cave, the last of the men it ate. [II] Odysseus tells that story in Book IX. [IX] Another son, Eurynomus, is among the suitors. And still, the poem says, the old man grieves for the one who went away. [II]
 
 [V: A single stone seat with a wool cloak folded on it. Wind moving the cloth.]
 
 As far as the poem lets us see, he does not know how his son died. The narrator knows, and now so do we. [II]
 
-Who has called this meeting, he asks, and is there news of the army? Whoever it is, may Zeus grant him the good he hopes for. [II] Telemachus takes those words as a good omen, stands in the middle, and a herald puts the speaking staff in his hand. [II]
+Who has called this meeting, he asks, and is there news of the army? Whoever it is, may Zeus grant him the good he hopes for. [II] Telemachus, glad of the omen, stands in the middle, and a herald puts the speaking staff in his hand. [II]
 
 [V: A herald's hand passing a carved wooden staff into a younger hand. Close on the staff only.]
 
-This is not public business, he says, but his own trouble, and it is double. He has lost a father who was king here, as gentle to them as a father. And the sons of the leading men in this very crowd are courting his mother against her will, coming to his house every day to slaughter his animals and drink his wine. [II] He cannot stop them himself, he says; he would if he had the strength. [II] So he turns on the crowd. Be ashamed before your neighbours. Fear the gods. Better, he says, if you ate my goods yourselves; then at least I could ask you to pay me back. [II]
+This is not public business, he says, but his own double trouble. He has lost a father who was king here, as gentle to them as a father. And the sons of the leading men in this very crowd are courting his mother against her will, coming to his house every day to slaughter his animals and drink his wine. [II] He cannot stop them himself, he says; he would if he had the strength. [II] So he turns on the crowd. Be ashamed before your neighbours. Fear the gods. Better, he says, if you ate my goods yourselves; then at least I could ask you to pay me back. [II]
 
 [V: The staff falling onto stone, seen low; dust rising in a shaft of light.]
 
 Then, angry and in tears, he throws the staff to the ground. Pity takes the whole crowd. No one speaks. [II]
 
-No one except Antinous, one of the suitors. Do not blame us, he says. Blame your mother. For years she has been giving every man hope, while her mind is set on something else. [II]
+No one except Antinous, a suitor. Do not blame us, he says. Blame your mother. For years she has been giving every man hope, while her mind is set on something else. [II]
 
 [V: A tall upright loom in a dim room. Hanging threads and clay weights. Torchlight. No figure.]
 
-And he tells the story of the loom. She set up a great loom and told the suitors to wait for her marriage until she had woven a burial cloth for Odysseus's father, Laertes. [II] For three years she undid by night what she wove by day, until one of her women gave her away. [II] So, Antinous says, send her back to her father to be married. Until then, the suitors are not leaving. [II]
+And he tells the story of the loom. She set up a great loom and told the suitors to wait for her marriage until she had woven a burial cloth for Odysseus's father, Laertes. [II] For three years she undid by night what she wove by day, until one of her women gave her away. [II] Send her back to her father to be married, Antinous says; until then, the suitors stay. [II]
 
 [V: A young man's hand, open and empty, at his side.]
 
-Telemachus refuses to throw out the mother who raised him. He would owe her father a heavy repayment, she would call down the Furies, the spirits of vengeance, and people would blame him. [II] If the suitors have any shame, let them feast in their own houses. If not, he will pray to Zeus for a day when they die inside this house, and nothing is owed for their deaths. [II]
+Telemachus refuses to throw out the mother who raised him. He would owe her father a heavy repayment, she would call down the Furies, and people would blame him. [II] If the suitors have any shame, let them feast elsewhere; if not, he will pray to Zeus that they die in this house, with nothing owed for their deaths. [II]
 
 [V: Two eagles high above a ridge, gliding side by side, wings spread. Then wheeling above the stone seats, seen from far below. No blood, no talons on flesh, no feathers torn loose in close-up.]
 
 As he finishes, Zeus sends two eagles from the mountaintop. [II] The crowd stares, wondering what is coming. [II]
 
-An old man named Halitherses, who reads birds better than anyone of his generation, explains. Odysseus is near, sowing death for the suitors. When the army sailed for Troy, Halitherses says, he foretold that Odysseus would lose all his companions and come home, unrecognized, in the twentieth year. Now it is coming true. [II] It is the first time the poem tells us how long Odysseus has been away. [I; II]
+Halitherses, an old man who reads birds better than anyone of his generation, explains. Odysseus is near, sowing death for the suitors. When the army sailed for Troy, he says, he foretold that Odysseus would lose all his companions and come home, unrecognized, in the twentieth year. Now it is coming true. [II] It is the first time the poem tells us how long Odysseus has been away. [I; II]
 
 Another suitor, Eurymachus, scoffs. Go home, old man, and tell your children's fortunes. Odysseus is dead, and you should have died with him. [II] Telemachus asks only for a fast ship and twenty companions, to go to Pylos and Sparta for news. It is Athena's plan from Book I, said aloud in public. [II; I]
 
 [V: An old man rising from a stone seat, seen from behind, against the bright harbor below.]
 
-Then Mentor stands up, an old friend of Odysseus, who left him in charge of his household. [II] Mentor does not attack the suitors. He attacks the crowd. Why should any king be kind again, he asks, when no one here remembers Odysseus, who was gentle with them like a father? What angers him is everyone else, sitting in silence, so many of them, while the suitors are few. [II]
+Then Mentor stands up, an old friend of Odysseus, who left him in charge of his household. [II] Why should any king be kind again, he asks, when no one here remembers Odysseus, who was gentle with them like a father? What angers him is not the suitors but everyone else, sitting in silence, so many of them, while the suitors are few. [II]
 
-A third suitor, Leocritus, answers with contempt. Even if Odysseus came home and tried to throw them out, he says, outnumbered, he would die there. [II] Then Leocritus breaks up the meeting. [II] An assembly that Telemachus called is closed by one of the men he called it against.
+A third suitor, Leocritus, answers with contempt: even Odysseus, come home, would die outnumbered. [II] Then he breaks up the meeting, [II] an assembly closed by one of the men it was called against.
 
 [V: A lone figure at the edge of the sea, hands in the grey water, seen from behind.]
 
-Telemachus walks alone to the shore and prays to the god who came to his house the day before. Athena comes, this time in the shape and voice of Mentor, promises him a ship, and sends him home for supplies. [II]
+Telemachus walks alone to the shore and prays to the god who came to him yesterday. Athena comes, now in Mentor's shape and voice, promises him a ship, and sends him home for supplies. [II]
 
-At home, Antinous laughs and takes his hand: come and feast as before. You ate through my inheritance while I was a child, Telemachus answers; I am grown now. And he pulls his hand away. [II] The suitors joke that he may vanish at sea like his father, leaving them his property to share. [II]
+At home, Antinous laughs and takes his hand: come and feast as before. You ate through my inheritance while I was a child, Telemachus answers; I am grown now. He pulls his hand away. [II] The suitors joke that he may vanish at sea like his father, leaving them his goods. [II]
 
 [V: A storeroom: jars in rows, wooden chests, oil gleaming in lamplight. An old woman's hands at a heavy door.]
 
-In his father's storeroom, he asks his old nurse Eurycleia for twelve jars of wine and twenty measures of barley meal. She weeps that an only son should go wandering. He makes her swear to tell his mother nothing for eleven or twelve days; she swears, and draws the stores. [II]
+In the storeroom he asks his old nurse Eurycleia for twelve jars of wine and twenty measures of barley meal. She weeps that an only son should go wandering. He makes her swear to tell his mother nothing for eleven or twelve days; she swears, and draws the stores. [II]
 
 [V: Dusk over the harbor. A dark ship drawn down to the water's edge. Figures at a distance, no faces.]
 
-Athena does the rest. In Telemachus's own shape, she gathers a crew and borrows a fast ship from a man named Noemon. Then she pours sleep over the suitors and, as Mentor again, calls Telemachus down to the harbor. [II]
+In Telemachus's own shape, Athena gathers a crew and borrows a fast ship from Noemon. She pours sleep over the suitors and, as Mentor again, calls Telemachus down to the harbor. [II]
 
 [V: Night. A single sail rising against stars. Dark water breaking white at the bow.]
 
-Athena sits in the stern, Telemachus beside her, and sends a following west wind. They raise mast and sail and pour wine to the gods, above all to Athena. All night long, and into the dawn, the ship runs on. [II]
+Athena sits in the stern, Telemachus beside her, and sends a west wind. They raise the mast and pour wine to the gods, above all to Athena. All night long, into the dawn, the ship runs on. [II]
 
 ---
 
@@ -198,7 +198,7 @@ The story of Penelope's loom is investigated in Case 11 of our true-crime series
 [V: End screen. Book III teaser card. Link cards to Case 11 and Case 01.]
 
 ---
-**Writer count v0.2 (narration only; excludes V notes, bracket citations, headings and quotation cards):** WORDCOUNT
+**Writer count v0.2 (narration only; excludes V notes, bracket citations, headings and quotation cards):** 2,364 words, about 15.8 min at 150 wpm, plus up to about 120 words of quotation cards (about 16.6 min). By section: cold open 77 (question ends at word 20, about 8 s), where we are 130, book in brief 906 (v0.1: 1,099), close reading 584, behind the poem 409, why it lasts 192, next book 66. Section 2 still runs about 6 min against about 5; a further cut would drop plot beats QC verified as needed. Counted with the QC method (v0.1 recount: 2,493, matching QC).
 
 ## Description sources (draft, for Packaging)
 - Homer, *Odyssey* Book II, trans. Samuel Butler (1900), Project Gutenberg #1727. Greek line references: A. T. Murray, Loeb Classical Library (1919, original edition).
@@ -232,7 +232,7 @@ The story of Penelope's loom is investigated in Case 11 of our true-crime series
 | D5 | Halitherses line: "the first time the poem tells us how long Odysseus has been away", tagged `[I; II]` |
 | D6 | "not yet" removed: "He cannot stop them himself, he says; he would if he had the strength" |
 | D7 | (a) "In Book I"; (b) "His question is the one everyone is wondering" and the repeated no-assembly sentence cut; (c) "what Book II gives the real Mentor"; (d) Eurycleia swears, then draws the stores |
-| D8 | Section 2 cut by about 200 words (Aegyptius aside, double-trouble speech, loom story left to the card, refusal, Antinous and the hand, storeroom, sailing); Section 3 restatement of the eagles' flight (v0.1 line 132) cut; Section 4 gains the counter-view and the shared half-line |
+| D8 | Section 2 cut from 1,099 to 906 words (Aegyptius aside, double-trouble speech, loom story left to the card, refusal, Antinous and the hand, storeroom, sailing); Section 3 restatement of the eagles' flight (v0.1 line 132) cut; Section 4 gains the counter-view and the shared half-line |
 | D9 | Counter-view added in Section 4 ("Other historians argue ... leaders needed its approval"), with "On that view" for Mentor; both readings unnamed; description entry updated |
 | D10 | `[E]` tag defined in the format key and applied to "late 1920s to 1960", "two and a half thousand years" and "1699"; Parry's start moved to the late 1920s |
 | D11 | Not applied: waits on the Researcher confirming Butler's loom wording |
