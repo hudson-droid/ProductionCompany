@@ -28,11 +28,11 @@ Source: Homer, *Odyssey* Book IX (Odysseus narrating to the Phaeacians). Line ra
 | 18 | Other Cyclopes come to the cave; he says "Nobody" is harming him; they leave and suggest he pray to his father Poseidon | IX | |
 | 19 | Escape: men tied under rams, three abreast; Odysseus clings under the largest ram; Polyphemus speaks to the ram | IX | Arrangement of rams |
 | 20 | First taunt; hilltop thrown lands ahead of ship; crew begs him to stop; second shout gives real name and lineage | IX | Crew's plea |
+| 21 | Polyphemus recalls a prophecy (a seer, Telemus) that he would lose his sight to Odysseus, though he expected a giant | IX | |
 | 21a | Polyphemus's false offer: come back for guest-gifts and safe passage | IX | Second false gift |
 | 21b | Third taunt: wishes him in the house of the dead; not even Poseidon will heal the eye | IX | |
-| 22a | After the prayer, a second larger rock lands behind the ship; wave carries it to the goat island | IX | |
-| 21 | Polyphemus recalls a prophecy (a seer, Telemus) that he would lose his sight to Odysseus, though he expected a giant | IX | |
 | 22 | The prayer to Poseidon: never reach home, or if fated, late, in a bad way, having lost all his men, in another's ship, and find trouble at home | IX | Full prayer is the twist |
+| 22a | After the prayer, a second larger rock lands behind the ship; wave carries it to the goat island | IX | |
 | 23 | They sacrifice the ram to Zeus; Odysseus says Zeus did not accept it | IX | |
 | 24 | Poseidon's anger is the engine of the poem: Zeus refers to it in Book I | I | Cross-reference |
 | 24a | Book I opening: the crew perished by their own recklessness in eating the cattle of the Sun (counter-evidence) | I | Proem wording |
