@@ -9,7 +9,7 @@
 
 ## COLD OPEN
 
-[V: A narrow channel between two cliffs under low cloud. Grey water. One ship, small in frame, rowing toward it. No faces.]
+[V: A narrow channel between two cliffs under low cloud. Grey water. One ship, small in frame, rowing toward it. No faces. [X, XII]]
 
 Six men were taken from a ship and killed. [XII] The captain knew it was coming, and how many. He did not tell them. [XII]
 
@@ -31,7 +31,7 @@ We know about his silence for one reason. He told it on himself, years later, to
 
 Our witness, as in every case so far, is Odysseus, telling his story at a royal feast, to hosts whose ship he needs to get home. This whole case comes from Book Twelve. Every word of it, including every word anyone else speaks, reaches us in his voice. [IX, XII]
 
-[V: Map. The single ship's route line returns to AIAIA. A small mound on a headland.]
+[V: Map. The single ship's route line returns to AIAIA. A small mound on a headland. [X, XII]]
 
 When we left the crew in Case 04, they were back on Aiaia from the land of the dead, and had burned Elpenor's body on the headland and planted his oar on the mound. [XII]
 
@@ -53,7 +53,7 @@ Her instructions: soften beeswax and stop up the crew's ears, so that none of th
 
 [V: Card: WHAT THE TEXT SAYS / WHAT IT DOESN'T. Left: "A meadow. A heap of bones. A song. As far as we can tell, the Greek speaks of a pair." Right: "No description of their bodies. No names. No parents. No account of how a listener dies." [XII]]
 
-Later artists gave the Sirens bodies. The poem never does, so neither do we. [XII]
+Later artists gave the Sirens bodies. As far as we can find, the poem never does, so neither do we. [XII]
 
 **Second, a choice of two routes.** Circe says she will not tell him which to take. He must decide for himself. [XII]
 
@@ -129,7 +129,7 @@ Row, he tells them. And to the helmsman: keep the ship clear of that smoke and t
 
 **The armor.** Odysseus puts on his armor, takes up two long spears, and goes up onto the deck at the prow to watch for Scylla. [XII] We will come back to that.
 
-[V: Timeline marker: "The strait." The prow from behind, a figure with two spears upright, looking up into cloud. No face.]
+[V: Timeline marker: "The strait." The prow from behind, a figure with two spears upright, looking up into cloud. No face. [XII]]
 
 **The strait.** They row up the strait, groaning. On one side, Scylla. On the other, Charybdis, boiling like a cauldron over a great fire, and then swallowing the sea until the dark sand of the bottom shows. Pale fear takes hold of them all. [XII]
 
@@ -145,7 +145,7 @@ Of everything he suffered on the sea, Odysseus says, that was the most pitiful t
 
 **After.** They row on, out of the strait, and come to the island of the Sun. [XII]
 
-[V: Timeline marker: "Out of the strait." One ship on calm water, from far astern. No faces.]
+[V: Timeline marker: "Out of the strait." One ship on calm water, from far astern. No faces. [X, XII]]
 
 Notice what the timeline does not contain. Between the briefing and the six, Odysseus records no word to the crew about the cliff, the cave, or what lived in it. [XII] The text never says whether anyone aboard found out some other way.
 
@@ -163,7 +163,7 @@ That is the timeline. Now, the evidence.
 
 Here, for the first time in this case, someone does the sum out loud. Six, or everyone. [XII] And look who does it. Not the captain, but the goddess advising him. She offers it as advice, not as an order, and she has just told him the choice of route is his. [XII]
 
-Our reading: the sentence turns six men into a price. It is honest about the price. It says nothing about who should be told.
+Our reading: the sentence turns six men into a price. [XII] It is honest about the price. It says nothing about who should be told.
 
 Odysseus's reply is a question. Could he not escape Charybdis and still fight Scylla off when she comes for his men? [XII]
 
@@ -183,7 +183,7 @@ Read that again. He tells his crew it would be wrong for only one or two to know
 
 Look, too, at how he passes on the part about the song. Circe gave him the listening as a choice: if you yourself want to hear. [XII] To the crew, he reports it as an instruction: she told me that I alone should hear. [XII]
 
-In our reading, the editing starts here, in small ways. An option becomes an order. A list stops after its first item.
+In our reading, the editing starts here, in small ways. An option becomes an order. A list stops after its first item. [XII]
 
 [V: Card: WHAT THE TEXT SAYS / WHAT IT DOESN'T. Left: "Circe: if you want to hear. Odysseus to the crew: she told me alone to hear. The briefing covers the Sirens." Right: "The text never says what the crew knew of Scylla, or whether anyone asked what came next." [XII]]
 
@@ -225,7 +225,7 @@ Motive: to get them home. She had promised to show them the way. [X, XII]
 Means: knowledge no one else had. The prophet in the land of the dead spoke of the cattle of the Sun. As far as we can find, he said nothing of the strait. Circe is the one who maps it. [XI, XII]
 Opportunity: one night, away from the crew. [XII]
 Defense: she gave him both routes and told him the choice was his. She told him the true price. She told him not to fight, and how to keep the loss to six. [XII] And as far as we can find, she never tells him to keep any of it from the crew.
-Our assessment: she did tell it to one man, alone, at night. In our reading, that is where the secret starts. But counsel, honestly priced, is not a crime, and whether to share it was not her call.
+Our assessment: she did tell it to one man, alone, at night. [XII] In our reading, that is where the secret starts. But counsel, honestly priced, is not a crime, and whether to share it was not her call.
 
 **Suspect three: the strait itself.**
 Charge: necessity. Leaving no route home without a price.
@@ -245,7 +245,7 @@ Our assessment: the route was defensible. The silence is the charge. And hold on
 
 ## 5. THE TWIST
 
-[V: The prow of the ship from behind. A figure in bronze armor, two spears upright, looking up at a cliff lost in cloud. No face.]
+[V: The prow of the ship from behind. A figure in bronze armor, two spears upright, looking up at a cliff lost in cloud. No face. [XII]]
 
 Back to the moment Odysseus put on his armor, in his own words.
 
@@ -263,7 +263,7 @@ What did the spears accomplish? As far as the poem tells us, nothing. He searche
 
 By his account, he saw them only when they were already lifted out of reach. [XII]
 
-Now put the pieces together. In our reading, this is the shape of the case. The one man aboard who knew about Scylla is the one man who got ready to fight her. He kept the danger from his crew, and then went to meet it himself, against advice.
+Now put the pieces together. In our reading, this is the shape of the case. The one man aboard who knew about Scylla is the one man who got ready to fight her. He kept the danger from his crew, and then went to meet it himself, against advice. [XII]
 
 And there is one more echo. Twice in this case, voices from outside the ship call Odysseus by name. [XII] The first time, it is the Sirens, promising knowledge. He wants to go to them, and his crew rows on. The second time, it is six of that crew. [XII] And this time, there is nothing he can do.
 
@@ -291,7 +291,7 @@ Now the counter-evidence. First: if Circe was right, knowing would not have save
 
 And one caution about our witness. Everything in this case, the warning, the song, the silence and his reason for it, reaches us in his telling, years later, at a feast. [IX, XII] We have no second account. Every claim in his defense is his own.
 
-What remains open? Two things. Did any of the six know, in the moment before, what was on the cliff? The text never says. And would the crew, told the truth, have stopped rowing, as he feared? Only he says so, and he is our only witness.
+What remains open? Two things. Did any of the six know, in the moment before, what was on the cliff? [XII] The text never says. And would the crew, told the truth, have stopped rowing, as he feared? Only he says so, and he is our only witness.
 
 [V: Card: OUR VERDICT (INTERPRETATION). Scylla: GUILTY (the killing). Circe: NOT GUILTY (counsel, honestly priced). The strait: NO CASE (necessity). Odysseus: GUILTY OF THE SILENCE (a choice of six, made without them); NOT GUILTY of their deaths. Open: would knowing have changed anything? [XII]]
 
@@ -314,7 +314,7 @@ Case 06. The Cattle of the Sun.
 [V: End screen. File closes. Stamp.]
 
 ---
-**Word count (narration, excluding witness statements), v0.1:** see footer note below; computed with the Case 03 and Case 04 QC method (narration from COLD OPEN to the end of NEXT CASE; excludes `[V: ...]` notes including nested brackets, `[X]`-style citations, `[E: ...]` notes, headings, `---`, the header, content and packaging notes, the footer, and `{{W1}}` to `{{W4}}`; spoken bold labels such as "Exhibit one" and "Charge:" counted).
+**Word count (narration, excluding witness statements), v0.1:** 3,362 words, about 22.4 min at 150 wpm. By section: cold open 66 (about 26 s; crime complete at word 9, question complete at word 36, about 14.4 s), Scene 619 (4.1 min), Timeline 648 (4.3 min), Evidence 598 (4.0 min), Suspects 565 (3.8 min), Twist 352 (2.3 min), Verdict 461 (3.1 min), next case 53 (about 21 s). Method: same as the Case 03 and Case 04 QC reviews (narration from COLD OPEN to the end of NEXT CASE; excludes `[V: ...]` notes including nested brackets, `[X]`-style citations, `[E: ...]` notes, headings, `---`, the header, content and packaging notes, the footer, and `{{W1}}` to `{{W4}}`; spoken bold labels such as "Exhibit one" and "Charge:" counted). The same counter gives 2,956 for Case 04 v0.3 (2,936 recorded for v0.2, plus the v0.3 additions). With W1 to W4 at the 40-word cap the total is at most about 3,522 words (23.5 min), plus title card and holds: inside the 18 to 25 min range but above the 20 min model. Scene and Verdict run about 1 min over their section targets; if QC wants a 20 min cut, the first trims are the crew-size line and the Wandering Rocks detail in the Scene, and the armor paragraph in the Verdict.
 
 ## Writer notes for QC and Researcher
 
