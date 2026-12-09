@@ -52,7 +52,7 @@ Prompt suffix: "painterly cinematic, warm parchment and wine-dark blue palette, 
 
 ## 7. Accuracy standard
 - Every plot claim: book citation; line ranges in the beat map.
-- Scholarship: state the idea, attribute it generally ("the oral-formulaic theory, developed by Milman Parry and Albert Lord in the 1930s to 1960s" [S: general scholarship, cite a public reference in the description]); never invent a scholar, a date or a statistic.
+- Scholarship: state the idea, attribute it generally ("the oral-formulaic theory, developed by Milman Parry and Albert Lord from the late 1920s to 1960" [S: general scholarship, cite a public reference in the description]); never invent a scholar, a date or a statistic.
 - Archaeology: separate "what was found" from "what it might mean".
 
 ## 8. Content limits

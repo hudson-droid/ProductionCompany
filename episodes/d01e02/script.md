@@ -1,6 +1,6 @@
-# D01E02 Odyssey Book 2: Telemachus Faces the Assembly (script v0.2)
+# D01E02 Odyssey Book 2: Telemachus Faces the Assembly (script v0.3)
 
-**Series:** Homer's Odyssey, Book by Book (working; Owner to confirm, see d01e01 compliance C3) | **Episode:** Book II | **Target runtime:** about 16 min (style bible range 12 to 18) | **Status:** draft v0.2, Writer agent (documentary instance), 2026-12-09. v0.1 passed independent G1 (17/20, 0 S1, 0 S2) and G2 (pass with conditions); v0.2 applies QC fix requests D1 to D10 and D12 to D14 (D15 in part) and compliance C4, C5 and Condition 2 wording. Pending: G1 re-check and G2 re-check of changed lines (Condition 2); quotation cards {{Q1}} to {{Q3}} filled verbatim by the Researcher on the Mac Mini (D11, Condition 1); beat-map line ranges and new rows verified against Murray 1919 and 1924 (D15); Owner read (Day 31).
+**Series:** Homer's Odyssey, Book by Book (working; Owner to confirm, see d01e01 compliance C3) | **Episode:** Book II | **Target runtime:** about 16 min (style bible range 12 to 18) | **Status:** draft v0.3 (v0.2 passed independent re-score 18/20; v0.3 applies D16 to D22), previously v0.2, Writer agent (documentary instance), 2026-12-09. v0.1 passed independent G1 (17/20, 0 S1, 0 S2) and G2 (pass with conditions); v0.2 applies QC fix requests D1 to D10 and D12 to D14 (D15 in part) and compliance C4, C5 and Condition 2 wording. Pending: G1 re-check and G2 re-check of changed lines (Condition 2); quotation cards {{Q1}} to {{Q3}} filled verbatim by the Researcher on the Mac Mini (D11, Condition 1); beat-map line ranges and new rows verified against Murray 1919 and 1924 (D15); Owner read (Day 31).
 **Format:** `[V: ...]` visual note for Storyboard; `[II]` book citation (line ranges in `beat-map.md`); `[E]` a figure from outside the poem (general scholarship or estimate), sourced or checked in the description before lock; narration is everything else. Narrator: The Reader.
 
 ---
@@ -13,7 +13,7 @@ A young man stands up before his whole town and asks it for help. Why does the t
 
 [V: Low angle on the stone seats; a carved wooden staff lying on the ground in a shaft of light.]
 
-In Book II of Homer's *Odyssey*, Telemachus speaks in public for the first time. He will hear about a trick with a loom, watch two eagles tear at each other above the crowd, and slip away by night on a borrowed ship.
+In Book II of Homer's *Odyssey*, Telemachus addresses his whole town for the first time. He will hear about a trick with a loom, watch two eagles tear at each other above the crowd, and slip away by night on a borrowed ship.
 
 ## TITLE
 
@@ -45,7 +45,7 @@ At dawn Telemachus has heralds call the people together. He arrives with a bronz
 
 [V: An old man's hands, knotted with age, resting on a walking stick. Morning light on stone.]
 
-The first to speak is an old man, Aegyptius. One of his sons, Antiphus, a spearman, sailed with Odysseus to Troy, and the poem tells us in passing his fate: the Cyclops killed him in its cave, the last of the men it ate. [II] Odysseus tells that story in Book IX. [IX] Another son, Eurynomus, is among the suitors. And still, the poem says, the old man grieves for the one who went away. [II]
+The first to speak is an old man, Aegyptius. One of his sons, Antiphus, a spearman, sailed with Odysseus to Troy, and the poem tells us his fate in passing: the Cyclops killed him in its cave, the last of the men it ate. [II] Odysseus tells that story in Book IX. [IX] Another son, Eurynomus, is among the suitors. And still, the poem says, the old man grieves for the one who went away. [II]
 
 [V: A single stone seat with a wool cloak folded on it. Wind moving the cloth.]
 
@@ -55,7 +55,7 @@ Who has called this meeting, he asks, and is there news of the army? Whoever it 
 
 [V: A herald's hand passing a carved wooden staff into a younger hand. Close on the staff only.]
 
-This is not public business, he says, but his own double trouble. He has lost a father who was king here, as gentle to them as a father. And the sons of the leading men in this very crowd are courting his mother against her will, coming to his house every day to slaughter his animals and drink his wine. [II] He cannot stop them himself, he says; he would if he had the strength. [II] So he turns on the crowd. Be ashamed before your neighbours. Fear the gods. Better, he says, if you ate my goods yourselves; then at least I could ask you to pay me back. [II]
+This is not public business, he says, but his own double trouble. He has lost a father who was king here, as gentle to them as a father. And the sons of the leading men in this very crowd are courting his mother against her will, coming to his house every day to slaughter his animals and drink his wine. [II] He cannot stop them himself, he says; he would if he had the strength. [II] So he turns on the crowd. Be ashamed before your neighbors. Fear the gods. Better, he says, if you ate my goods yourselves; then at least I could ask you to pay me back. [II]
 
 [V: The staff falling onto stone, seen low; dust rising in a shaft of light.]
 
@@ -133,7 +133,7 @@ Omens in Homer are often explained piece by piece, as we will see in Books XV an
 
 [V: A single feather turning slowly as it falls through bright air over the empty seats.]
 
-Halitherses does something else. He never explains the picture point by point: which eagle is which, why they tear at each other, why they fly to the right. He reads the whole scene at once. Death is coming. [II] Eurymachus answers like a skeptic: plenty of birds fly about under the sun, and not every one of them means something. [II] The poem lets both men speak. The crowd has to decide whom to believe, and, until later books, so do we.
+Halitherses, unlike those later readers, does something else. He never explains the picture point by point: which eagle is which, why they tear at each other, why they fly to the right. He reads the whole scene at once. Death is coming. [II] Eurymachus answers like a skeptic: plenty of birds fly about under the sun, and not every one of them means something. [II] The poem lets both men speak. The crowd has to decide whom to believe. We know a little more than the crowd: the poem has told us that Zeus sent the birds, and that Odysseus is alive.
 
 ### Passage three: a father's son
 
@@ -163,7 +163,7 @@ Aegyptius expected news of the army, or some other public matter. Telemachus bri
 
 [V: Two painted hands, one old and one young, resting on the same carved staff.]
 
-What the assembly cannot do is just as telling. No one votes. No one is put in charge. The speakers appeal to shame, to the gods, to old loyalties; the crowd is moved to pity, and stays silent. [II] One long-standing reading of scenes like this holds that the Homeric assembly could listen and react, but had no power to decide. Book II can be read that way: nothing here is decided. Other historians argue that the crowd mattered more than that, because leaders needed its approval to act. On that view, Mentor's rebuke has real force. He is telling the people they could stop the suitors, and are choosing not to.
+What the assembly does not do is just as telling. No one votes. No one is put in charge. The speakers appeal to shame, to the gods, to old loyalties; the crowd is moved to pity, and stays silent. [II] One long-standing reading of scenes like this holds that the Homeric assembly could listen and react, but had no power to decide. Book II can be read that way: nothing here is decided. Other historians argue that the crowd mattered more than that, because leaders needed its approval to act. On that view, Mentor's rebuke has real force. He is telling the people they could stop the suitors, and are choosing not to.
 
 Readers of the *Iliad* may hear an echo in Telemachus's gesture. In that poem's first book, Achilles throws a staff like this one to the ground in front of the assembled army. [*Iliad* I] Achilles throws it down in fury. Telemachus is angry too, the poem says, but he throws it down in tears. [II] The Greek words for the throw are the same in both poems. [II; *Iliad* I]
 
@@ -183,7 +183,7 @@ Mentor's anger is not aimed at the suitors. It is aimed at the people who watch 
 
 Mentor's name has lasted in a stranger way. In English, a mentor is a wise older guide. The word comes from this character, largely by way of a French novel of 1699, François Fénelon's *The Adventures of Telemachus*, in which Mentor guides the young prince on his travels. [E] But look at what Book II gives the real Mentor: one brave speech, which nobody acts on. [II] The guiding in this book is done by a goddess wearing his face.
 
-Perhaps that is the lasting point. Telemachus finds no help in the crowd, and little in his father's old friends. The help that matters arrives in the shape of the one man who stood up and told the crowd it was failing.
+Perhaps that is the lasting point. Telemachus finds no help in the crowd, and little in his father's old friends. The help that matters arrives in the shape of the old friend who stood up and told the crowd it was failing.
 
 ---
 
@@ -236,10 +236,22 @@ The story of Penelope's loom is investigated in Case 11 of our true-crime series
 | D9 | Counter-view added in Section 4 ("Other historians argue ... leaders needed its approval"), with "On that view" for Mentor; both readings unnamed; description entry updated |
 | D10 | `[E]` tag defined in the format key and applied to "late 1920s to 1960", "two and a half thousand years" and "1699"; Parry's start moved to the late 1920s |
 | D11 | Not applied: waits on the Researcher confirming Butler's loom wording |
-| D12 | Cold open leads with the question (ends at word 19) |
+| D12 | Cold open leads with the question (ends at word 20) |
 | D13 | Halitherses leaves unexplained "why they tear at each other", consistent with the cold open |
 | D14 | Writer notes corrected (no poison joke in narration; hook word count updated) |
 | D15 | Beat-map writer rows and corrections added (beats 9, 12, 22, 29, 36, 42; cross-references); verification left to the Researcher |
 | C4 | "few sons are like their fathers; most are worse, and few are better" and "sowing death" (both follow Murray 1919) |
 | C5 | Eagle V note: no talons on flesh, no feathers torn loose in close-up; poison joke removed from the content-limits note |
 | Other | "The poem never says" who governs Ithaca narrowed to "Book II does not say" |
+
+## Changes in v0.3
+| ID | Change |
+|---|---|
+| D16 | "the one man who stood up" becomes "the old friend who stood up" (Telemachus and Halitherses also rebuked the crowd). |
+| D17 | "cannot do" becomes "does not do" (the no-power reading stays labeled as one of two). |
+| D18 | The audience is told it knows more than the crowd: Zeus sent the birds, and Odysseus is alive. |
+| D19 | "addresses his whole town for the first time" restored (he spoke out to the suitors in Book I). |
+| D20 | Beat map Q2 row: the trim must keep the tearing and the flight to the right; line 136 now opens "Halitherses, unlike those later readers". |
+| D21 | "neighbors" (American spelling, house style); "tells us his fate in passing". |
+| D22 | Changes table corrected to word 20. |
+
