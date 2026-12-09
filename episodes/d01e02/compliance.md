@@ -55,3 +55,47 @@ No High flags. Two Medium flags: C1 (quotation cards pending, informational) and
 
 - C1: quotation text pending (informational; clears when Condition 1 is met). The Owner's ruling on proposal P2 (dashes inside quotations) would remove a recurring blocker for every Book episode.
 - C2: series title and the BANNED-NAMES Section 2 allowance; already escalated as d01e01 C3. No new action beyond that ruling.
+
+## Re-check of v0.2 (2026-12-09)
+
+**Item reviewed:** `script.md` v0.2 (commit 3c43b6b) and `beat-map.md` v0.2, with the Writer's "New lines for G2 re-check" list and the "Changes in v0.2" table. **Reviewer:** independent instance (did not write the script or the v0.1 reviews). Not legal advice; phrase checks against modern translations rely on the reviewer's memory.
+
+**Verdict: PASS WITH CONDITIONS (unchanged).** No High flags; no new Medium flags. Condition 2 is met by this re-check.
+
+### Flags carried from v0.1
+
+| ID | Grade | v0.2 status |
+|---|---|---|
+| C1 | Medium | **Pending (correctly left).** `{{Q1}}` to `{{Q3}}` still unfilled; Condition 1 unchanged. Note for the Researcher from QC D20: the `{{Q2}}` trim should keep the eagles' tearing and their flight to the right. |
+| C2 | Medium (carried) | **Pending Owner.** Header title unchanged and still marked working; no new escalation. |
+| C3 | Low | **Unchanged, watch item.** Narration names only Parry, Lord and Fénelon (none living). The new counter-view (line 166) is unattributed, as required. The beat map lists research leads that include living scholars (Kurt Raaflaub; Dean Hammer); if either reaches the description, Condition 4 applies in full. |
+| C4 | Low | **Resolved for lines 78 and 146.** "sowing death" and "few sons are like their fathers; most are worse, and few are better" now follow Murray 1919 (public domain). "Go home, old man", "plenty of birds fly about under the sun" and "Pity takes the whole crowd" are unchanged and remain Low (literal Greek in the Writer's sentence). |
+| C5 | Low | **Fixed.** Eagle V note (line 74) adds "no talons on flesh, no feathers torn loose in close-up"; content-limits note no longer lists the unused poison joke. |
+| C6 | Low | **Unchanged, pass.** No new V notes with faces; figures far off, from behind, or hands only. |
+| C7 | Low | **Unchanged.** "Ulysses" (line 36) and Fénelon's novel (line 184) are neutral references; keep both out of title, thumbnail, tags and chapters. |
+| C8 to C10 | Low | **Unchanged** (disclosure line, own-brand pointers, Reader brief). |
+
+### Changed and new lines (Condition 2)
+
+| Line(s) | Change | Finding |
+|---|---|---|
+| 12, 16 | Cold open reordered (D12); "speaks in public for the first time" | Original wording. No compliance issue (QC D19 is a fidelity point). |
+| 58 | "he would if he had the strength"; "Be ashamed before your neighbours" | Literal sense, close to Murray 1919 (public domain). Low, within C4. |
+| 62, 168 | "angry and in tears"; Achilles in fury; "The Greek words for the throw are the same in both poems" | Original paraphrase; no translation quoted. *Iliad* cited by book only; sources listed as Butler 1898 and Murray 1924 original editions. Pass. |
+| 78, 80 | "sowing death"; "how long Odysseus has been away" | Murray-based / original. Pass. |
+| 132 | Omens "explained piece by piece, as we will see in Books XV and XIX" | Original. Pass. |
+| 146, 148 | Murray-based "few sons" line; "heard a god's voice" | Public domain / original. Pass. |
+| 166 | Assembly counter-view, "Other historians argue..." | Original; no scholar named, no quotation from a copyrighted work. Pass. Description entry correctly defers citation to Condition 4. |
+| 170 | Mentor then Leocritus; "as we read them" | Original. Pass. |
+| 184 | "what Book II gives the real Mentor"; `[E]` on 1699 | Pass. |
+| Description block | Eagle as Zeus's bird (*Iliad* XXIV); Parry and Lord dates; assembly readings deferred | Plain bibliographic form only; no living person named. Pass. |
+
+**Scans (script, beat map, description block; case-insensitive; dashes by code point):** zero em dashes (U+2014) and zero en dashes in the script and the beat map. No translator names (Wilson, Fagles, Fitzgerald, Lattimore, Lombardo, Rieu, Green, Mendelsohn), no 2026 film, cast, studio or trailer reference, no game or show title, no Section 1 property, presenter or studio, no "in the style of" or "voice like". Hits are the same cleared ones as v0.1: "Odyssey" and "Odysseus" as the poem (allowed), "2026" in the header date (false positive), "Ulysses" as Butler's name form (C7).
+
+### Conditions after v0.2
+
+1. Quotation cards: **open** (C1).
+2. Re-check of v0.2 changed lines: **met** by this re-check. Any further edit for QC D16 to D22, and the filled cards, get a short re-check.
+3. Owner rules on titles: **open** (C2).
+4. Owner or counsel rules on source citations: **open** (C3); applies in full if a living scholar is cited for either assembly reading.
+5. to 8. Before publish: **open**, unchanged.

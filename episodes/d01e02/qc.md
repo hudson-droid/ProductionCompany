@@ -216,3 +216,76 @@ Other checks requested for this review:
 ## Verdict
 
 **G1: PASS, 17/20.** Zero S1, zero S2, 15 S3 (2 pending research). The script may proceed to v0.2 and storyboard; it may not lock until the cards are filled and compliance Conditions 1 to 4 are met. Re-submit for a short G1 re-check after v0.2 and after the cards are filled.
+
+## Re-score of v0.2 (independent reviewer, 2026-12-09)
+
+**Item reviewed:** `script.md` v0.2 (commit 3c43b6b, including its "Changes in v0.2" table, Writer notes and description block) and `beat-map.md` v0.2.
+**Reviewer:** QC Inspector, independent instance (did not write v0.1, v0.2 or the beat map, and did not write the v0.1 review above). Read first: `sops/QC-RUBRIC.md`, `styles/documentary/STYLE-BIBLE.md`, `sops/BANNED-NAMES.md`, the v0.1 `qc.md` and `compliance.md`.
+**Method:** every v0.1 defect checked against the v0.2 text and the `git diff 03a4554 3c43b6b`; the whole script then read fresh, line by line, against the reviewer's knowledge of Book II (Greek line numbers approximate, from memory; the Researcher verifies against Murray 1919 and 1924). Script line numbers below refer to v0.2 (`cat -n`). Dashes checked by code point (U+2012 to U+2015): zero in the script and the beat map. Banned-names scan (translators, films, 2026 film terms, Section 1 properties): no hits beyond the header date and Butler's "Ulysses", both already cleared.
+
+### Word count and runtime (v0.2)
+
+Same method as v0.1 (narration from COLD OPEN to the end of NEXT BOOK; V notes, bracket tags, headings and `{{Q}}` placeholders excluded). Two tokenizers: 2,364 (whitespace) and 2,366 (word regex). Matches the Writer's footer.
+
+| Section | Words | Minutes at 150 wpm | Style bible Section 4 target | Result |
+|---|---|---|---|---|
+| Cold open | 77 | 0.5 | 0:00 to 0:40 | Pass; question ends at word 20 (about 8 s) |
+| Title | 0 | (10 s ident) | 0:40 to 0:50 | n/a |
+| 1. Where we are | 130 | 0.9 | about 1 min | Pass |
+| 2. The book in brief | 906 | **6.0** | about 5 min | About 1 min over (v0.1: 7.3) |
+| 3. Close reading | 584 (+ up to 120 on cards) | 3.9 (about 4.7 with cards) | about 4 min | Slightly over |
+| 4. Behind the poem | 409 | 2.7 | about 3 min | Pass (v0.1: 2.2) |
+| 5. Why it lasts | 192 | 1.3 | about 1.5 min | Pass |
+| Next book | 66 | 0.4 (26 s) | 20 s | Slightly over (unchanged) |
+| **Total** | **2,364** | **15.8** (about 16.6 with cards, about 17 with ident and image holds) | 12 to 18 min | **Pass**, about 1 min of margin |
+
+**Hook check:** "Why does the town do nothing?" ends at word 20, about 8 s. Pass with a comfortable margin; D12 is closed.
+
+### Status of v0.1 defects
+
+| ID | v0.1 issue | v0.2 status | Note |
+|---|---|---|---|
+| D1 | Staff thrown "in tears" set against Achilles "in fury" | **Fixed** | Lines 62 and 168. The shared half-line (*Od.* II ~80, *Il.* I ~245, "dashed the staff to the ground") matches the reviewer's knowledge; Researcher still verifies against Murray (beat 12). |
+| D2 | Mentor and Leocritus out of order; "both are right" unlabeled | **Fixed** | Line 170: Mentor first, then Leocritus; "as we read them". |
+| D3 | "The text never says" whether Telemachus knows the god | **Fixed** | Line 148 cites II ~297 and ~372 correctly; beat map rows 30 and 36 added. |
+| D4 | "An omen in Homer is not a puzzle"; eagle tagged [II] only | **Fixed** | Line 132, flagged as later books; tag `[II; *Iliad* XXIV]`. See D20 for a flow side effect. |
+| D5 | "First time the poem has put a number on the years" | **Fixed** | Line 78, tagged `[I; II]`; beat 13 and 22 notes added. |
+| D6 | "not yet" | **Fixed** | Line 58; beat 9 corrected. |
+| D7 | (a) end of Book I; (b) mind-reading line; (c) "what Homer actually gives him"; (d) oath order | **Fixed** (all four) | Lines 28, 54, 184, 96. |
+| D8 | Runtime and section balance | **Fixed in substance** | Total 2,364 (target about 2,300); Section 4 now on target. Section 2 still about 1 min over (906 words, 6.0 min); the Writer's reason (further cuts would drop verified beats) is accepted, and the residual overage is scored under Style. Cutting the prose omen description created D20. |
+| D9 | One-sided, unsourced assembly reading | **Fixed in narration; sources pending** | Line 166 adds the counter-view, both readings unnamed; description entry updated. Researcher checks one source for each before anything is cited (compliance Condition 4). The opening sentence of the same paragraph now conflicts with it: see D17. |
+| D10 | Untagged non-poem figures; Parry's start date | **Fixed** | `[E]` defined in the format key (line 4) and applied at lines 124, 180, 184; "late 1920s to 1960". **Still open (Showrunner, not a script defect):** style bible Section 7 model sentence still reads "1930s to 1960s" (STYLE-BIBLE.md line 55). |
+| D11 | Butler's "tambour frame" against "tall upright loom" | **Pending research (correctly left)** | Waits on the Researcher confirming Butler's wording for `{{Q1}}`. |
+| D12 | Hook margin | **Fixed** | Word 20, about 8 s. (The Changes table says word 19; see D22.) |
+| D13 | Tearing "each other" asserted, then implied open | **Fixed** | Line 136 now "why they tear at each other". |
+| D14 | Writer notes (poison joke; hook word) | **Fixed** | Footer line 201 and notes line 222 correct. |
+| D15 | Beat-map rows and verification | **Rows added; verification pending (correctly left)** | Beats 9, 12, 13, 22, 26, 29, 30, 36, 42 and the cross-reference and scholarship tables carry the requested rows. Every line number is still [E] until the Researcher checks Murray 1919 and 1924. |
+
+### New defects (fresh read of v0.2)
+
+S1: none. S2: none. S3: 7.
+
+- **D16 (S3), line 186.** Quote: "The help that matters arrives in the shape of the one man who stood up and told the crowd it was failing." **Finding:** an absolute the episode itself contradicts. Telemachus turned on the crowd first (line 58: "So he turns on the crowd. Be ashamed before your neighbours"; II ~64 to 67), and Halitherses also urged the people to stop the suitors (II ~167 to 169). Mentor's is the sharpest rebuke, not the only one. **Fix:** "...arrives in the shape of the old friend who stood up and told the crowd it was failing."
+- **D17 (S3), line 166.** Quote: "What the assembly cannot do is just as telling." **Finding:** unlabeled interpretation. "Cannot" states the no-power reading as fact, and three sentences later the paragraph (new in v0.2, D9) presents that reading as one of two. Book II shows only what the assembly does not do. **Fix:** "What the assembly does not do is just as telling."
+- **D18 (S3), line 136.** Quote: "The crowd has to decide whom to believe, and, until later books, so do we." **Finding:** not accurate to the episode's own telling. By this point the narration has said that Zeus sent the eagles (lines 76, 132) and that Odysseus is alive on Calypso's island (line 32), so the audience already knows Eurymachus is wrong that the birds mean nothing and that Odysseus is dead. What stays open is only how and when Halitherses' reading comes true. **Fix:** "The crowd has to decide whom to believe. We know a little more than the crowd: the poem has told us that Zeus sent the birds, and that Odysseus is alive." (About +8 words.)
+- **D19 (S3), line 16.** Quote: "Telemachus speaks in public for the first time." **Finding:** v0.2 wording, broader than v0.1's "addresses the whole town for the first time". In Book I he already speaks out openly to the suitors in the hall, announces the assembly, and they marvel at how boldly he speaks (I ~368 to 385, from memory). The assembly is the first public meeting he addresses (implied by II ~26 to 27). **Fix:** "Telemachus addresses his whole town for the first time."
+- **D20 (S3), lines 130 to 136; beat-map Q2 row.** **Finding:** D8 cut the prose description of the omen (v0.1 line 132). The flight "to the right" is now told only on the `{{Q2}}` card, which must be trimmed to 40 words from a longer passage (beat map: "trim to 40 words with a marked ellipsis"). Line 136 lists "why they fly to the right" among the things Halitherses leaves unexplained; if the trim drops that clause, the narration points at a detail the viewer never got. Also, "Halitherses does something else" (line 136) now sits two sentences and a V note away from the "piece by piece" sentence it answers (line 132). **Fix:** add to the beat-map Q2 row "the trim must keep the tearing and the flight to the right"; if it cannot, cut "why they fly to the right" from line 136. Optional: open line 136 with "Halitherses, unlike those later readers, does something else."
+- **D21 (S3), lines 58 and 48; polish.** (a) "neighbours" (line 58) is the only British spelling in narration; the rest is American ("unrecognized" 78, "skeptic" 136, "harbor" in V notes; d01e01 uses "honor"). Captions are built from the script. **Fix:** "neighbors" (or set one house spelling). (b) Line 48: "the poem tells us in passing his fate" is clunky. **Fix:** "the poem tells us his fate in passing".
+- **D22 (S3, housekeeping), line 239.** Quote: "Cold open leads with the question (ends at word 19)". **Finding:** the question ends at word 20 (the footer, line 201, is right; the v0.1 fix text also said 19). **Fix:** correct the Changes table to word 20.
+
+Checked and passed on the fresh read: no detail the poem does not give stated as fact beyond D18 and D19 (checked: "borrowed ship", "vanish at sea", "his old nurse" (Book I), "Mentor's anger is not aimed at the suitors" (II ~235 to 238, he does not begrudge them), "a mast raised by night" (after sunset, II ~388)); interpretations otherwise labeled ("As far as the poem lets us see", "In our reading", "as we read them", "One long-standing reading", "Other historians argue", "On that view", "Perhaps"); every figure tagged [II], [I], a book numeral or [E]; scholarship claims at the right strength (Parry and Lord hedged "one of the features"; Fénelon "largely by way of"; the assembly counter-view unnamed and pending a checked source, not invented); zero em dashes or en dashes; no modern-translation wording found (the two C4 phrases now follow Murray 1919); no modern adaptation titles, studio, cast or film references. *Iliad* and later-book material flagged throughout.
+
+### G1 score (v0.2)
+
+| Criterion | Points | Reason |
+|---|---|---|
+| Hook | 4 / 4 | Question by word 20 (about 8 s), honest, answered by Sections 4 and 5. |
+| Fidelity | 3 / 4 | D1 to D6 all fixed; plot remains complete and in order, and the Iliad half-line, II ~297 and ~372 match the reviewer's knowledge. Lost a point for new small over-statements and one unlabeled interpretation: D16 ("the one man"), D17 ("cannot"), D18 ("so do we"), D19 ("speaks in public for the first time"). |
+| Style | 3 / 4 | Structure, Reader voice and labeled readings follow the bible; Section 4 now balanced with two attributed schools of thought (D9). Lost a point because Section 2 still runs about 6 min against about 5, and for the flow gap in the omen passage (D20). |
+| Originality | 4 / 4 | All narration reads as original paraphrase; the C4 phrases now follow public-domain Murray 1919; no film, show or adaptation borrowing. |
+| Length and flow | 4 / 4 | 15.8 min narration, about 16.6 with cards and about 17 with ident and holds: inside 12 to 18 with about 1 min of margin. Clear turns (assembly, shore, house, ship); close reading closes the *histos* loop; ends on the plainly stated idea, the Book III teaser and the flagship pointers (no verdict, as the bible requires). |
+| **Total** | **18 / 20** | |
+
+### Verdict
+
+**G1: PASS, 18/20** (pass bar 16/20 and zero open S1/S2). Open: S1 0, S2 0. New S3: 7 (D16 to D22). Pending research, correctly left open: D11 (Butler's loom wording, `{{Q1}}`), D15 (line verification), the sources for both assembly readings (D9), and the Showrunner's fix to the style bible Section 7 model sentence (D10). The script may proceed to storyboard. Before lock: apply D16 to D22 (all one-line fixes), fill and re-check `{{Q1}}` to `{{Q3}}` (G1 and G2), and meet compliance Conditions 1, 3 and 4.
