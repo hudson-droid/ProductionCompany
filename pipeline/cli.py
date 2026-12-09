@@ -67,11 +67,16 @@ def main(argv=None):
     r.add_argument("episode")
     r.add_argument("--live", action="store_true", help="call paid APIs (needs keys); default is mock")
     r.add_argument("--style", default="crime")
+    sb = sub.add_parser("storyboard", help="draft narration.csv and shots.csv from script.md")
+    sb.add_argument("episode")
     fr = sub.add_parser("frames")
     fr.add_argument("episode")
     a = ap.parse_args(argv)
     if a.cmd == "smoke":
         rep = smoke()
+    elif a.cmd == "storyboard":
+        from . import storyboard
+        rep = storyboard.write(config.EPISODES / a.episode)
     elif a.cmd == "render":
         rep = render(a.episode, a.live, a.style)
     else:

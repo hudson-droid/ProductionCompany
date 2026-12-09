@@ -94,3 +94,18 @@ def test_card_segment_renders(tmp_path):
     from pipeline.media import duration
     out = assemble.shot_segment(episode.Shot("t", "card", 1.0, text="CASE 01: it's 100%"), None, tmp_path / "t.mp4")
     assert duration(out) == pytest.approx(1.0, abs=0.1)
+
+
+def test_storyboard_build():
+    from pipeline import storyboard
+    script = ("# T\n\n## COLD OPEN\n\n[V: Black. Slow push-in on a cave mouth. Sound: sheep.]\n\n"
+              + "Word " * 40 + "[IX]\n\n[V: Case-file stamp slams: CASE 01.]\n\n## 1. THE SCENE\n\n"
+              + "[V: Witness-statement card: {{W1}}.]\n\n{{W1}}\n\n" + "More words here. " * 30
+              + "\n\n---\n**Word count:** x\n")
+    segs, shots = storyboard.build(script)
+    assert segs[0]["text"].startswith("Word") and "[IX]" not in segs[0]["text"]
+    assert any(s["kind"] == "card" and s["text"] == "CASE 01" for s in shots)
+    assert any(s["kind"] == "card" and s["text"] == "{{W1}}" for s in shots)
+    assert all("Sound" not in s["prompt"] for s in shots)
+    assert all(s["duration_s"] <= storyboard.MAX_SHOT + 0.01 for s in shots if s["kind"] != "card")
+    assert any(s["kind"] == "video" for s in shots)
