@@ -186,6 +186,23 @@ Promotion needs 10 consecutive items with no Severity 1 or 2 defect missed by th
 ### 7.4 The Mac Mini
 Recommended setup (research: [mac-mini-automation.md](../research/mac-mini-automation.md)): an always-on "Studio Mac" running Claude Desktop (scheduled tasks and Remote Control), a dedicated Chrome profile with Claude in Chrome, 1Password for Claude, a YouTube Data API upload script (with Google's API audit submitted on day one, since uploads from unaudited projects stay private), and Screen Sharing plus Tailscale for remote steps. It removes dashboard work, tool-to-tool connection work, metadata and scheduling, recurring chores and (after the audit) uploads. It cannot remove account creation, payments, CAPTCHAs, password approvals, verification codes, identity checks, OAuth "Allow" clicks, or accepting terms [S].
 
+### 7.5 Who does what: on-site people vs AI
+This business has **no on-site production work**: every episode is made entirely on computers. People appear only where the law, the platforms, or quality control require them.
+
+| Part of the business | Done on-site by people | Done by AI (digital) | Human role during launch (L1), then later |
+|---|---|---|---|
+| Research and topic selection | None | Researcher, Analytics | Owner approves slate; later weekly digest only |
+| Scriptwriting | None | Adaptation Writer, Compliance Reviewer | Owner reads each script; later spot-checks |
+| Visuals (video, images) | None (no shoots) | Storyboard, Visual Generation | Owner rates bake-off and samples; later none |
+| Voice, music, sound | None (no recording sessions; designed voices) | Voice & Audio, Music | Owner picks narrator once |
+| Editing and finishing | None on-site; the Owner may do an optional Resolve pass at his desk during the pilot | Editor/Assembler, QC Inspector | Owner gives editor notes on the pilot; later QC is autonomous |
+| Packaging and publishing | None | Packaging, Publisher | Owner approves until L3 |
+| Community | None | Community agent (after rules approved) | Owner approves rules |
+| Finance and bookkeeping | None | Finance & Cost Controller (Xero connector) | Owner pays bills and approves spend |
+| Accounts, payments, passwords, verification codes, legal acceptance, lawyer and accountant relationships | None on-site; Owner at a computer or phone | AI prepares everything and fills dashboards after sign-in | Permanent Owner steps |
+
+**On-site production cost per job: $0.** No contract shooters, travel or equipment wear are needed. Easton Film Co.'s contractor network is not used at launch. Optional future use: a human voice actor under a signed digital-replica license, or a filmed host segment, each priced per job when proposed.
+
 ---
 
 ## 8. Technology stack
@@ -243,7 +260,16 @@ Method: generated seconds = runtime x AI-video share x 1.6 trim factor x attempt
 
 Fixed launch stack: $245/month (Claude Max $100, Higgsfield Plus $59, Suno Premier $30, ElevenLabs Creator $22, vidIQ Boost $19, 1Password about $8 [E], B2 $7). At 16+ episodes/month add about $241 (Ultra, ElevenLabs Pro, Topaz, a Render worker) [S prices].
 
-### 9.4 One-time costs
+### 9.4 Reused at no added cost vs new costs
+| Reused (no added cost) | New costs |
+|---|---|
+| Mac Mini (existing hardware, power, internet) | Claude Max plan $100/mo (Ultra $200 at scale) |
+| DaVinci Resolve Studio (already owned) and Easton Film Co. editing skills | Claude API usage (about $13 per flagship episode) |
+| Dropbox, Google Workspace, ClickUp, Slack, Zapier, Render, DigitalOcean, Adobe, Xero, Stripe (existing subscriptions; their current plans cover this use, assumed) | Video, image, lip-sync, voice and SFX generation (pay per use) |
+| ffmpeg and Remotion (free for teams of 3 or fewer) | Higgsfield Plus $59, ElevenLabs Creator $22, Suno Premier $30, vidIQ Boost $19, Backblaze B2 about $7, 1Password about $8 |
+| Owner's professional QC time (not charged) | Lawyer, trademark, bake-off credits (one-time) |
+
+### 9.5 One-time costs
 IP/media lawyer pre-launch review about $6,000 (research range $3,000-12,000) [E from S hourly rates]; trademark clearance and one filing about $2,000 [S range]; model bake-off credits about $300 [E]. Optional E&O insurance about $300-1,500/year [S].
 
 ---
@@ -319,6 +345,16 @@ The gated ramp cuts the base-case loss by about $6,000 versus a fixed ramp, beca
 12. Whether to buy E&O insurance and on what terms; entity and IP-ownership structure.
 
 Estimated cost: $3,000-12,000 for a pre-launch review package; budgeted at $6,000 [E from S hourly rates of about $300-700]. Get 2 to 3 flat-fee quotes.
+
+### 11.3 What an accountant must confirm before launch
+*Questions only; not tax advice. No research was run on tax rules, so these are open items.*
+1. Entity: run the channel inside Easton Film Co. or a separate LLC (liability isolation from the wedding business vs added cost and filings).
+2. Bookkeeping: a separate Xero tracking category or entity for this business so AI and tool spend, YouTube income and sponsor income are reported cleanly.
+3. Tax treatment of AI subscriptions, API usage and generation credits (expense timing for prepaid credits).
+4. YouTube and AdSense tax setup (tax forms in AdSense, payee name matching the entity).
+5. Sales tax on memberships, merch and direct school licenses (marketplace vs direct sales, state nexus).
+6. Sponsor income: invoicing, 1099 handling, and any contractor payments later (for example a licensed voice actor).
+7. Estimated quarterly taxes once income starts.
 
 ---
 
