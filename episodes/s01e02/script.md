@@ -277,9 +277,9 @@ One ship left. Fewer than fifty men, if the head count in the next case is any g
 
 ## NEXT CASE
 
-[V: An island of thick woods; smoke rising from a hidden house. Wolves and lions lying quietly at the door.]
+[V: An island of thick woods; smoke rising from a hidden house. Wolves and mountain lions roaming the clearing, gentle as dogs.]
 
-Next time: a scouting party walks up to a house on a wooded island. Wild animals lie at the door like dogs. Inside, a woman is singing at her loom.
+Next time: a scouting party walks up to a house on a wooded island. Wolves and lions roam around it, gentle as dogs. Inside, a woman is singing at her loom.
 
 Twenty-two of them go in. None of them walks out on two legs. And the one man who stayed outside, their leader, has to decide whether to run.
 

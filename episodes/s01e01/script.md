@@ -1,6 +1,6 @@
-# S01E01 The Cyclops Case (script v0.2)
+# S01E01 The Cyclops Case (script v0.3)
 
-**Series:** The Ithaca Files (working) | **Case:** 01 | **Target runtime:** 20 min | **Status:** draft v0.2, Writer agent, 2026-12-09. Addresses QC fix requests D1 to D20 in `qc.md`. Pending: witness statements {{W1}} to {{W4}} filled verbatim by Researcher (D13, D18, D21), G1 re-score, G2 re-check, Owner read (Day 15).
+**Series:** The Ithaca Files (working) | **Case:** 01 | **Target runtime:** 20 min | **Status:** draft v0.3, Writer agent, 2026-12-09. Addresses QC fix requests D1 to D26 in `qc.md`. Pending: witness statements {{W1}} to {{W4}} filled verbatim by Researcher (D13, D18, D21), G1 re-score, G2 re-check, Owner read (Day 15).
 **Format:** `[V: ...]` visual note for Storyboard; `[IX]` book citation (from beat map); narration is everything else. Narrator: The Examiner.
 
 ---
@@ -127,13 +127,13 @@ Odysseus thinks of drawing his sword and stabbing the sleeping giant. A second t
 
 [V: Close shot, a length of olive wood in firelight; hands sharpening it.]
 
-Odysseus finds a great club of green olive wood in the pen. He cuts off a length, has his men smooth it, sharpens the point himself, hardens it in the fire, and hides it under the dung that lies thick across the floor. Four men are chosen by lot to help him use it. [IX]
+Odysseus finds a great club of green olive wood lying beside the pen. He cuts off a length, has his men smooth it, sharpens the point himself, hardens it in the fire, and hides it under the dung that lies thick across the floor. Four men are chosen by lot to help him use it. [IX]
 
 That evening, the giant brings all his animals inside, rams included. Odysseus wonders whether it was a whim or a god's doing. [IX] It will matter.
 
 Two more men are killed. Six now. [IX]
 
-Then Odysseus steps forward with a bowl of Maron's wine. Polyphemus drinks, demands more, and drinks again. Three bowls. Pleased, he asks the stranger's name, and promises him a guest-gift. [IX]
+Then Odysseus steps forward with a bowl of Maron's wine. Polyphemus drinks, demands more, and asks the stranger's name, promising him a guest-gift in return. Odysseus pours again, and again. Three bowls. Then he answers. [IX]
 
 The answer is the most famous trick in the poem.
 
@@ -161,7 +161,7 @@ And they reason, sensibly, that if nobody is hurting him, it must be a sickness 
 
 [V: Timeline: Day 4. Morning. The cave mouth. The stone rolling partly aside. Sheep moving out, low angle.]
 
-**Day four.** The giant is blind, but he is not stupid. At dawn he rolls back the stone and sits in the doorway with his hands out, feeling every animal that passes, so that no man can slip out. [IX]
+**That night, and day four.** The giant is blind, but he is not stupid. Groaning, he feels his way to the door, rolls back the stone, and sits in the doorway with his hands out, so that no man can slip out with the flocks. [IX] At dawn, the rams start out to pasture, and he feels the back of every animal that passes.
 
 Odysseus ties the rams together in threes, and binds a man beneath the middle animal of each group. He takes the largest ram for himself and clings underneath it, hands knotted in the fleece. [IX]
 
@@ -237,7 +237,7 @@ Our assessment: even if the guests broke the rules first, nothing in this world'
 Charge: trespass, taking food, and reckless endangerment of his men.
 Motive: curiosity, the hope of gifts, and later, pride.
 Means: his authority as captain.
-Opportunity: his men asked to leave, twice. Once in the cave, once on the water. Both times he said no.
+Opportunity: his men pleaded with him twice. In the cave, to take the cheese and go. On the water, to stop shouting. Both times he refused.
 Defense: he expected the guest law to be honored, and he had just survived a monster.
 Our assessment: by his own admission, staying was the wrong call. And the taunts put every man on that ship back within reach of the giant's rocks.
 
@@ -271,7 +271,7 @@ With the ship pulling away, Polyphemus does the one thing left to a blind man wh
 
 {{W4}}
 
-[V: Witness-statement card: {{W4}}. Citation: "Butler (1900), Book IX". Trimmed with marked ellipses, verbatim segments only, max 40 words; bracketed gloss "[Neptune = Poseidon]" if Butler's names are used.]
+[V: Witness-statement card: {{W4}}. Citation: "Butler (1900), Book IX". Trimmed with marked ellipses, verbatim segments only, max 40 words; bracketed glosses "[Neptune = Poseidon]" and "[Ulysses = Odysseus]" if Butler's names are used.]
 
 He asks that Odysseus never reach home. Or if it is fated that he will, then let him come home late, and in misery, having lost all his men, on someone else's ship, and let him find trouble in his own house. [IX]
 
@@ -327,13 +327,13 @@ But even if you discount every detail Odysseus might have polished, one fact sur
 
 ## NEXT CASE
 
-[V: An island of thick woods; smoke rising from a hidden house. Wolves and lions lying quietly at the door. Pigs grunting.]
+[V: A harbor mouth between sheer cliffs at dusk. Calm water. Ships at anchor inside, close together.]
 
-Next time: a scouting party walks up to a house on a wooded island. Wild animals lie at the door like dogs. Inside, a woman is singing at her loom.
+Next time: the fleet sails within sight of home, close enough to see the fires on the shore. Then the captain falls asleep.
 
-Twenty-two of them go in. None of them walks out on two legs. And the one man who stayed outside, their leader, has to decide whether to run.
+Days later, eleven ships sail into a quiet harbor ringed by cliffs. One captain ties up outside. By nightfall, his is the only ship left.
 
-Case 02. The Witch of Aiaia.
+Case 02. The Ambush at Telepylos.
 
 [V: End screen. File closes. Stamp.]
 
