@@ -331,7 +331,7 @@ But even if you discount every detail Odysseus might have polished, one fact sur
 
 Next time: the fleet sails within sight of home, close enough to see the fires on the shore. Then the captain falls asleep.
 
-Days later, eleven ships sail into a quiet harbor ringed by cliffs. One captain ties up outside. By nightfall, his is the only ship left.
+Days later, eleven ships sail into a quiet harbor ringed by cliffs. One captain ties up outside. When the attack ends, his is the only ship left.
 
 Case 02. The Ambush at Telepylos.
 
