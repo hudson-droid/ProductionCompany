@@ -39,7 +39,9 @@ All files: GitHub `hudson-droid/ProductionCompany`, branch `claude/exciting-noet
 
 - **Paused 2026-12-09 at your request** (new session for ClickUp permissions). Where it stopped:
   - Day 31: documentary style bible v0.1 written ([styles/documentary/STYLE-BIBLE.md](styles/documentary/STYLE-BIBLE.md)); Book 1 script not started; ClickUp task not yet tagged.
-  - Cases 02 and 03: an independent QC/compliance review was still running at pause. If `episodes/s01e02/qc.md` and `episodes/s01e03/qc.md` exist, commit them, apply their fix requests, and re-score; if not, re-run the review.
+  - Cases 02 and 03: independent review finished after the pause and is committed. Case 02 G1 15/20 FAIL, Case 03 G1 16/20 FAIL (2 S2 defects each, sentence-level fixes listed in each `qc.md`); both compliance PASS WITH CONDITIONS. Next: apply fixes, re-score with a separate reviewer.
+  - Pilot ledger fix needed: the poem names one Cyclops victim (Antiphus, Book II), so the S01E01 ledger line "The poem names none of them" is wrong.
+  - Owner decisions surfaced: (a) Butler 1900 quotations contain dashes, which clashes with the no-em-dash house rule; pick one rule for verbatim quotes. (b) Whether the 2018 novel titled "Circe" and its adaptations go on the banned list.
   - Day 25 ClickUp task not yet updated or tagged (scripts for Cases 02 and 03 exist).
   - Next after that: Book 1 script, Day 32 Showrunner schedule SOP, Day 33 weekly review template.
 
