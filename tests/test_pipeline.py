@@ -117,3 +117,37 @@ def test_card_styles():
     assert assemble.card_style("{{W1}}") == "papyrus"
     assert assemble.card_style("A long quotation that clearly runs past sixty characters in total length here") == "papyrus"
     assert assemble.card_style("THE CYCLOPS CASE") == "plain"
+
+
+def test_weekly_report(tmp_path, monkeypatch):
+    from pipeline import reports
+    monkeypatch.setattr(config, "MONTHLY_BUDGET_USD", 100.0)
+    p = tmp_path / "ledger.csv"
+    ledger.log("fal", "video", 60.0, "s01e01", path=p, today=dt.date(2027, 1, 5))
+    ledger.log("anthropic", "api", 20.0, "", kind="estimated", path=p, today=dt.date(2027, 1, 6))
+    ledger.log("fal", "old", 5.0, "s01e01", path=p, today=dt.date(2026, 12, 28))
+    ledger.log("mock", "video", 999.0, "s01e01", kind="mock", path=p, today=dt.date(2027, 1, 5))
+    rep = reports.write_weekly("2027-01-06", path=p, out_dir=tmp_path)
+    assert rep["week_total"] == pytest.approx(80.0)
+    assert rep["month_to_date"] == pytest.approx(80.0)
+    text = (tmp_path / "weekly-2027-01-10.md").read_text()
+    assert "ALERT (75%+)" in text and "s01e01" in text and "—" not in text
+
+
+def test_autonomy_streak(tmp_path):
+    from pipeline import reports
+    log = tmp_path / "autonomy-log.csv"
+    import csv as _csv
+    with log.open("w", newline="") as f:
+        w = _csv.writer(f)
+        w.writerow(reports.AUTONOMY_FIELDS)
+        w.writerow(["2027-01-01", "script", "s01e00", "L1", "yes", "yes", "1", ""])
+        for i in range(10):
+            w.writerow(["2027-01-02", "script", f"s01e{i:02d}", "L1", "yes", "yes", "0", ""])
+        w.writerow(["2027-01-02", "visuals", "s01e01", "L1", "yes", "yes", "0", ""])
+    st = reports.stage_status(log)
+    assert st["script"]["eligible"] and st["script"]["next"] == "L2"
+    assert not st["visuals"]["eligible"] and st["visuals"]["clean_streak"] == 1
+    assert st["publish"]["level"] == "L1"
+    text = reports.autonomy_markdown(dt.date(2027, 1, 9), log)
+    assert "Promote to L2" in text and "9 more clean items" in text

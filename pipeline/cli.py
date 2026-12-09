@@ -1,4 +1,4 @@
-"""Command line: python -m pipeline smoke | render <episode_id> [--live] | frames <episode_id>."""
+"""Command line: python -m pipeline smoke | render <episode_id> [--live] | frames <episode_id> | storyboard <episode_id> | weekly | autonomy."""
 import argparse
 import json
 import shutil
@@ -71,12 +71,21 @@ def main(argv=None):
     sb.add_argument("episode")
     fr = sub.add_parser("frames")
     fr.add_argument("episode")
+    wk = sub.add_parser("weekly", help="finance part of the weekly review (reports/weekly-<date>.md)")
+    wk.add_argument("--week-start", default=None, help="any date in the week (default: last week)")
+    sub.add_parser("autonomy", help="autonomy review from reports/autonomy-log.csv")
     a = ap.parse_args(argv)
     if a.cmd == "smoke":
         rep = smoke()
     elif a.cmd == "storyboard":
         from . import storyboard
         rep = storyboard.write(config.EPISODES / a.episode)
+    elif a.cmd == "weekly":
+        from . import reports
+        rep = reports.write_weekly(a.week_start)
+    elif a.cmd == "autonomy":
+        from . import reports
+        rep = reports.write_autonomy()
     elif a.cmd == "render":
         rep = render(a.episode, a.live, a.style)
     else:

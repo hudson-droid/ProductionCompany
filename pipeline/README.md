@@ -11,6 +11,7 @@ Turns an episode folder into a rendered master with captions, logging every gene
 | Assembly: shot normalization, stills push-in, styled text cards (papyrus quotations, red case stamps, plain titles), concat, narration placement, music ducking, two-pass loudnorm to -14 LUFS, captions (.srt sidecar and embedded) | Done; `make smoke` passes in the cloud build session (30.0 s, -14.0 LUFS, true peak -4.6 dBTP) |
 | QC frame extraction (4 per clip; 1 every 2 s on master) | Done |
 | Live providers: fal.ai (video, image), ElevenLabs (narration) | Written, **not yet run**: request shapes and model IDs are UNVERIFIED until keys exist (Days 3, 4) and the bake-off picks models (Day 10) |
+| Weekly finance report and autonomy review (`weekly`, `autonomy`) | Done, tested; see `sops/WEEKLY-REVIEW.md` and `sops/SHOWRUNNER-SCHEDULE.md` |
 | Music | Mock only; real tracks come from Day 12 (`episodes/<id>/music.wav`) |
 
 ## Commands
@@ -20,6 +21,8 @@ make smoke                                 # 30-second mock episode end to end
 python3 -m pipeline render s01e01          # mock render of a real episode folder
 python3 -m pipeline render s01e01 --live   # paid APIs; needs FAL_KEY, ELEVENLABS_API_KEY, ELEVENLABS_VOICE_ID
 python3 -m pipeline frames s01e01          # QC frames for every generated clip
+python3 -m pipeline weekly --week-start 2027-01-04   # reports/weekly-<Sunday>.md (finance part)
+python3 -m pipeline autonomy               # reports/autonomy-review-<today>.md
 ```
 Requirements: Python 3.11+, ffmpeg 6+ with libx264, libfreetype (drawtext); pytest for tests. On the Mac Mini: `brew install ffmpeg python && pip3 install pytest`.
 

@@ -1,0 +1,4 @@
+date,stage,item,level,qc_pass,owner_reviewed,owner_found_s1_s2,note
+2026-12-09,script,s01e01 v0.1,L1,no,no,,QC 14/20 fail (independent)
+2026-12-09,script,s01e01 v0.3,L1,yes,no,,QC 18/20 pass; awaiting Owner read (Day 15)
+2026-12-09,compliance,s01e01 script,L1,yes,no,,Pass with conditions; awaiting Owner (Day 15)
