@@ -301,7 +301,7 @@ Third, Aeolus's reasoning. He decides the gods hate Odysseus because things went
 
 [V: Card: OUR VERDICT (INTERPRETATION). The Laestrygonians: GUILTY. The crew who opened the bag: GUILTY (the chain of events). Aeolus: NOT GUILTY. Odysseus: CASE OPEN.]
 
-[V: Ledger of the dead. Carried forward: 78 (77 unnamed; one, Antiphus, named in Book II). Telepylos: one scout, and the crews of eleven ships (number not given; our estimate about 500 [E]). Note: "The poem names none of the Telepylos dead."]
+[V: Ledger of the dead. Carried forward: 78 (77 unnamed; one, Antiphus, named in Book II). Telepylos: one scout, and the crews of eleven ships (number not given). Note: "The poem names none of the Telepylos dead."]
 
 One ship left, with perhaps forty-five men aboard. [E] And the next island they reach will look like the safest place they have found yet.
 

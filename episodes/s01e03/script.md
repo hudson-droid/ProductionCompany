@@ -26,7 +26,7 @@ Tonight: a drugging, a transformation, a sword, and an oath.
 
 ## 1. THE SCENE
 
-[V: Ledger of the dead, small text. Carried forward: 78 (77 unnamed), plus one scout and the crews of eleven ships at Telepylos (number not given).]
+[V: Ledger of the dead, small text. Carried forward: 78 (77 unnamed; one, Antiphus, named in Book II), plus one scout and the crews of eleven ships at Telepylos (number not given).]
 
 Our witness is, as always, Odysseus, telling the story years later at a royal feast. This case comes from Book Ten, in his own words. And by now we know his habit: he tells us what he did, and only sometimes why. [X]
 
@@ -281,7 +281,7 @@ What remains open? Why Circe did it at all. The poem never says. And who, if any
 
 [V: Card: OUR VERDICT (INTERPRETATION). Circe: GUILTY (drugging and captivity), crime undone. Odysseus: NOT GUILTY. Eurylochus: NOT GUILTY. The gods: CASE OPEN.]
 
-[V: Ledger of the dead, small text. Carried forward: 78 (77 unnamed), plus one scout and the crews of eleven ships at Telepylos (number not given). Aiaia: no new deaths. Note: "Yet."]
+[V: Ledger of the dead, small text. Carried forward: 78 (77 unnamed; one, Antiphus, named in Book II), plus one scout and the crews of eleven ships at Telepylos (number not given). Aiaia: no new deaths. Note: "Yet."]
 
 And then they stay a full year, feasting on endless meat and sweet wine. [X]
 
