@@ -1,9 +1,9 @@
-# S01E04 The Man Who Fell from the Roof (script v0.2)
+# S01E04 The Man Who Fell from the Roof (script v0.3)
 
-**Series:** The Ithaca Files (working) | **Case:** 04 | **Target runtime:** 20 min | **Status:** script v0.2, Writer agent, 2026-12-09. Revises v0.1 against `qc.md` (D1 to D8) and `compliance.md` (C6, C12; Conditions 4 and 5); see "Changes in v0.2" at the end. Pending QC re-score (G1) and compliance re-check (G2), verbatim fill of W1 to W4 by the Researcher, and line-range checks in `beat-map.md` (all approx., from memory, verify against Murray 1919). Owner skim (Day 25 or later).
+**Series:** The Ithaca Files (working) | **Case:** 04 | **Target runtime:** 20 min | **Status:** script v0.3, Writer, 2026-12-09. v0.2 passed independent QC 19/20; v0.3 applies the re-score's S3 requests (D11 to D13, C17, C18). v0.2 revised v0.1 against `qc.md` (D1 to D8) and `compliance.md` (C6, C12; Conditions 4 and 5); see "Changes in v0.2" at the end. Pending QC re-score (G1) and compliance re-check (G2), verbatim fill of W1 to W4 by the Researcher, and line-range checks in `beat-map.md` (all approx., from memory, verify against Murray 1919). Owner skim (Day 25 or later).
 **Format:** `[V: ...]` visual note; `[X]` book citation; narration is everything else. Narrator: The Examiner.
 **Content note for Storyboard:** the death of a young man. Told, never shown. No body, no figure falling, no figure at or near a roof edge, no neck, no ground beneath the roof, no pyre with a body on it, no ghost with wounds. Use only: the empty roof line, the long ladder, a clay cup, the oar, the mound. Elpenor never appears as a full or recognizable figure; in the land of the dead, at most a pale shape at the edge of lamplight, back to camera. The crew's weeping: seated figures from behind, no faces. Sheep at the rites: tethered and alive only; no sacrifice shown (style bible Section 9).
-**Packaging note (for Packaging and Compliance, not narration; compliance Condition 5, C12):** proposed Shorts titles for this case: "Did anyone miss him?" (keeps the case's open question open), "They called every name. Except his." (the Ismarus roll call against Aiaia) and "His one request from the dead". These replace both entries the SEASON-1 Shorts bank lists for Case 04, which are dropped (one states the open question as fact; the other centers the fall and the wine). No Short, title or thumbnail uses the fall or suggests he chose to fall (Condition 4); Elpenor is described only as the poem does ("the youngest"), never by any word for a child or adolescent; no wine or cup as the selling image; no modern-retelling wording (C8).
+**Packaging note (for Packaging and Compliance, not narration; compliance Condition 5, C12):** proposed Shorts titles for this case: "Did anyone miss him?" (keeps the case's open question open), "At Ismarus they looked back. On Aiaia?" (the Ismarus rite against Aiaia; replaces "They called every name. Except his.", QC D12 and compliance C17) and "His one request from the dead". These replace both entries the SEASON-1 Shorts bank lists for Case 04, which are dropped (one states the open question as fact; the other centers the fall and the wine). No Short, title or thumbnail uses the fall or suggests he chose to fall (Condition 4); Elpenor is described only as the poem does ("the youngest"), never by any word for a child or adolescent; no wine or cup as the selling image; no modern-retelling wording (C8).
 
 ---
 
@@ -159,9 +159,9 @@ And there is a precedent. Go back to Ismarus, the raid at the start of Case 01. 
 
 [V: Witness-statement card: {{W3}}. Citation: "Butler (1900), Book XI". Researcher: verbatim, 40 words max; Elpenor's opening lines naming the cause (a god's ill fate and the wine) and the forgotten ladder. End before the line about his neck. Butler will likely say "Ulysses": keep it and gloss "[Ulysses = Odysseus]" outside the quote.]
 
-He names two causes. A cruel fate from some god, and wine beyond measure. [XI] Then he tells the story of the ladder and the fall in almost the same words Odysseus used in Book Ten. [XI, X]
+He names two causes. A cruel fate from some god, and wine beyond measure. [XI] Then he tells the story of the ladder and the fall in almost the same words Odysseus used in Book Ten. [XI, X] Remember, though: like every word in this case, his statement reaches us through Odysseus, retold at the feast. [XI]
 
-So the two accounts agree on what happened. In our reading, they disagree on why. The captain's version, in Book Ten, points at the man: young, not brave, unsteady. The victim's version points at a god, and at the wine. And neither of them blames the crew.
+So the two accounts, both in Odysseus's telling, agree on what happened. In our reading, they disagree on why. The captain's version, in Book Ten, points at the man: young, not brave, unsteady. The victim's version points at a god, and at the wine. And neither of them blames the crew.
 
 ## 4. THE SUSPECTS
 
@@ -174,7 +174,7 @@ Charge: causing the fall.
 Motive: none. Wine wants nothing.
 Means: he was heavy with it, by both accounts. [X, XI]
 Opportunity: a year of feasting, on meat without end and sweet wine. [X]
-Defense: the whole crew drank on Aiaia for a year, and the poem records only one man falling.
+Defense: the whole crew drank on Aiaia for a year, and the poem records only one man falling. [X]
 Our assessment: a real cause, named by the victim himself. But not the only one.
 
 **Suspect two: Elpenor himself.**
@@ -191,7 +191,7 @@ Motive: haste, and in our reading, fear. They had just learned they were sailing
 Means: the noise of their own departure woke him.
 Opportunity: they were in the house, and then on the beach, with the body behind them.
 Defense: they were following their captain, on a goddess's errand. They were grieving, if for themselves. And the text never says they knew.
-Our assessment: this is the same crew that once called out three times to each of their dead before they would sail. This time, the poem records nothing for him.
+Our assessment: this is the same crew that once called out three times to each of their dead before they would sail. [IX] This time, the poem records nothing for him.
 
 **Suspect four: Odysseus.**
 Charge: as captain, failing to account for every man before he sailed.
@@ -204,8 +204,8 @@ Our assessment: remember how he opens this story: not even from there did I lead
 **Suspect five: Circe's house, and the god Elpenor blames.**
 Charge: supplying the roof, the wine, and, in the victim's words, the evil fate.
 Motive: none stated. The poem never says Circe wished him harm, and Elpenor never names the god.
-Means: a high roof, a long ladder, and a year of wine.
-Opportunity: a year.
+Means: a high roof, a long ladder, and a year of wine. [X]
+Opportunity: a year. [X]
 Defense: after her oath, Circe's house fed and sheltered the crew for a year, and no one else came to harm there. When they come back to bury him, she comes down to the shore with bread, meat and wine. [X, XII]
 Our assessment: Elpenor's own words make a god a suspect. But the poem has already warned us about that. In Book One, Zeus complains that mortals blame the gods for their troubles, when their own recklessness brings them sorrows beyond their share. [I] Without a name, there is no case.
 
@@ -233,7 +233,7 @@ Elpenor tells him how he died. Then he makes his request.
 
 [V: Close, an oar lying on dark sand. Lamplight. No figure.]
 
-He begs him by his wife, his father and his son. When you leave this place, he says, you will put in again at Aiaia. Remember me there. Do not sail away and leave me unwept and unburied, or I may become a cause of the gods' anger against you. Burn me with my armor, whatever I have. Heap up a mound for me on the shore of the grey sea, for a man of hard fortune, so that people not yet born will learn of him. And plant on it the oar I rowed with while I lived, among my companions. [XI]
+He begs him by his wife, his father and his son. When you leave this place, he says, you will put in again at Aiaia. Remember me there. Do not sail away and leave me unwept and unburied, or I may become a cause of the gods' anger against you. Burn me with my armor, whatever I have. Heap up a mound for me on the shore of the grey sea, for an unlucky man, so that people not yet born will learn of him. And plant on it the oar I rowed with while I lived, among my companions. [XI]
 
 He knows they will return to Aiaia before the prophet has said a word. [XI]
 
@@ -302,3 +302,12 @@ Case 05. The Strait.
 | D8 | Twist V note: Odysseus now seated with "sword drawn and held out over it", matching the narration. |
 | C12 / Condition 5 | Packaging note rewritten: proposes "Did anyone miss him?", "They called every name. Except his." and "His one request from the dead"; drops both SEASON-1 Shorts-bank entries for this case; no age words beyond the poem's "youngest"; no wine or cup as selling image; no modern-retelling wording. |
 | Not changed | `{{W1}}` to `{{W4}}` left for the Researcher (D10); line-range verification left for the Researcher (D9). Word count updated (2,936). Beat map bumped to v0.2 to match. |
+
+## Changes in v0.3
+| ID | Change |
+|---|---|
+| D11 | Exhibit four now says Elpenor's statement reaches us through Odysseus, retold at the feast; "the two accounts, both in Odysseus's telling, agree". |
+| D12 / C17 | Shorts title "They called every name. Except his." replaced with "At Ismarus they looked back. On Aiaia?" (the poem records no calling on Aiaia, and the Ismarus rite is not a calling of names). |
+| D13 | [X] added after the repeated figures in The Suspects (177, 207, 208), [IX] after 194. |
+| C18 | Elpenor's plea now reads "for an unlucky man", away from the cadence of a modern retelling (P3). |
+
