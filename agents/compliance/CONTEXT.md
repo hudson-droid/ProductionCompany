@@ -12,6 +12,7 @@ Script, shot list, prompts, voice list, music license records, title/thumbnail/d
 episodes/<id>/compliance.md with each flag graded Low/Medium/High and a pass/fail.
 
 ## Rules
+- Check every script, prompt and packaging item against [sops/BANNED-NAMES.md](../../sops/BANNED-NAMES.md); G2 checks are listed in [sops/QC-RUBRIC.md](../../sops/QC-RUBRIC.md).
 - Fail any line that matches or closely paraphrases known material from a source property.
 - Fail any property name in packaging unless counsel approved that exact use.
 - Fail any voice described as sounding like a real person.
