@@ -239,3 +239,158 @@ Not applicable at script stage. Advisory for G6: the script's packaging note (li
 4. Researcher: D10 (verify all ranges, using the answers above as a starting point; add ~165 to 167 and ~203) and D11 (W1 to W4 verbatim; Murray 1919 for W3 and W4, or rewrite 198 and 258 to 260; glosses; no dashes).
 
 **Verdict: G1 FAIL, 18/20, one open S2 (D1).** Every fact the Writer flagged as least certain holds; the blocking defect is the omitted fear at the smoke, which tilts the evidence on the charge the Verdict upholds. Re-submit v0.2 for re-score; with D1 fixed, D9 trimmed and no new S1/S2, a pass at 18 to 20 is expected (judgment). Not lockable until D10 and D11 are closed and compliance Condition 1 is met.
+
+## Re-score of v0.2 (independent reviewer, 2026-12-09)
+
+**Item reviewed:** `episodes/s01e05/script.md` v0.2 (Writer agent, 2026-12-09, commit 9075874), its "Changes in v0.2" table, and `beat-map.md` v0.2.
+**Reviewer:** QC Inspector (independent instance; did not write v0.1, v0.2, the beat map, or the v0.1 review above). Date: 2026-12-09.
+**References:** `sops/QC-RUBRIC.md`; `styles/true-crime/STYLE-BIBLE.md`; `sops/BANNED-NAMES.md`; `sops/BANNED-NAMES-PROPOSED.md` (P1 to P3, not yet in force); the v0.1 review above and `compliance.md`; `episodes/s01e01/script.md` (v0.3), `episodes/s01e02/script.md` (v0.2), `episodes/s01e03/script.md` (v0.2) and `episodes/s01e04/script.md` (v0.3) for cross-episode consistency only; `styles/true-crime/SEASON-1.md` (Case 05 rows, lines 15 and 39); `styles/true-crime/VOICE.md`.
+**Fidelity basis:** the reviewer's own knowledge of *Odyssey* Book XII (and IX, X, XI). All Greek line numbers are approximate and **from memory**, to verify against Murray 1919 (original edition). Greek wording and any wording attributed to Butler 1900 is also **from memory** and was not checked against a text in this session. Everything marked "Judgment" is the reviewer's opinion. Script line numbers below refer to v0.2.
+
+### Summary
+
+| Gate | Status | Score |
+|---|---|---|
+| G1 Script | **PASS** (0 open S1/S2) | **19 / 20** (v0.1: 18 / 20, FAIL on D1) |
+| G2 Compliance | See `compliance.md`, "Re-check of v0.2 (2026-12-09)": PASS WITH CONDITIONS | pass/fail |
+| G3 to G6 | Not applicable (no media yet) | n/a |
+
+Defects: **S1: 0. S2: 0 open** (D1 fixed). **S3 open: 5** (D10 and D11 pending research; D12 to D14 new, all short Writer fixes). D2 to D9 fixed.
+Missed defects (Owner-found S1/S2 that QC missed): none recorded. For the record (not "missed defects" under the rubric, since none is Owner-found or S1/S2): D12 and D14 were already in v0.1, and the v0.1 review marked the D12 line "Correct as far as the speech goes"; D13 is new, created by a v0.2 length cut.
+Projection: with 19/20 here, G3 to G6 need 61/80 (about 76%) to reach 80/100.
+**Not yet lockable:** D10 (line ranges) and D11 (W1 to W4) are pending research, and compliance Condition 1 is open.
+
+### Word count and runtime
+
+Method unchanged from the v0.1 review. The reviewer's own counter reproduces 3,368 for v0.1 (commit d7c0537) and 2,956 for `episodes/s01e04/script.md` v0.3, and gives the same total and section figures for v0.2 as the Writer's footer (line 309).
+
+| Section | v0.1 words | v0.2 words | v0.2 minutes at 150 wpm | Style bible target |
+|---|---|---|---|---|
+| Cold open | 66 | 66 | 0.4 (about 26 s) | 0:45 |
+| 1. The Scene | 625 | 458 | 3.1 | about 3 min |
+| 2. The Timeline | 648 | 619 | 4.1 | about 4 min |
+| 3. The Evidence | 598 | 658 | 4.4 (about 5.2 with W1 to W3 at the cap) | about 4 min |
+| 4. The Suspects | 565 | 564 | 3.8 | about 4 min |
+| 5. The Twist | 352 | 348 | 2.3 (about 2.6 with W4) | about 2 min |
+| 6. The Verdict | 461 | 366 | 2.4 | about 2 min |
+| Next case | 53 | 56 | 0.4 (about 22 s) | 20 to 30 s |
+| **Total** | **3,368** | **3,135** | **20.9 min** | 2,700 to 3,600 words; 18 to 25 min (model assumes 20) |
+
+With W1 to W4 at the 40-word cap: at most about 3,295 words (22.0 min), plus title card and holds. Inside the range and about 300 words under the ceiling, with room for the D12 to D14 fixes (net about +10 words). Scene and Verdict are now within about 0.4 min of target. Advisory (not a defect): The Evidence runs about 1.2 min over its target once W1 to W3 are filled, because the D1 and D2 additions land there; the Editor should watch pacing in that act.
+
+### Hook check
+
+Lines 14 to 16 unchanged from v0.1: crime by word 9 (about 3.6 s), open question complete by word 36 (about 14.4 s). **Pass.** The G5 advisory from v0.1 stands (no pre-roll; the case stamp after the question).
+
+### Status of v0.1 defects
+
+| ID | Sev. | Status | Evidence in v0.2 |
+|---|---|---|---|
+| D1 | S2 | **Fixed** | 112: "The men are afraid. The oars fly out of their hands, and the ship stops dead in the water. [XII]" (XII ~201 to 205, from memory). 192: "Set beside it what he had just seen. When the smoke and the roar came, by his account, fear took the oars out of the men's hands and stopped the ship. [XII]" 235: "The crew had already dropped their oars in fear once, at the smoke. [XII]" 282 (second point) now includes it. 284: the caution lists "the crew's fear" among what reaches us in his telling and ends "Every claim, for him or against him, is his own." 286: "Only he says so, and he is our only witness" is gone; now "Fear stopped the ship once, at the smoke. [XII] Whether the truth would have done it again, the text cannot say." Re-read of the whole script for anything else that contradicts the poem on this point: none. 188 ("Frightened rowers may stop rowing"), 190 ("It says he feared they would"), 232 ("by his own account, to keep them rowing") and the open question all agree with the record. The Writer's reason for not using "The one time we see the crew afraid" is sound: pale fear also seizes them in the strait (126; XII ~243), and they look at Charybdis "in fear" (XII ~244). "Once" at 235 and 286 counts stops of the ship, which is accurate. |
+| D2 | S3 | **Fixed** | 174: "In fairness, he says he told them each thing, and that the ship reached the Sirens' island as he spoke. [XII]" Matches XII ~165 to 167 (the imperfect "while I was telling" supports "as he spoke", from memory). 176: same verb at ~158 and ~160, hedged "As far as we can tell", anchored to the Greek, not to Butler. Card 180 adds "He says he told them each thing." |
+| D3 | S3 | **Fixed** | 142: "about the cave, or what lived in it". 292: "the man who said nothing to his crew about Scylla". Scan: no remaining "nothing about the cliff". |
+| D4 | S3 | **Fixed** | 258: "The one man aboard who, as far as the poem tells us, knew about Scylla". |
+| D5 | S3 | **Fixed** | 292: "In Circe's arithmetic, they were the smaller loss. [XII]" Beat map "Claims checked" row updated. |
+| D6 | S3 | **Fixed** | 154: "She gives it as a reason, and she has just told him the choice of route is his. [XII]" 198: "In our reading, he offers that escape as proof that they can trust him." |
+| D7 | S3 | **Fixed** | 38 "never counts in full" ([E] note updated); 225 "rocks that, Circe says, only one ship had ever passed"; 276 "the advice of Circe, his only guide to the strait"; 300 "A prophet and a goddess have warned Odysseus". |
+| D8 | S3 | **Fixed** | V 30 and V 294: "plus Elpenor at Aiaia (named)"; beat map line 122 matches. Showrunner still to record the extended wording as series standard for Case 06 onward (not a Writer edit). |
+| D9 | S3 | **Fixed** | 3,135 words (20.9 min), 22.0 min with cards at the cap. Footer total and section figures verified exact. Crew-size line (38) and frame caution (284) kept. Cuts listed in Writer note 317 lose no evidence the case relies on. |
+| D10 | S3 | **Open, pending research (correctly left)** | "Verified" columns still empty. Beat map v0.2 adds ~165 to 167 (beat 22) and ~203 (beat 27) as requested, marked from memory. |
+| D11 | S3 | **Open, pending research (correctly left)** | W1 to W4 still placeholders. W3 and W4 V notes (186, 246) now require Murray 1919 (original edition) with citation "Murray (1919), Book XII", and tell the Researcher to return to the Writer rather than fill from Butler. W1 notes the likely "Neptune" gloss; W2 ends before the Sirens. Matches compliance Condition 1. |
+
+### Fresh read: requested focus
+
+| Check | Result |
+|---|---|
+| Details the poem does not give, stated as fact | One: the briefing is said to include "Wax for their ears" (88), and the Verdict says he "told them" about wax (282). The speech (XII ~154 to 164) has no wax; he stops their ears himself later (~173 to 177). See D12. No invented time, duration, motive, name or witness elsewhere; the only time words remain the poem's (dawn, after dark, at night) and the series frame. |
+| Unlabeled interpretation | None new. New lines are hedged ("may have been cut short", 174; "As far as we can tell", 176; "by his account", 192; "the text cannot say", 286). The prow sentence (250) understates a reason the poem gives (D14). |
+| Absolutes | One new, created by a v0.2 cut: "the poem never describes them" (54), see D13. Others scoped or attributed: 58, 66, 210, 225 (Circe's claims), 142 ("records no word"), 252 ("The last time this series used that word": true; Case 04 is the last prior use, and Case 03's "forgotten Ithaca", line 290, comes before it), 264 and 292 ("As far as we can find"). Accepted as in v0.1: "The poem never names what it was" (112), "Every eye is on Charybdis" (130; the poem's "we looked toward her"). |
+| Figures marked [Book] or [E] | Pass. Every narration paragraph with a figure carries a citation, repeats included (14, 20, 38 [E], 46, 52, 66, 70, 74, 86, 88, 104, 108, 130, 134, 154, 160, 164, 172, 176, 190, 196, 198, 207 to 210, 215, 220, 225, 227, 231, 234, 235, 248, 254, 258, 260, 262, 266, 274, 276, 278, 282, 286, 292, 300). "Four suspects" (204) and "Two things" (286) are structural counts, not claims about the poem. Ledger V notes cited. |
+| Odysseus's telling at the Phaeacian feast | Pass. Stated at 20, 32, 188, 192 ("by his account", attached to the new D1 evidence), 232, 234, 256 and 284 (which now names the crew's fear). The Phaeacians are not named, consistent with Cases 01 to 04 ("a royal feast"). |
+| Later-tradition Sirens or Scylla imagery | None. v0.2 cut the "Later artists" sentence; no bodies, wings, birds, mermaids, names, parents or death-by-listening; Scylla is Homer's only (puppy voice, twelve feet, six necks, three rows of teeth); no transformed nymph, dogs at the waist, Circe's jealousy or Charybdis as a giant mouth. Content note bars all of it on screen. |
+| Em dashes (U+2014) | **None** in the script or beat map; no en dashes either; both files are pure ASCII (byte scan). |
+| Modern-translation or modern-retelling wording | None recognized (judgment, from memory). New wording is original or a literal rendering of short Greek phrases also in Butler or Murray: "great glory of the Greeks" (*mega kudos Achaion*, ~184; Murray's "great glory of the Achaeans", public domain), "each thing" (*ta hekasta*, ~165), "she bids us ... she bids me alone to hear" (*anogei*, *enogei*, ~158, ~160). See `compliance.md` re-check. |
+| Packaging stating the open question as fact | Pass for the three proposed Shorts titles and the cold-open Short rule (line 6). The note's rationale "he says only that he forgot" is slightly too narrow (D14, compliance C15). The Verdict card wording "a choice of six, made without them" (288) is labeled INTERPRETATION and must stay on that card (compliance C16). |
+| Cross-episode consistency | Pass; see table below. |
+
+### Fidelity of changed and new lines
+
+| Line(s) | Claim | Verdict | Approx. Greek lines (from memory) |
+|---|---|---|---|
+| 32 | All of it, even Circe's words, reaches us in his voice | Correct | IX ~1 to 38; XII |
+| 36 | Back to Aiaia from the land of the dead; Elpenor's funeral | Correct; matches S01E04 254 | XII ~1 to 15 |
+| 40 | Circe comes down with bread, meat and red wine; at dawn you sail; I will show you the way | Correct (handmaids omitted, harmless) | XII ~16 to 27 |
+| 42 | After dark, men asleep by the ship; she leads him apart and asks everything; he tells | Correct | XII ~29 to 36 |
+| 48, 50 | Sirens: unknowing approach, never home to wife and children; meadow; heap of bones of men left to rot; wax; bound standing; tighter | Correct | XII ~39 to 54 |
+| 54 | The poem never describes them | Too broad after the cut (D13) | XII ~39 to 54, ~158 to 191 |
+| 56, 58 | Circe will not choose; Wandering Rocks, only one ship through (attributed) | Correct | XII ~55 to 72 |
+| 66, 74 | Puppy voice; twelve feet, six necks, three rows of teeth; no crew unharmed; better six than all | Correct | XII ~85 to 110 |
+| 88 | Briefing: "Wax for their ears. Ropes for him. ... more ropes." | Wax is not in the speech (D12) | XII ~158 to 164; wax ~173 to 177 |
+| 92 | As they come up to the island the wind drops | Correct | XII ~166 to 169 |
+| 102 | "great glory of the Greeks" | Correct | XII ~184 |
+| 112 | The men are afraid; oars fly; ship stops | Correct (D1 fixed) | XII ~201 to 205 |
+| 120 | "stop rowing and huddle down inside the ship" | Correct (closer to "leave off rowing") | XII ~224 to 225 |
+| 160 | Stubborn man; immortal evil; arming by the cliff, as many again; Crataiis | Correct | XII ~115 to 126 |
+| 172 to 176 | "first"; each thing; arrival as he spoke; same verb, hedged | Correct as hedged | XII ~154 to 167 |
+| 192 | By his account, fear took the oars and stopped the ship | Correct | XII ~201 to 205 |
+| 196 | Case 04: how he woke the crew on Aiaia, the morning they left Elpenor | Correct; matches S01E04 72 | X ~546 to 547; XII ~207 |
+| 225, 227 | Circe's claims attributed | Correct | XII ~59 to 72, ~105 to 107 |
+| 235 | Crew dropped their oars in fear once, at the smoke | Correct | XII ~203 |
+| 248 | Circe: Scylla cannot be fought; arming by the cliff could cost six more | Correct | XII ~116 to 123 |
+| 250 | "He adds one more detail: he expected Scylla to appear at the prow first. The text never says why he wanted to be standing there when she did." | The poem gives this as his reason for the place (D14) | XII ~229 to 231 |
+| 262 | Six dead, not twelve; armor cost no one else, saved no one | Correct as hedged | XII ~244 to 259 |
+| 274 to 278 | Scylla immortal, unfightable; route was Circe's advice; Circe said it would cost six | Correct; inside the labeled verdict | XII ~98 to 123 |
+| 282 | Counter-evidence: no crew unharmed; fear at the smoke; "told them ... wax for the Sirens"; confessed | Correct except "told them ... wax" (D12) | XII ~98 to 100, ~173 to 177, ~203, ~223 to 225 |
+| 284, 286 | Caution includes the crew's fear; fear stopped the ship once | Correct | IX ~1 to 38; XII ~203 |
+| 292 | None of the six named; Circe's arithmetic; strong; called his name | Correct | XII ~109 to 110, ~246 to 250 |
+| 300, 302 | A prophet and a goddess warned him; he tells the crew; winds, food, sleep | Correct | XI ~104 to 115; XII ~127 to 141, ~271 to 276, ~325 to 338 |
+
+### Cross-episode consistency (v0.2)
+
+| Item | Case 05 v0.2 | Earlier episodes | Result |
+|---|---|---|---|
+| Ledger | V 30, V 294: 78 (77 unnamed; Antiphus), one scout and eleven crews at Telepylos, Elpenor at Aiaia (named); the strait 6 (unnamed) | S01E02 34, 304; S01E03 29, 284; S01E04 30, 268 ("Aiaia: 1, Elpenor (named)") | Consistent |
+| Crew estimate | "a little over forty" [E], from Case 02 less Elpenor | S01E02 208, 306 ("about forty-five", "perhaps forty-five" [E]); S01E03 284 (no new deaths) | Consistent |
+| Narrator frame | Royal feast, hosts whose ship he needs, years later | S01E01 34; S01E02 30; S01E03 31; S01E04 32 | Consistent |
+| "Standing beside each man" | 196 to 198: how he woke the crew on Aiaia; "closest thing ... to a headcount" | S01E04 72, 136 | Consistent |
+| Perimedes and Eurylochus | "held the animals at the edge of the world in Case 04" (108) | S01E04 104 ("the edge of the world"), 106 | Consistent |
+| "Forgot" | 252: last used for a young man and a ladder | S01E04 20, 62, 82, 140, 186, 250; S01E03 290 ("forgotten Ithaca") precedes Case 04 | Consistent |
+| Case 04 teaser | Circe leads him apart at night after the funeral; singers; a monster takes six; he tells the crew of the singers, not the monster | S01E04 274 to 276 | Consistent. Note for the Owner only: Case 04's teaser says the song "draws sailors to their deaths", while Case 05's card says the poem gives "No account of how a listener dies". Not a contradiction (the poem implies death without saying how), and Case 04 is not under review here. |
+| Cyclops reference | "when the Cyclops shut us in his cave" (116) | S01E01 | Consistent; the Case 01 verdict callback was cut (D9), which removes no needed link |
+| Pronunciations | PERIMEDES and CRATAIIS still marked [E] | `styles/true-crime/VOICE.md` has SCYLLA and CHARYBDIS only (lines 31, 32) | Voice agent adds the two names (carried over) |
+
+### New defects (v0.2)
+
+- **D12 (S3), lines 88 and 282.** Quotes: "Then he tells them about the Sirens. Wax for their ears. Ropes for him. And if he begs to be freed, more ropes. [XII]" (88); "Third: he told them what they could act on: wax for the Sirens, oars for the strait. [XII]" (282). **Finding:** the briefing (XII ~154 to 164) tells the crew that Circe bids them avoid the Sirens' voice and meadow, that she bade him alone hear, and to bind him and bind him tighter if he begs. It says nothing of wax; he cuts and kneads the wax and stops their ears himself after the wind drops (~173 to 177). Butler's version, as recalled, has no wax in the speech either. The script's own beat map (beat 21) correctly lists the speech without wax, so line 88 does not map to its beat. A detail the poem does not give, stated as fact, in the speech Exhibit two analyses. It does not change the case (if anything the poem's version fits the Examiner's reading), but a viewer checking Butler finds no wax in the speech. Already in v0.1; the v0.1 review marked it correct. **Fix:** 88: "Then he tells them about the Sirens. Keep clear of their voice. Ropes for him. And if he begs to be freed, more ropes. [XII]" 282: "Third: he gave them what they could act on: wax for the Sirens, oars for the strait. [XII]" (the wax he gave with his own hands, ~177). No word-count impact.
+- **D13 (S3), line 54.** Quote: "As far as we can find, the poem never describes them, so neither do we. [XII]" **Finding:** v0.1 scoped this to bodies ("Later artists gave the Sirens bodies. As far as we can find, the poem never does"). The v0.2 cut removed the scope, so the line now says the poem never describes the Sirens at all, straight after narration describing where they sit, the bones around them and (in the card) that they are a pair, and before the Timeline describes their song and what they claim to know (102). The card's right column ("No description of their bodies") carries the intended meaning on screen, but the narration, which is what audio-first viewers hear, is broader than the poem. **Fix:** "As far as we can find, the poem never says what they look like, so neither do we. [XII]" (+3 words).
+- **D14 (S3), line 250; packaging note, line 6.** Quotes: "He adds one more detail: he expected Scylla to appear at the prow first. The text never says why he wanted to be standing there when she did." (250); "which promises a motive the poem never gives: he says only that he forgot" (6). **Finding:** in the poem the prow sentence is his reason for the place: he went onto the foredeck at the prow, "for from there I expected Scylla of the rock to appear first, who was to bring woe to my companions" (XII ~229 to 231, Greek roughly *enthen gar min edegmen prota phaneisthai*, from memory). Calling it "one more detail" and then saying the text never says why he wanted to be there reads as if the poem gave no reason, when it gives one for the place, and names Scylla as the bringer of harm to his men in the same breath. What the poem does not give is what he meant to do when she appeared, or why he armed. The Twist's reading survives intact. The packaging note's "he says only that he forgot" has the same gap (the title it justifies, "Told not to fight. He armed anyway.", is still accurate). Already in v0.1. **Fix:** 250: "He gives a reason for the place: he expected Scylla to appear at the prow first. [XII] What he meant to do when she did, the text never says." Packaging note: "...which promises a motive the poem never gives: for the arming he says only that he forgot." Beat map "Claims checked" row ("Why he armed and went to the prow") to match.
+
+### G1 score (20)
+
+| Criterion | Points | Reason |
+|---|---|---|
+| Hook | 4 / 4 | Unchanged: crime by word 9, open question complete by word 36 (about 14.4 s). |
+| Fidelity | 3 / 4 | D1 (S2) fixed with the poem's own evidence, framed as his telling, and the open question kept open; D2 to D7 fixed correctly; nothing else in the script contradicts the poem on the crew's fear. Lost a point for: wax placed in the briefing and in what he "told" them (D12); one absolute widened by a cut (D13); the prow reason understated (D14); line ranges still unverified (D10). |
+| Style | 4 / 4 | Full case-file structure; three quotation cards in The Evidence and one in the Twist; two honesty cards (52, 180); four complete suspects; verdict labeled (270, 272, 288) with four counter-evidence points, a witness caution and two open items; persona, plural POV, dry humor (224, 302); killing told in one plain sentence, never shown; no em dashes. |
+| Originality | 4 / 4 | Judgment, from memory: all narration original; new v0.2 wording original or literal renderings shared with Butler or Murray; "pride of the Greeks" replaced (C5). Assumes W1 to W4 filled verbatim (D11). |
+| Length and flow | 4 / 4 | 3,135 words (20.9 min) before cards, about 22.0 min with cards at the cap: inside 18 to 25 min and under the ceiling with room for fixes; Scene and Verdict near target; clear act turns (armor planted at 122 and 236, paid off in the Twist); labeled verdict; teaser about 22 s. Evidence pacing advisory above. |
+| **Total** | **19 / 20** | Pass bar (at least 16/20 and zero open S1/S2): **met**. |
+
+### Style bible Section 13 checks (v0.2)
+
+| Check | Result |
+|---|---|
+| Hook within 15 s | **Pass** (about 14.4 s) |
+| At least one "What the text says / What it doesn't" card | **Pass** (52, 180) |
+| On-screen quotations verbatim Butler or Murray, cited | **Pending** (D11); W3 and W4 now routed to Murray 1919 |
+| No face close-ups requiring lip-sync | **Pass at script level** |
+| Verdict labeled as interpretation | **Pass** (270, 272, 288) |
+
+### Fix requests (v0.3 or pre-lock edit)
+
+1. Writer: D12 (two small wording changes), D13 (three words), D14 (one sentence, one packaging-note clause, one beat-map row). None blocks G1.
+2. Showrunner (carried over, still open): mark Case 05 Shorts-bank entries 1 and 3 superseded in `styles/true-crime/SEASON-1.md` line 39 (unchanged as of this review), and record "plus Elpenor at Aiaia (named)" as the series-standard ledger wording for Case 06 onward.
+3. Voice agent: add PERIMEDES and CRATAIIS to `styles/true-crime/VOICE.md`.
+4. Researcher: D10 (verify all ranges against Murray 1919, including ~165 to 167, ~203, ~229 to 231 and the absence of wax at ~154 to 164) and D11 (W1 to W4 verbatim; Murray for W3 and W4; glosses; no dashes).
+
+**Re-score verdict: G1 PASS, 19/20, zero open S1/S2.** D1 is fixed: the crew's fear at the smoke is now in the Timeline, the evidence, the defense and the counter-evidence, it is framed as part of his telling, and "Only he says so" is gone; nothing else in v0.2 contradicts the poem on that point. Three new S3s (D12 to D14) are recommended before lock. Script may proceed to storyboard. Not lockable until D10 and D11 are closed and compliance Condition 1 is met.

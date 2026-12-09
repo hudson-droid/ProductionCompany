@@ -101,3 +101,63 @@ Section 9 allows killing "narrated; aftermath implied" and forbids "visible woun
 - C8: the slate wording "a choice to sacrifice six men" in the style bible Section 11 table and `SEASON-1.md` line 15 is an internal working line, not packaging, but Packaging should not lift it.
 
 **Verdict: PASS WITH CONDITIONS.** No High flags; Medium C1 escalated. Script may proceed to v0.2 and storyboard; it may not lock until Condition 1 is met.
+
+## Re-check of v0.2 (2026-12-09)
+
+**Item reviewed:** `episodes/s01e05/script.md` v0.2 (commit 9075874), its "Changes in v0.2" table, and `beat-map.md` v0.2. Still no shot prompts, voice list, music records or packaging.
+**Reviewer:** Compliance Reviewer (independent instance; did not write v0.1, v0.2, or the v0.1 review above). Date: 2026-12-09.
+**Checked against:** as for v0.1: Governance Section 7 (rules 1 to 9); `sops/BANNED-NAMES.md` (including the Section 2 clarification pending Owner approval); `sops/BANNED-NAMES-PROPOSED.md` P1 to P3 (proposed, not yet in force); style bible Sections 3, 8, 9, 10 and 12; `styles/true-crime/SEASON-1.md` (Case 05 rows). Not legal advice. Phrase checks against modern translations and modern retellings rely on the reviewer's memory; no licensed texts were available. Script line numbers refer to v0.2.
+
+### Status of v0.1 flags and conditions
+
+| ID | Grade | Status | Evidence in v0.2 |
+|---|---|---|---|
+| C1 | Medium | **Open, correctly pending** (escalation stands) | W1 to W4 still placeholders (150, 168, 184, 244). V notes 186 and 246 now require Murray 1919 (original edition, not the 1995 revision) for W3 and W4, with citation "Murray (1919), Book XII", and bar any Butler fill without a Writer rewrite first; W1 and W2 cite "the translation actually used"; W1 notes the likely "Neptune" gloss; W2 ends before the Sirens; dash rule repeated. Beat map witness table matches. P2 (dash handling) still awaits the Owner. |
+| C2 | Low | **Unchanged, compliant** | The killing is still one plain sentence (134); "a great heap of bones of men left to rot" (48) is one clause; the content note still bars every frame that would show a death, Scylla, blood or bones. |
+| C3 | Low | **Met at script level** | The one narration mention of later tradition was cut; 54 now says only that the poem does not describe them (QC D13 asks for a narrower wording; no compliance effect). Song paraphrased in narration, never on a card; V 100 and the content note bar lyrics, singing voice and vocal pads. |
+| C4 | Low | **Met at script level** | Scylla and Charybdis described from the poem only, narrated; V 68, 128 and 132 show cliff, cloud, cave mouth and water only. |
+| C5 | Low | **Fixed** | 102: "great glory of the Greeks" (the stock epithet *mega kudos Achaion*, close to Murray 1919, public domain). "pride" no longer appears in narration. |
+| C6 | Low | **Met at script level** | No Kafka title or "silence" next to "Sirens" in narration or the packaging proposals; "Argo" cut from narration (it now appears only in notes, as a prohibition); no Circe-made-Scylla story; the packaging note (line 6) now states each prohibition. |
+| C7 | Low | **Met at script level** | Content note (line 5) now tells Storyboard and Visuals never to copy the film sentence or any reference to the film into a shot list, prompt or negative prompt, and gives the replacement negatives. Enforcement moves to Condition 3 at the prompt stage. |
+| C8 | Low | **Partly met** | Packaging note adopts the three compliant titles, drops "He didn't warn them" and "Why he armed himself anyway", bans "sacrifice" in any form and the slate line, keeps the cold-open Short's question. Still open: `styles/true-crime/SEASON-1.md` line 39 still lists the old Shorts-bank entries and line 15 still carries "He knew six men would die. He chose not to tell them." and "A captain's choice to sacrifice six"; the Showrunner has not marked them superseded. One rationale clause in the note needs narrowing (C15). |
+| C9 to C14 | Low | **Unchanged** | No new true-crime devices; Circe non-intimate (42, V 44); "voice like" still only the beat map's description of Scylla (beat 12 wording now "her voice is that of a newborn puppy", no scan hit in the beat map); prey narrated only (208), cattle alive (V 298); series title still pending the brand check; not made for kids. |
+| Condition 1 | | **Open** (before lock) | See C1. |
+| Condition 2 | | **Met** (judgment, from memory) | See "Fresh scan" below. |
+| Conditions 3 and 4 | | **Met in script notes**; open for storyboard, prompts and music | Content note and V notes carry every item of 3(a) to 3(i) and 4. |
+| Condition 5 | | **Open (G6)**; amended by C15 and C16 below | Script-side wording in place; SEASON-1 rows still to be superseded by the Showrunner. |
+| Conditions 6 to 9 | | **Open** | Brand check; "not made for kids"; disclosure (sources line now adds A. T. Murray (1919), line 6, as Condition 8 requires if Murray is used); re-run G2 on later assets. |
+
+### New flags (v0.2)
+
+| ID | Grade | Line(s) | Rule | Finding | Action |
+|---|---|---|---|---|---|
+| C15 | Low | 6 (packaging note); 250 | Gov 7.5; QC-RUBRIC G6 Accuracy | The note justifies "Told not to fight. He armed anyway." by saying the bank title "promises a motive the poem never gives: he says only that he forgot". In the poem he also gives a reason for standing at the prow: he expected Scylla to appear there first (XII ~229 to 231, from memory). The title itself stays accurate; the risk is that Packaging lifts "he says only that he forgot" into a description. QC logs the narration side as D14 (S3). | Condition 5 amended: if a description explains the arming, it says "he says he forgot Circe's command", not "he only says he forgot"; note clause narrowed as in QC D14. |
+| C16 | Low (advisory) | 288 (Verdict card) | Gov 7.5; style bible 12 (verdict tease is "the question without the answer"); C8 | The card reads "GUILTY OF THE SILENCE (a choice of six, made without them)". On the labeled INTERPRETATION card inside the episode this is compliant. Lifted into a thumbnail, title or Short without the label, "a choice of six" would state the episode's verdict as fact and sits close to the banned slate line "a choice to sacrifice six". Present in v0.1; not flagged then. | Condition 5 amended: no verdict-card wording ("GUILTY", "a choice of six", "made without them") in titles, thumbnails, descriptions, tags or Shorts; the verdict-tease Short keeps the question without the answer. |
+
+### Fresh scan of v0.2
+
+**Banned-names scan (script and beat map, case-insensitive).** "Odysseus", "Circe", "Sirens", "Homer", "*Odyssey*" (the poem): allowed, never next to "film", "movie", "2026", "trailer", "cast", a studio, director or game title in narration. "film" (8 script hits), "2026" (4), "cast" (2), "sacrific" (4), "Silence of" (2), "Argo" (3): all in the content note, packaging note, Writer notes or changes table, as protective prohibitions or header dates; none in narration or a V note meant for a prompt (C7 still governs the film sentence). "Argo": beat map 4 hits (beat 10 description and notes, unsure list), the poem's ship, allowed. "Ulysses": beat map 2 hits, gloss instructions only. "Green": V 100 "a low green island", false positive (not the translator). "pride": changes table only. No inspiration property, modern adaptation title, modern translator, real person, "in the style of" or "voice like" wording in narration or V notes. No "Pound", "Canto", "no fortune", "name to come" or "Kafka".
+
+**Dashes.** No em dashes (U+2014) or en dashes in the script or beat map; both files are pure ASCII (byte scan).
+
+**Modern-translation and modern-retelling wording (Condition 2).** The v0.2 rewrites (32, 36, 40, 42, 46, 48, 50, 54, 56, 58, 66, 74, 78, 92, 102, 112, 154, 158, 160, 172 to 178, 188, 192, 196 to 198, 218 to 219, 225, 227, 235, 248, 250, 258, 260, 262, 274 to 286, 292, 300) are original paraphrase or literal renderings of short Greek phrases also found in Butler 1900 or Murray 1919 (judgment, from memory): "great glory of the Greeks", "each thing" (*ta hekasta*), "she bids us ... she bids me alone to hear" (*anogei*, *enogei*), "Stubborn man", "an immortal evil", "pale fear", "by name, for the last time", "the most pitiful thing his eyes ever saw". None recognized as distinctive to Wilson, Fagles, Fitzgerald, Lattimore, Lombardo, Rieu, Green or Mendelsohn, to Pound's Canto I (Book XI, not used here), or to Kafka's Sirens story.
+
+**Content limits (Section 9).** Unchanged from v0.1 and compliant: killing one plain sentence (134), never shown; no blood, body, seizure or reaching hands in any V note (V 132 lists them as prohibitions); bones one narrated clause, never in frame (V 100); Sirens never shown; Circe non-intimate; animals unharmed; armor and spears upright, never used. New D1 lines (112, 192, 235, 282, 286) describe fear and dropped oars only. No self-harm, sexual or graphic content added.
+
+**Other.** The packaging note no longer contains any banned or risky title. Description sources line (line 6) adds A. T. Murray (1919) because W3 and W4 are to come from Murray, as Condition 8 requires.
+
+### Section 7 rule-by-rule (v0.2, script stage)
+
+| Rule | Status |
+|---|---|
+| 7.1 Source text | Pending (W1 to W4, C1) |
+| 7.2 Style as loose inspiration | Pass (C9) |
+| 7.3 Every line original | Pass (judgment; Condition 2 met) |
+| 7.4 No real-person likeness or voice | Pass at script stage; re-check the voice list and character sheets |
+| 7.5 No property names in packaging | Not yet applicable; Condition 5 (C8, C15, C16) |
+| 7.6 Music | Not yet applicable; Condition 4 |
+| 7.7 Disclosure | Not yet applicable (Condition 8) |
+| 7.8 Not made for kids | Condition 7 |
+| 7.9 Compliance gate logged | This file |
+
+**Verdict: PASS WITH CONDITIONS.** No High flags. Medium C1 (witness statements, now routed to Murray 1919 for W3 and W4, and the P2 dash rule) remains escalated to the Owner. C5 fixed; C3, C4, C6 and C7 met at script level; C8 partly met (SEASON-1 rows still to be superseded by the Showrunner); new Low flags C15 and C16 amend Condition 5. Script may proceed to storyboard; it may not lock until Condition 1 is met.
