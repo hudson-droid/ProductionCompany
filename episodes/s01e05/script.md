@@ -1,9 +1,9 @@
-# S01E05 The Strait (script v0.2)
+# S01E05 The Strait (script v0.3)
 
-**Series:** The Ithaca Files (working) | **Case:** 05 | **Target runtime:** 20 min | **Status:** script v0.2, Writer, 2026-12-09. Revises v0.1 against `qc.md` (G1 FAIL 18/20; D1 S2, D2 to D9 S3) and `compliance.md` (PASS WITH CONDITIONS; C5, C6, C7, C8; Conditions 1, 2, 3, 5 and 8 where they touch script wording or notes); see "Changes in v0.2" at the end. Pending QC re-score (G1) and compliance re-check (G2), verbatim fill of W1 to W4 by the Researcher (W3 and W4 from Murray 1919, original edition), and line-range checks in `beat-map.md` (all approx., from memory, verify against Murray 1919). Owner skim later.
+**Series:** The Ithaca Files (working) | **Case:** 05 | **Target runtime:** 20 min | **Status:** script v0.3, Writer, 2026-12-09. v0.2 passed independent re-score 19/20; v0.3 applies D12 to D14. v0.2 revised v0.1 against `qc.md` (G1 FAIL 18/20; D1 S2, D2 to D9 S3) and `compliance.md` (PASS WITH CONDITIONS; C5, C6, C7, C8; Conditions 1, 2, 3, 5 and 8 where they touch script wording or notes); see "Changes in v0.2" at the end. Pending QC re-score (G1) and compliance re-check (G2), verbatim fill of W1 to W4 by the Researcher (W3 and W4 from Murray 1919, original edition), and line-range checks in `beat-map.md` (all approx., from memory, verify against Murray 1919). Owner skim later.
 **Format:** `[V: ...]` visual note; `[X]` book citation; narration is everything else. Narrator: The Examiner.
 **Content note for Storyboard:** six men are killed by a monster. Told, never shown. The monster attack is shown as shadow and water only: a shadow crossing the wet deck and the sea, spray, the dark mouth of a cave high in cloud. No gore, no blood in the water, no figure seized, lifted or struggling on screen, no hands reaching out, no body. Scylla never appears: no heads, necks, teeth, feet or silhouette of her body; her cave is a dark opening in cloud. Charybdis: water, spray and sand only; no ship or person in the vortex. The Sirens never appear at all: no figures, no faces, no women, no birds or bird-women, no mermaids, no winged or fish-tailed shapes (later tradition, not Homer); their island is a low green shore at a distance, with no bones in frame. The Sirens' song: no lyrics, no singing voice and no vocal pad that reads as a woman singing; at most a faint wordless tone under the narration, never an imitation of a known score, and no composer, artist, film, show or score named in any music prompt (compliance Condition 4). Odysseus at the mast: from behind, or hands and rope only; no face close-up, no lip-sync. The crew: backs, oars, hands on oars; no faces. Circe: hands only, or a figure from behind at a distance, apart from Odysseus (non-intimate, as in Case 04). Nothing resembling the 2026 film's cast, costumes, posters or sets. Storyboard and Visuals: never copy the previous sentence, or any reference to that film, its year, cast or director, into a shot list, prompt or negative prompt; use the style bible negative guidance ("real person likeness") instead, plus "monster, creature, tentacles, heads, teeth, body, corpse, blood, bones, skeleton, woman singing, bird, wings, mermaid, fish tail" (compliance C7, Condition 3).
-**Packaging note (for Packaging and Compliance, not narration):** proposed Shorts titles for this case: "Six for the rest. Whose call?" (keeps the case's open question open), "Wax in their ears, ropes on him" (kept from the SEASON-1 bank; the poem's own sequence) and "Told not to fight. He armed anyway." (replaces the bank's "Why he armed himself anyway", which promises a motive the poem never gives: he says only that he forgot). The bank's "He didn't warn them" is dropped: he did warn them about the Sirens, so it is broader than the poem, and it frames the silence as settled wrongdoing, which is our labeled verdict, not the poem's statement. No title, Short or thumbnail says as fact that he "sacrificed", "chose to kill" or "let die" his men, or that the crew would have panicked, or that any of the six knew; "sacrifice" in any form never appears in titles, thumbnails, descriptions, Shorts or tags, and the slate's working line "a choice to sacrifice six men" is not lifted into packaging. No monster or Siren figure as the selling image; no mermaid, bird-woman or other later-tradition Siren imagery; no property names; no modern-translation or modern-retelling wording. No "The Silence of the Sirens" or any close variant, and no "silence" next to "Sirens"; "Sirens" and "Circe" only with Homer context ("Homer's Sirens", "the witch of Aiaia"); no story of Circe turning Scylla into a monster (later tradition); no "Argo"; no reference to the 2026 film. The cold-open Short keeps its question ("Was that mercy? Or a choice he had no right to make alone?") attached to "He did not tell them", and never ends on "He did not tell them". Description sources line: Homer, *Odyssey* Book XII (also IX, X and XI), trans. Samuel Butler (1900) and A. T. Murray (1919), since W3 and W4 are to come from Murray (compliance Conditions 5 and 8; C6, C8).
+**Packaging note (for Packaging and Compliance, not narration):** proposed Shorts titles for this case: "Six for the rest. Whose call?" (keeps the case's open question open), "Wax in their ears, ropes on him" (kept from the SEASON-1 bank; the poem's own sequence) and "Told not to fight. He armed anyway." (replaces the bank's "Why he armed himself anyway", which promises a motive the poem never gives: for the arming he says only that he forgot). The bank's "He didn't warn them" is dropped: he did warn them about the Sirens, so it is broader than the poem, and it frames the silence as settled wrongdoing, which is our labeled verdict, not the poem's statement. No title, Short or thumbnail says as fact that he "sacrificed", "chose to kill" or "let die" his men, or that the crew would have panicked, or that any of the six knew; "sacrifice" in any form never appears in titles, thumbnails, descriptions, Shorts or tags, and the slate's working line "a choice to sacrifice six men" is not lifted into packaging. No monster or Siren figure as the selling image; no mermaid, bird-woman or other later-tradition Siren imagery; no property names; no modern-translation or modern-retelling wording. No "The Silence of the Sirens" or any close variant, and no "silence" next to "Sirens"; "Sirens" and "Circe" only with Homer context ("Homer's Sirens", "the witch of Aiaia"); no story of Circe turning Scylla into a monster (later tradition); no "Argo"; no reference to the 2026 film. The cold-open Short keeps its question ("Was that mercy? Or a choice he had no right to make alone?") attached to "He did not tell them", and never ends on "He did not tell them". Description sources line: Homer, *Odyssey* Book XII (also IX, X and XI), trans. Samuel Butler (1900) and A. T. Murray (1919), since W3 and W4 are to come from Murray (compliance Conditions 5 and 8; C6, C8).
 
 ---
 
@@ -51,7 +51,7 @@ Stop the crew's ears with softened beeswax, she says. And if you yourself want t
 
 [V: Card: WHAT THE TEXT SAYS / WHAT IT DOESN'T. Left: "A meadow. A heap of bones. A song. As far as we can tell, the Greek speaks of a pair." Right: "No description of their bodies. No names. No parents. No account of how a listener dies." [XII]]
 
-As far as we can find, the poem never describes them, so neither do we. [XII]
+As far as we can find, the poem never says what they look like, so neither do we. [XII]
 
 **Second, two routes.** Circe will not choose. He must decide. [XII]
 
@@ -85,7 +85,7 @@ Do not be there when she swallows, Circe says; not even the god of the sea could
 
 **The briefing.** Odysseus speaks to his crew. It is not right, he tells them, for only one or two to know what Circe foretold. [XII] He will tell them, so that they can face death, or escape it, knowing.
 
-Then he tells them about the Sirens. Wax for their ears. Ropes for him. And if he begs to be freed, more ropes. [XII]
+Then he tells them about the Sirens. Keep clear of their voice. Ropes for him. And if he begs to be freed, more ropes. [XII]
 
 [V: The ship under sail on open water, from astern. Figures at the oars from behind. No faces.]
 
@@ -247,7 +247,7 @@ Back to the moment Odysseus put on his armor, in his own words.
 
 Circe told him plainly that Scylla could not be fought, and that arming himself by the cliff could cost another six men. [XII] He armed himself anyway. His armor, two long spears, a place at the prow. [XII]
 
-And what does he say about it, at the feast? That he forgot her command. [XII] He adds one more detail: he expected Scylla to appear at the prow first. The text never says why he wanted to be standing there when she did.
+And what does he say about it, at the feast? That he forgot her command. [XII] He gives a reason for the place: he expected Scylla to appear at the prow first. [XII] What he meant to do when she did, the text never says.
 
 Forgot. The last time this series used that word, it was about a young man and a ladder. [X]
 
@@ -279,7 +279,7 @@ The silence: this is the charge we uphold. Circe had told Odysseus the passage w
 
 The armor: against advice and, as far as the poem shows, useless, but not a crime.
 
-Now the counter-evidence. First: by Circe's account, no crew had passed Scylla unharmed, so knowing might not have saved the six. [XII] Second: panic was a real risk. The crew had already dropped their oars once in fear, at the smoke, and Circe warned that a ship lingering under the cliff could lose six more. [XII] Third: he told them what they could act on: wax for the Sirens, oars for the strait. [XII] Fourth: he confessed the silence himself; it is the only reason we know of it. [XII]
+Now the counter-evidence. First: by Circe's account, no crew had passed Scylla unharmed, so knowing might not have saved the six. [XII] Second: panic was a real risk. The crew had already dropped their oars once in fear, at the smoke, and Circe warned that a ship lingering under the cliff could lose six more. [XII] Third: he gave them what they could act on: wax for the Sirens, oars for the strait. [XII] Fourth: he confessed the silence himself; it is the only reason we know of it. [XII]
 
 One caution about our witness. All of it, the warning, the crew's fear, the silence and his reason, reaches us in his telling, years later, at a feast. [IX, XII] We have no second account. Every claim, for him or against him, is his own.
 
@@ -336,3 +336,11 @@ Case 06. The Cattle of the Sun.
 | C6, C8 / Conditions 5 and 8 | Packaging note adds: no "sacrifice" in any form, nor the slate's working line; no claim that any of the six knew; no "The Silence of the Sirens" or variants, no "silence" next to "Sirens"; "Sirens" and "Circe" only with Homer context; no Circe-made-Scylla story; no "Argo"; no 2026 film reference; cold-open Short keeps its question and never ends on "He did not tell them"; description sources line adds Murray (1919). |
 | C7 / Conditions 3 and 4 | Content note: Storyboard and Visuals never copy the film sentence, or any reference to the film, into a shot list or prompt, and use the style bible negatives plus the compliance list instead. Audio: no vocal pad that reads as a woman singing; no composer, artist, film, show or score named in a music prompt. |
 | Not changed | D10 (line-range verification) and the verbatim fill of W1 to W4 (D11) are left for the Researcher. Showrunner items (SEASON-1.md Shorts-bank entries 1 and 3; series-standard ledger wording) are not Writer edits. Beat map bumped to v0.2 to match. |
+
+## Changes in v0.3
+| ID | Change |
+|---|---|
+| D12 | His speech to the crew no longer mentions wax ("Keep clear of their voice"); counter-evidence now "he gave them" wax (he stops their ears himself). |
+| D13 | "never says what they look like" (the poem does describe where the Sirens sit and what they sing). |
+| D14 | The prow: the poem gives his reason for the place; what he meant to do there is what it never says. Packaging note and beat map aligned. |
+

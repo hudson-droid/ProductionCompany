@@ -75,7 +75,7 @@
 | Fear would stop the oars | His stated fear (beat 30) is reported as his, and the poem's own record of the crew's fear at the smoke (beat 27) is now stated beside it (Exhibit three, Suspect four, Verdict). Whether the truth about Scylla would have stopped them stays open ("the text cannot say"). "Only he says so" removed (QC D1) |
 | What the crew knew of Scylla | "The text never says" (card, Timeline, Verdict open item) |
 | The smoke and wave | "The poem never names what it was" |
-| Why he armed and went to the prow | His own words only ("forgot"; he expected her there first); "The text never says why he wanted to be there when she did" |
+| Why he armed and went to the prow | His own words only ("forgot"; he expected her there first); the poem gives his reason for the place (he expected her there first, XII ~229 to 231); what he meant to do when she appeared, the text never says (QC D14) |
 | The spears did nothing | "As far as the poem tells us" |
 | No prayer to Crataiis | "As far as we can find, the poem never says he did" |
 | The six are unnamed | "As far as we can find" (Verdict and ledger note) |
