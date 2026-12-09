@@ -12,7 +12,11 @@ The Owner adds to this list; agents may propose additions in `sops/BANNED-NAMES-
 - Wes Anderson, Christopher Nolan, Ken Burns, David Attenborough, Planet Earth, Werner Herzog
 
 ## 2. Modern adaptations of the Odyssey (never cite as packaging; no visual or line borrowing)
-- The Odyssey (2026 film), O Brother, Where Art Thou?, Ulysses (1954 film), The Odyssey (1997 miniseries), Odysseus (any game or film title), Assassin's Creed Odyssey, Percy Jackson
+**Allowed everywhere (public domain):** the poem's title in the form "Homer's Odyssey" or "the Odyssey" when it refers to the poem, and the names of the poem's characters and places (Odysseus, Penelope, Ithaca, Polyphemus, and so on). The scan must not flag these. *Added after compliance review of S01E01 (flag C2); pending Owner approval on Day 8.*
+
+**Banned in prompts and packaging:** the titles of specific modern adaptations and anything that implies a tie to them:
+- "The Odyssey" as the 2026 film (any reference to the film, its year, studio, director, cast, poster or trailer), "The Odyssey" 1997 miniseries, O Brother, Where Art Thou?, Ulysses (1954 film), Assassin's Creed Odyssey, Percy Jackson, and any game, film or show title that uses Odysseus or Odyssey as its brand
+- Scan rule: flag "Odyssey" or "Odysseus" only when it appears next to "film", "movie", "2026", "trailer", "cast", a studio or director name, or a game title
 - Modern translations: Emily Wilson, Robert Fagles, Robert Fitzgerald, Richmond Lattimore, Stanley Lombardo, E. V. Rieu, Peter Green, Daniel Mendelsohn. Their wording is copyrighted. Script lines must come from public-domain translations (Butler 1900, Pope, Chapman) or be original.
 
 ## 3. Real people (no likeness, voice imitation, or impersonation)
