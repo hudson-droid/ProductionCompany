@@ -1,6 +1,6 @@
-# D01E01 Odyssey Book 1: A House Full of Strangers (script v0.1)
+# D01E01 Odyssey Book 1: A House Full of Suitors (script v0.2)
 
-**Series:** The Odyssey, Book by Book (working) | **Episode:** Book I | **Target runtime:** 15 min (style bible range 12 to 18) | **Status:** draft v0.1, Writer agent (documentary instance), 2026-12-09. Pending: quotation cards {{Q1}} to {{Q3}} filled verbatim by the Researcher on the Mac Mini, independent G1 and G2 review, Owner read (Day 31).
+**Series:** Homer's Odyssey, Book by Book (working; was "The Odyssey, Book by Book", changed per compliance C3, Owner to confirm) | **Episode:** Book I | **Target runtime:** 15 min (style bible range 12 to 18) | **Status:** draft v0.2, Writer agent (documentary instance), 2026-12-09. v0.1 passed independent G1 (17/20) and G2 (pass with conditions); v0.2 applies QC fix requests D1 to D11 and D13. Pending: quotation cards {{Q1}} to {{Q3}} filled verbatim by the Researcher on the Mac Mini (D12), beat-map rows (D14), G2 re-check of new lines, Owner read (Day 31).
 **Format:** `[V: ...]` visual note for Storyboard; `[I]` book citation (line ranges in `beat-map.md`); narration is everything else. Narrator: The Reader.
 
 ---
@@ -13,7 +13,7 @@ Why does a poem about a famous wanderer begin without him? In the first book of 
 
 [V: A great hall at evening, seen from the doorway. Long tables, lamplight, the backs of feasting men. A young man sits apart, turned away from us.]
 
-Instead, we meet his son: a young man sitting in his own house while strangers eat his family's food. And at the gate, a visitor who is not what she seems.
+Instead, we meet his son: a young man sitting in his own house while his mother's suitors eat his family's food. And at the gate, a visitor who is not what she seems.
 
 ## TITLE
 
@@ -31,21 +31,19 @@ All but one. Odysseus, king of the small island of Ithaca, is held far away on a
 
 [V: The map pulls back to open sea. A tiny island far to the west, unlabeled. A soft glow marks it.]
 
-The poem does not tell us where that island is. It calls it the navel of the sea, which tells us only that it is very far from anywhere. [I]
+The poem does not tell us where that island is. It calls it the navel of the sea. Most readers take that to mean somewhere out in the middle of the open sea, far from any shore. [I]
 
 How long has he been gone? Book I never gives the number. Later books will: ten years at war, and nearly ten more on the way home. For now, all we know is that it has been long enough for his son to grow up without him.
 
-A note before we begin. Our quotations come from Samuel Butler's translation of 1900, which uses the Roman names for some characters: Ulysses for Odysseus, Jove for Zeus, Minerva for Athena. We keep his words exactly as he wrote them.
+A note before we begin. Our quotations come from Samuel Butler's translation of 1900, which uses the Roman names for some characters: Ulysses for Odysseus, Jove for Zeus, Minerva for Athena, Mercury for Hermes. We keep his words exactly as he wrote them.
 
 ---
 
 ## 2. THE BOOK IN BRIEF
 
-[V: Illuminated card: "Tell me, Muse..." in the style of an opening page, text added in the edit. Then a slow pan across a painted frieze of ships.]
+[V: Illuminated card styled as an opening page: "Tell me, O Muse..." (verbatim from the verified Butler text, same source as {{Q1}}; citation "Butler (1900), Book I"), text added in the edit. Then a slow pan across a painted frieze of ships.]
 
-The poem opens with a request. The singer asks the Muse, the goddess of memory and song, to tell of a man. Not by name, at first: a man of many turns, who sacked Troy, saw the cities of many peoples and learned their minds, and suffered at sea trying to bring himself and his companions home. [I]
-
-He could not save them, the opening tells us. They died through their own recklessness, because they ate the cattle of the Sun. [I]
+The poem opens by asking the Muse, a goddess of song (in Greek myth, a daughter of Memory), to tell of a man, unnamed, who could not save his crew. We will come back to those opening lines. [I]
 
 Then the singer says something unusual. Begin anywhere, goddess. And the story begins not at Troy, and not at the start of the voyage, but near the end of it. [I]
 
@@ -65,13 +63,13 @@ Athena, daughter of Zeus, answers. Aegisthus got what he deserved, she says. But
 
 Zeus replies that he has not forgotten Odysseus. The anger belongs to Poseidon, because Odysseus blinded Poseidon's son, the Cyclops Polyphemus. Poseidon will not kill him, but he will keep him from home. And so the gods agree: it is time to bring him back. [I]
 
-Athena makes a plan in two parts. The messenger god Hermes will go to Calypso and tell her to let Odysseus go. That will take until Book V. Athena herself will go to Ithaca, to wake up his son. [I]
+Athena makes a plan in two parts. The messenger god Hermes will go to Calypso, on her island of Ogygia, and tell her to let Odysseus go. That will take until Book V. Athena herself will go to Ithaca, to wake up his son. [I]
 
 [V: Golden-hour light on a stone gateway. A figure in a traveler's cloak, an older man with a spear, seen from behind.]
 
 She arrives disguised as a man named Mentes, a sea-trader and chieftain from a people called the Taphians, and she stands at the gate of Odysseus's house. [I]
 
-Here is what she sees. Young men lounging in front of the doors, playing a board game, sitting on the hides of cattle they slaughtered themselves. Servants mixing wine, wiping tables, carving great quantities of meat. [I] These are the suitors: men from Ithaca and the nearby islands who want to marry Odysseus's wife, Penelope, and who have moved into the house to wait for her answer. [I]
+Here is what she sees. Young men lounging in front of the doors, playing a board game, sitting on the hides of cattle they slaughtered themselves. Servants mixing wine, wiping tables, carving great quantities of meat. [I] These are the suitors: men from Ithaca and the nearby islands who want to marry Odysseus's wife, Penelope, and who come to the house every day to feast while they wait for her answer. [I]
 
 [V: Close on hands: a game piece slid across a board; a carving knife on a platter. Never a face.]
 
@@ -91,7 +89,9 @@ Telemachus's answer is one of the strangest lines in Book I. My mother says I am
 
 Then he tells the whole story. Suitors from four islands are courting his mother. She will not refuse them, and she cannot bring herself to choose. Meanwhile they are eating the house bare. [I]
 
-The guest gives advice like an older friend of the family. Tomorrow, call an assembly and tell the suitors to go. Then take a ship with twenty oarsmen and go looking for news of your father: to old King Nestor at Pylos, and to King Menelaus at Sparta. If your father is alive, hold on for another year. If he is dead, come home, raise a burial mound, and then decide how to deal with these men. You are not a child anymore. [I]
+The guest gives advice like an older friend of the family. Tomorrow, call an assembly and tell the suitors to go. Then take a ship with twenty oarsmen and go looking for news of your father: to old King Nestor at Pylos, and to King Menelaus at Sparta. If your father is alive, hold on for another year. If he is dead, come home, raise a burial mound, and then think how to kill these men, by cunning or in the open. You are not a child anymore. Remember, the guest says, the fame Orestes won. [I]
+
+There it is: the story Zeus told at the start, handed to a son as a model. [I]
 
 Telemachus thanks the guest, and offers a bath and a parting gift. The guest declines the gift, for now, and leaves like a bird. In that moment Telemachus understands that his visitor was a god. [I]
 
@@ -143,11 +143,17 @@ Telemachus answers her in front of the whole hall.
 
 [V: Penelope's figure turning on the stairs, seen from far below; the hall in warm shadow.]
 
-He tells her that singers are not to blame for their songs. Then he tells her to go back to her room, to her loom and her spinning, because speech is the business of men, and his most of all. [I]
+He tells her that singers are not to blame for their songs. Then he tells her to go back to her room, to her loom and her spinning, because talking in public is for men to see to, and for him above all, since the power in this house is his. [I]
 
 And she goes. The poem says she was amazed, and took her son's words to heart, and wept for her husband until Athena sent sleep. [I]
 
-How should we read this? The lines closely echo another poem, the *Iliad*, where the hero Hector sends his wife Andromache back to her work. There Hector says that war is the business of men. Here Telemachus says that speech is. [I; *Iliad* VI]
+[V: Night. Torches carried up a wooden stair. A door with a silver handle; a leather strap drawing a bolt. No faces.]
+
+The rest of the day, in order. Telemachus tells the suitors to feast quietly tonight and come to an assembly at dawn, where he will tell them in public to leave. They bite their lips at his boldness. [I] One of their leaders, Antinous, says he hopes Zeus never makes this boy king of Ithaca. Telemachus answers that he will at least be master of his own house. [I] Another, Eurymachus, asks who the visitor was. A guest-friend of my father's, Telemachus says, named Mentes. In his heart, the poem tells us, he knew it was a goddess. [I]
+
+At nightfall the suitors go home. An old servant, Eurycleia, lights his way to bed with torches. She nursed him as a baby; his grandfather Laertes bought her, long ago, for the worth of twenty oxen. She folds his tunic, hangs it on a peg, and bolts the door behind her. [I] And all night, wrapped in a sheep's fleece, Telemachus lies awake, planning the journey the goddess showed him. [I]
+
+How should we read this? The lines closely echo another poem, the *Iliad*, where the hero Hector sends his wife Andromache back to her work. There Hector says that war is for men to see to. Here Telemachus says the same of speech. [I; *Iliad* VI]
 
 Many readers take the scene as the first sign that Telemachus is becoming the man of the house, which is exactly what Athena came to bring about. Some modern critics read it very differently: as one of the oldest written scenes of a woman being told that her voice does not belong in public. The poem does not settle the question for us. What it does show is that this is the first time Telemachus has spoken with real authority, and the first person he uses it on is his mother.
 
@@ -167,13 +173,13 @@ Watch Telemachus do every step. He welcomes the stranger before asking a name. H
 
 Guest-friendship could also be inherited. Mentes claims that his family and Odysseus's have been guest-friends since the days of their fathers, which is why a stranger can arrive at this house and be trusted. [I] The *Iliad* has a famous example: two enemy warriors meet in battle, discover that their grandfathers were guest-friends, and exchange armor instead of blows. [*Iliad* VI]
 
-The poem also places this custom under the protection of Zeus, as guardian of strangers and suppliants. That idea will matter enormously in later books. [IX]
+Later in the poem, as we will see in Book IX, Zeus himself is called the guardian of strangers and suppliants. That idea will matter enormously. [IX]
 
 Historians of early Greece have long read scenes like these as a window onto real customs of gift exchange between households; sources for this are listed in the description. How closely the poem reflects any single historical period is still debated. What we can say from the text alone is that hospitality is the poem's moral measuring stick.
 
 [V: The great hall again, at night. Overturned cups, scattered bones on the floor, a dog asleep. No figures.]
 
-And by that measure, the suitors fail on every count. They are guests who were never invited, who have never left, and who eat what they did not bring. Athena, still in disguise, says as much: this is not a feast where each guest brings a share. [I] The rest of the poem is, in one sense, about what happens when the rules of hospitality are broken on both sides of the door.
+And by that measure, the suitors fail on every count. They are guests who were never invited, who come back every day, and who eat what they did not bring. Athena, still in disguise, says as much: this is not a feast where each guest brings a share. [I] The rest of the poem is, in one sense, about what happens when the rules of hospitality are broken on both sides of the door.
 
 ---
 
@@ -185,7 +191,7 @@ Book I opens with a god complaining that people blame heaven for disasters they 
 
 But the book also shows how hard the question is. Telemachus did not choose a missing father, or a house full of strangers. Some things are folly, and some things are simply what happened to you. Book I lets the gods argue one side and the son live the other, and asks us to watch both.
 
-It is also, quietly, a story about growing up. At dawn on this day, Telemachus was a young man who daydreamed while other men gave the orders in his house. By nightfall he has told his mother to leave the hall, warned the suitors that tomorrow, in public, he will order them out of the house, and kept a goddess's secret to himself. [I] A boy who does not know whether he is his father's son ends the day planning a voyage. That is where the poem chooses to begin: not with the hero, but with the person who has been waiting for him.
+It is also, quietly, a story about growing up. When this book began, Telemachus was a young man who daydreamed while other men gave the orders in his house. By nightfall he has told his mother to leave the hall, warned the suitors that tomorrow, in public, he will order them out of the house, and kept a goddess's secret to himself. [I] A boy who does not know whether he is his father's son ends the day planning a voyage. That is where the poem chooses to begin: not with the hero, but with the person who has been waiting for him.
 
 ---
 
@@ -193,14 +199,14 @@ It is also, quietly, a story about growing up. At dawn on this day, Telemachus w
 
 [V: Dawn. A town square on a hillside above a harbor. Stone seats in a half circle, empty. Two birds high overhead.]
 
-Next time, Book II: Telemachus calls the first assembly in Ithaca for twenty years, stands in his father's seat, and faces the suitors in public. And we hear, for the first time, the story of Penelope's loom.
+Next time, Book II: Telemachus calls the first assembly in Ithaca for twenty years, takes his father's seat, and faces the suitors in public. And we hear, for the first time, the story of Penelope's loom.
 
 The murder Zeus remembers in this book, the killing of Agamemnon, is investigated in full in Case 09 of our true-crime series, The Ithaca Files.
 
 [V: End screen. Book II teaser card. Link card to the case file.]
 
 ---
-**Writer count (narration only, excluding quotation cards and headings):** see QC re-count. Target about 2,200 words (14.7 min at 150 wpm) plus about 120 words of quotation cards.
+**Writer count v0.2 (narration only; excludes V notes, bracket citations, headings and quotation cards):** 2,431 words, about 16.2 min at 150 wpm, plus up to about 120 words of quotation cards (about 17 min). By section: cold open 58, where we are 181, book in brief 873, close reading 685 (includes the end-of-book coda, placed after the Penelope scene to keep events in order), behind the poem 362, why it lasts 211, next book 61.
 
 ## Description sources (draft, for Packaging)
 - Homer, *Odyssey* Book I, trans. Samuel Butler (1900), Project Gutenberg #1727. Greek line references: A. T. Murray, Loeb Classical Library (1919, original edition).
@@ -208,3 +214,22 @@ The murder Zeus remembers in this book, the killing of Agamemnon, is investigate
 - Gift exchange: M. I. Finley, *The World of Odysseus* (1954) [verify].
 - The public voice of women: Mary Beard, "The Public Voice of Women", *London Review of Books* (2014); *Women & Power* (2017) [verify].
 - Made with AI tools for visuals and narration; all writing is original and checked by a human editor (wording pending counsel).
+
+## Changes in v0.2
+| Defect | Change |
+|---|---|
+| D1 | Suitors "come to the house every day" (Section 2 and Section 4); at nightfall they go home (coda) |
+| D2 | Cold open "his mother's suitors"; working title now "A House Full of Suitors" (G6 decides) |
+| D3 | Opening card "Tell me, O Muse...", verbatim from verified Butler, cited |
+| D4 | Muse: "a goddess of song (in Greek myth, a daughter of Memory)" |
+| D5 | "Navel of the sea" gloss labeled as most readers' reading; Ogygia named |
+| D6 | 140-word in-order coda for the end of the book, Eurycleia introduced |
+| D7 | Athena's advice to kill the suitors stated; Orestes payoff added |
+| D8 | Zeus as guardian of strangers flagged as Book IX |
+| D9 | "When this book began" |
+| D10 | Teaser: "takes his father's seat" |
+| D11 | Lines on speech and war reworded from the Greek sense (compliance C2) |
+| D12, D14 | Researcher (Mac Mini); Mercury added to the name note |
+| D13 | Proem told once in Section 2, detail left to the close reading |
+| C3 | Working series title "Homer's Odyssey, Book by Book" pending Owner |
+| C8 | "in the style of" removed from the V note |
