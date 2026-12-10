@@ -102,3 +102,61 @@ Section 9 allows animals as "Ritual sacrifice described" and forbids "Shown harm
 - C7: the slate hook "They were starving. They were warned twice." in `SEASON-1.md` line 16 is an internal working line, not packaging, but Packaging should not lift it.
 
 **Verdict: PASS WITH CONDITIONS.** No High flags; Medium C1 escalated. Script may proceed to v0.2 and storyboard; it may not lock until Condition 1 is met.
+
+## Re-check of v0.2 (2026-12-10)
+
+**Item reviewed:** `episodes/s01e06/script.md` v0.2 (commit a563d7c), its "Changes in v0.2" table, and `beat-map.md` v0.2. Still no shot prompts, voice list, music records or packaging.
+**Reviewer:** Compliance Reviewer (independent instance; did not write v0.1, v0.2, or the v0.1 review above). Date: 2026-12-10.
+**Checked against:** as for v0.1: Governance Section 7 (rules 1 to 9); `sops/BANNED-NAMES.md` (including the Section 2 clarification pending Owner approval); `sops/BANNED-NAMES-PROPOSED.md` P1 to P3 (proposed, not yet in force); `sops/QC-RUBRIC.md` G2 checks; style bible Sections 3, 8, 9, 10 and 12; `styles/true-crime/SEASON-1.md` (Case 06 rows, lines 16 and 40). Not legal advice. Phrase checks against modern translations and retellings rely on the reviewer's memory; no licensed texts were available. Script line numbers refer to v0.2.
+
+### Status of v0.1 flags and conditions
+
+| ID | Grade | Status | Evidence in v0.2 |
+|---|---|---|---|
+| C1 | Medium | **Open, correctly pending** (escalation stands) | W1 to W4 still placeholders (130, 146, 160, 228). W1 V note (132) now lists all four glosses ("[Ulysses = Odysseus]", "[Jove = Zeus]", "[Mercury = Hermes]", "[Hyperion = the Sun]") and the verify-and-record rule; W3 still routed to Murray 1919 (original edition) with "return to the Writer before any Butler fill"; W4 to Butler preferred (no dash, as recalled). Item (e) is moot: the D1 fix adds no Teiresias card; the condition is paraphrased in narration and on the honesty card only. P2 (dash handling) still awaits the Owner. |
+| C2 | Low | **Compliant; strengthened** | Sacrifice still one sentence (92); omens narrated (106), V 108 empty beach, "Not a horror cue". New arrival V note (60): cattle small, alive, grazing, crew backs only, live lowing only here (matches Condition 4). Content note adds "never herded by figures", no fish or bird caught, hooked or dead, bare hook. |
+| C3 | Low | **Compliant** | Helmsman one sentence (114); wreck as sea, lightning and debris (V 116); fig tree figure small, from behind (V 120). The v0.2 compression of 118 to 122 adds no description. |
+| C4 | Low | **Condition 2 met** (judgment, from memory) | See "Fresh scan" below. |
+| C5 | Low | **Met at script level** | Packaging note (line 6) now bars song or saga titles from the banned musical and close variants, Zeus-ultimatum framing, the modernist novel's episode title, the Latin hero name and "Hyperion" in packaging, and any Circe-kinship hook; "Circe", "Calypso" and "Helios" only with Homer context. The note avoids naming the risky titles itself, which is sound. |
+| C6 | Low | **Met at script level** | Content note (line 5) keeps the protective film sentence with the instruction never to copy it into a shot list, prompt or negative prompt, and gives replacement negatives. Enforcement at the prompt stage (Condition 3(i)). |
+| C7 | Low | **Partly met** | Note now requires the source chain (Calypso from Hermes) in the "shine for the dead" Short, bars a both-prophets claim and "he lied" or "invented", keeps "set up to fail?" as a question, and keeps line 22 in the cold-open Short. Still open: `SEASON-1.md` line 16 ("They were starving. They were warned twice.") and line 40 ("Warned twice", "The Sun threatened to go dark") are unchanged; the Showrunner has not marked them superseded. |
+| C8 to C12 | Low | **Unchanged** | Generic case-file devices only; gods never shown as figures (V 100 now "the light holds steady throughout", Condition 3(h) met in the note); Calypso "took him in and cared for him" (122), nothing sexual; series title pending the brand check; not made for kids (now stated in the note). |
+| Condition 1 | | **Open** (before lock) | See C1. |
+| Condition 2 | | **Met** (judgment, from memory) | All v0.2 rewrites original or literal public-domain-compatible renderings. |
+| Conditions 3 and 4 | | **Met in script notes**; open for storyboard, prompts and music | Content note and V notes carry every item of 3(a) to 3(i) and 4. |
+| Condition 5 | | **Open (G6)**; amended by C13 below | Script-side wording in place; SEASON-1 rows still to be superseded. |
+| Conditions 6 to 9 | | **Open** | Brand check; "not made for kids" (stated in the note); disclosure and AI-production line (stated in the note, wording pending counsel; sources line includes Murray 1919); re-run G2 on later assets. |
+
+### New flags (v0.2)
+
+| ID | Grade | Line(s) | Rule | Finding | Action |
+|---|---|---|---|---|---|
+| C13 | Low | 270 (Verdict card); 274; 209, 260, 264 | Gov 7.5; QC-RUBRIC G6 Accuracy; style bible 10, 12 (verdict tease is the question without the answer) | The D1 fix adds verdict wording that is compliant inside the episode, where it is labeled INTERPRETATION, but would state an interpretation as fact if lifted into packaging: card "the prophet's condition (hold back his companions): NOT MET, WEIGHS AGAINST HIM"; closing "the one man whose task, by the prophet's words, was to hold them back was asleep". QC D10 also finds that "task" and "told him to" overstate a condition (*if you are willing*). A title such as "His one job was to hold them back" or "He failed the prophecy" would turn a labeled reading into a claim about the poem. Same pattern as Case 05 C16. | Condition 5 amended: no verdict-card wording ("GUILTY", "NOT MET", "WEIGHS AGAINST HIM", "CASE OPEN" as a verdict) in titles, thumbnails, descriptions, tags or Shorts; no "his job", "his task", "he was told to hold them back" or "he failed the prophecy" as fact; if a Short uses the prophecy, it says "the prophet made it a condition" and cites Book XI. The verdict-tease Short keeps the question without the answer. |
+
+### Fresh scan of v0.2
+
+**Banned-names scan (script and beat map, case-insensitive).** "Odysseus", "Circe", "Calypso", "Helios", "Teiresias", "*Odyssey*": the poem, allowed; never next to "film", "movie", "trailer", "cast", a studio, director or game title in narration. "film" (5 script hits), "2026" (3 script, 2 beat map), "cast" (2), "musical" (4): content note, packaging note and changes table only, as protective prohibitions or header dates (C6). "Ulysses", "Jove", "Mercury", "Hyperion": gloss instructions, Writer notes and beat map only, allowed. "Green": V 46 "long green slope", false positive. "thunder": content note and beat map ("thunderbolt"), false positive. "starv", "slaughter", "butcher": packaging note and Writer notes, as prohibitions. No inspiration property, modern adaptation title, modern translator, real person, "in the style of" or "voice like" wording in any narration line or V note. No "Pound", "Canto", "Epic", "Joyce", "Oxen", "Nolan" or "Percy".
+
+**Dashes.** No em dashes (U+2014) or en dashes (U+2013) in the script or beat map; both files pure ASCII (byte scan).
+
+**Modern-translation and modern-retelling wording (Condition 2).** The v0.2 rewrites (34, 56, 62, 64, 66, 76, 104, 112, 118, 122, 134, 136, 138, 140, 156, 170, 174, 182, 209, 218, 258, 260, 264, 270, 274, 282) are original paraphrase or literal renderings of short Greek phrases also found in Butler 1900 or Murray 1919 (judgment, from memory): "hold back his own spirit, and his companions'" (*thumon erukakeein kai hetairon*), "again and again" (*mala poll'*), "you will come to Thrinacia", "you are all forcing me", "When Zeus brings the seventh day", "poured sleep over him". None recognized as distinctive to Wilson, Fagles, Fitzgerald, Lattimore, Lombardo, Rieu, Green or Mendelsohn. **Pound check (P3):** the new Teiresias material does not use Canto I's wording, and Pound is not named.
+
+**Content limits (Section 9).** Compliant. No animal harm shown or proposed in any V note; cattle alive and grazing only (V 12, 46, 60); sacrifice as a text card and distant smoke with no animals (V 94); omens never shown (V 108); bare hook (V 126); no figure struck, falling or in the water (V 116, 120); no god as a figure (V 100). New narration (56, 134, 209, 260, 264, 274) concerns the prophecy and adds no violence. Sound rules now in the content note (live lowing only at the arrival; nothing under the sacrifice, omens or feast; no stinger).
+
+**Other.** The teaser's new line (282) is narration, not packaging; QC D12 asks for one word to change. Header line 3 has a duplicated word ("verbatim verbatim"), not narration and no compliance effect.
+
+### Section 7 rule-by-rule (v0.2, script stage)
+
+| Rule | Status |
+|---|---|
+| 7.1 Source text | Pending (W1 to W4, C1) |
+| 7.2 Style as loose inspiration | Pass (C8) |
+| 7.3 Every line original | Pass (judgment; Condition 2 met) |
+| 7.4 No real-person likeness or voice | Pass at script stage; re-check the voice list and character sheets |
+| 7.5 No property names in packaging | Not yet applicable; Condition 5 (C5, C6, C7, C13) |
+| 7.6 Music | Not yet applicable; Condition 4 |
+| 7.7 Disclosure | Not yet applicable (Condition 8) |
+| 7.8 Not made for kids | Condition 7 |
+| 7.9 Compliance gate logged | This file |
+
+**Verdict: PASS WITH CONDITIONS.** No High flags. Medium C1 (witness statements unfilled; P2 dash rule) remains escalated to the Owner. C2 to C6 met or compliant at script level; C7 partly met (SEASON-1 lines 16 and 40 still to be marked superseded by the Showrunner); new Low flag C13 amends Condition 5 so the Verdict card's "NOT MET, WEIGHS AGAINST HIM" and any "his task" framing stay out of packaging. Script may proceed to storyboard; it may not lock until Condition 1 is met.

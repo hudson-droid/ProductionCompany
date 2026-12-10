@@ -242,3 +242,153 @@ Not applicable at script stage. Advisories for G3: V note 98 ("light dimming and
 4. Researcher: D8 (verify all ranges, using the answers above; add XI ~104 to 105, XII ~268 and ~273 to 275, ~297, ~399 to 400) and D9 (W1 to W4 verbatim; Murray for W3, Butler for W4; glosses; no dashes).
 
 **Verdict: G1 FAIL, 17/20, two open S2 (D1, D2).** The score clears 16/20, but the rubric requires zero open S1/S2. Fourteen of the Writer's fifteen least-sure claims hold, including Hermes and Athena (V ~105 to 111) and *atasthalia* in the oath (XII ~300). Both blocking defects concern what the prophets and Odysseus actually say: Teiresias's charge to hold back the companions is omitted, and "avoid the island" is credited to both prophets where Odysseus names Circe alone. Re-submit v0.2 for re-score. With D1 and D2 fixed, D7 rebalanced and no new S1/S2, a pass at 18 to 19 is expected (judgment). Not lockable until D8 and D9 are closed and compliance Condition 1 is met.
+
+## Re-score of v0.2 (independent reviewer, 2026-12-10)
+
+**Item reviewed:** `episodes/s01e06/script.md` v0.2 (Writer, commit a563d7c), its "Changes in v0.2" table, and `beat-map.md` v0.2.
+**Reviewer:** QC Inspector (independent instance; did not write v0.1, v0.2, the beat map, or the v0.1 review above). Date: 2026-12-10.
+**References:** as for v0.1: `sops/QC-RUBRIC.md`; `styles/true-crime/STYLE-BIBLE.md` (Sections 3, 4, 5, 8, 9, 13); `sops/BANNED-NAMES.md`; `sops/BANNED-NAMES-PROPOSED.md` (P1 to P3, not in force); `episodes/s01e01/script.md` to `episodes/s01e05/script.md` for cross-episode consistency; `styles/true-crime/SEASON-1.md`; `styles/true-crime/VOICE.md`. Fidelity basis unchanged: the reviewer's own knowledge of the Greek and of Butler 1900 and Murray 1919, **from memory**, not checked against a text in this session; every line number is an approximate Greek line number to verify against Murray 1919 (original edition). "Judgment" marks opinion. Script line numbers below refer to v0.2.
+
+### Summary
+
+| Gate | Status | Score |
+|---|---|---|
+| G1 Script | **PASS** | **18 / 20** |
+| G2 Compliance | See `compliance.md`, "Re-check of v0.2 (2026-12-10)": PASS WITH CONDITIONS | pass/fail |
+| G3 to G6 | Not applicable (no media yet) | n/a |
+
+Defects: **S1: 0. S2: 0 open** (D1 and D2 fixed). **S3 open: 6** (D8 and D9 pending research, correctly left; D10 to D13 new, all short Writer fixes). D3 to D7 fixed.
+Missed defects (Owner-found S1/S2 that QC missed): none recorded. For the record (not "missed defects" under the rubric, since none is Owner-found or S1/S2): D11 and D12 were partly present in v0.1 and not flagged then; D10 comes from wording the v0.1 review itself proposed for D1 (lines 209 and 264).
+Projection: with 18/20 here, G3 to G6 need 62/80 (about 78%) to reach 80/100.
+**Not yet lockable:** D8 (line ranges) and D9 (W1 to W4) are pending research, and compliance Condition 1 is open.
+
+### Word count and runtime
+
+Method unchanged from the v0.1 review. The reviewer's own counter reproduces 3,167 for v0.1 (commit 62fce0b) and 3,139 for `episodes/s01e05/script.md` v0.3, and gives exactly the Writer's footer figures for v0.2 (line 291), section by section.
+
+| Section | v0.1 words | v0.2 words | v0.2 minutes at 150 wpm | Style bible target |
+|---|---|---|---|---|
+| Cold open | 88 | 88 | 0.6 (about 35 s) | 0:45 |
+| 1. The Scene | 314 | 472 | 3.1 | about 3 min |
+| 2. The Timeline | 839 | 677 | 4.5 | about 4 min |
+| 3. The Evidence | 623 | 717 | 4.8 (about 5.6 with W1 to W3 at the cap) | about 4 min |
+| 4. The Suspects | 532 | 550 | 3.7 | about 4 min |
+| 5. The Twist | 322 | 322 | 2.1 (about 2.4 with W4) | about 2 min |
+| 6. The Verdict | 408 | 477 | 3.2 | about 2 min |
+| Next case | 41 | 62 | 0.4 (about 25 s) | 20 to 30 s |
+| **Total** | **3,167** | **3,365** | **22.4 min** | 2,700 to 3,600 words; 18 to 25 min (model assumes 20) |
+
+**Runtime judgment.** With W1 to W4 at the 40-word cap the total is at most about 3,525 words (23.5 min), plus title card and holds. That is inside the style bible's 18 to 25 min range and under the 3,600-word ceiling, so **no cut is required** to meet Section 4 or for G1 to pass. But it is 2.4 min over the 20 min model, the cap case leaves only about 75 words of headroom under the ceiling, and two acts are now well over their targets: the Verdict by about 1.2 min (60%) and the Evidence by about 0.8 min, rising to about 1.6 min once W1 to W3 are filled. The Timeline is about 0.5 min over; Scene, Suspects, Twist, cold open and teaser are on target. D7's rebalancing worked; the new overrun comes from the D1 and D2 additions, and the Verdict now states the prophet's condition three times (260, 264, 274). Logged as D13 (S3) with a recommended trim of about 100 words before lock, mostly from the Verdict, where the repetition is. If a Researcher check forces any line to grow, that trim becomes necessary to stay under the ceiling.
+
+### Hook check
+
+Lines 14 to 16 unchanged from v0.1: crime by word 11 (about 4.4 s), open question complete by word 35 (about 14.0 s). **Pass.** The footer now gives these figures correctly. The G5 advisory stands (no pre-roll; the case stamp after the question).
+
+### Status of v0.1 defects
+
+| ID | Sev. | Status | Evidence in v0.2 |
+|---|---|---|---|
+| D1 | S2 | **Fixed** | The condition is restored where it bears on the charge. 56: "The prophet adds one condition of his own: home is still possible if Odysseus is willing to hold back his own spirit, and his companions'. [XI] As far as we can find, Circe's version does not have it. [XII]" (XI ~104 to 105; Circe XII ~137 to 141 has no such clause, from memory). 134: "in the same sentence makes the outcome turn on whether he holds back his companions" (correct: the condition and the "when you bring your ship" clause are one sentence, XI ~104 to 107). Card 138 adds it. Suspect three (209), the Verdict (260), the card (270), the fourth counter-evidence point (264) and the closing line (274) carry it. **Weighed fairly:** the Verdict states it, labels the weighing ("In our reading, leaving them weighs against him, as a condition unmet, not as a crime"), sets it beside what he did do ("He warned them, made them swear"), and keeps the sleep open; the card labels it INTERPRETATION. Residual: three of those later lines turn the prophet's condition into an instruction or task, and 260 calls it "his homecoming" where the prophet's verb is plural (see D10, S3). None changes the Verdict's direction or the open item. |
+| D2 | S2 | **Fixed** | 62: "he remembers the words of the prophet and of Circe" (XII ~266 to 267, correct). 64: "He will tell them, he says, the prophecies of Teiresias and of Circe. Circe, he says, told him again and again to avoid this island" (XII ~271 to 275, correct: both named, the charge Circe's). 136: "to his crew and, as narrator, to his hosts: that Circe charged him again and again to avoid the island. [XII] He names both prophets, but as far as we can tell from the Greek, that charge is Circe's alone." Card 138 left: "In his words, to crew and hosts: Circe charged me again and again to avoid the island"; right adds "Whether Circe said more than the speech he reports, the text does not say." 140 labels the reading and states the counter-reading ("his own words, again and again, leave room for the first, and the text cannot settle it"). Scan: no remaining line credits "avoid the island" to Teiresias or to "both" (the only "both" left is 50, "Two warnings", and 54, "They say almost the same thing", both correct). Packaging note bars a both-prophets or "he lied" claim. Beat map beats 8 and 9 and Writer-unsure 1 updated, marked from memory. |
+| D3 | S3 | **Fixed** | 76: "Eurylochus, he says, you are all forcing me, since I am one man alone. [XII]" (plural verb, XII ~297). |
+| D4 | S3 | **Fixed** | 112: "When Zeus brings the seventh day, the poem says, the wind drops." 218: "the day Zeus brought, the poem says". 258: "As far as we can find, the poem names no one for it, though it ends on the day Zeus brings. [XII]" (XII ~399 to 400). Scoped and accurate. |
+| D5 | S3 | **Fixed** | 170: "If a god sent it, in our reading, hardly." 274: "because, he says, the gods poured sleep over him" (XII ~338); "wished" is gone. |
+| D6 | S3 | **Fixed** | 182: "The wreck has a second source, though the text never says how Calypso knew. [V]" |
+| D7 | S3 | **Fixed** | Scene 3.1 min (target about 3), Timeline 4.5 (was 5.6), teaser about 25 s (was 16), footer hook figures corrected (word 35, about 14.0 s) and all footer counts exact. The cuts ("like a bat", the backstay, the separate Charybdis and Ogygia beats) lose no evidence the case uses; "Zeus, he says, kept Scylla from seeing him" is kept. Two side effects of the cut of the Scene's "This case also has a witness who is not Odysseus" are logged as D11. New overruns in the Evidence and Verdict come from the D1 and D2 fixes: D13. |
+| D8 | S3 | **Open, pending research (correctly left)** | "Verified" columns still empty. Beat map v0.2 adds XI ~104 to 105 (beat 4), XII ~268 and ~273 to 275 (beats 8, 9), ~297 (beat 12), ~313 and ~399 to 400 (beats 16, 36), all marked from memory, as requested. Housekeeping for the same pass: "Claims checked" row 1 (beat map line 76) still quotes v0.1 ("neither Circe nor the prophet tells him not to land"; v0.2 line 134 reads "neither tells him"); cross-reference rows for Case 03 and Case 05 (lines 61, 64) still place "whom we met in Case 03" and "as Case 05 promised" in the Timeline (now the Scene, 64 and 66); beat 4 should record that "you may reach home" is plural (D10). |
+| D9 | S3 | **Open, pending research (correctly left)** | W1 to W4 still placeholders (130, 146, 160, 228). W1 V note (132) now lists all four glosses and the verify-and-record rule and states no new Teiresias card, so no Book XI fill is needed. W3 routed to Murray 1919, W4 to Butler (preferred), as before. |
+
+### Fresh read: requested focus
+
+| Check | Result |
+|---|---|
+| Gods' council reported through Odysseus via Calypso and Hermes | **Pass.** 34 ("He will tell us where he heard about it"), 104 ("He heard all this, he says, from Calypso, who said she had it from Hermes"), 174, chain card 176, 178 ("hearsay twice over"), 266 ("reached him third-hand"). Packaging note requires the chain in the "shine for the dead" Short. The Phaeacians stay unnamed ("a royal feast"), consistent with Cases 01 to 05. |
+| Details the poem does not give, stated as fact | One group: the prophet's condition restated as an instruction or a "task" (209, 264, 274) and as "his homecoming" (260); see D10. The teaser (282) calls "where was the captain, and what had he told his men?" a question "this case left open", though the case answers both by his account (D12). Nothing else: no invented time, duration, motive, number, name or witness; the only time words remain the poem's and the series frame. V notes: the prayer now "a place sheltered from the wind" (88); the Sun's light "holds steady" (100). |
+| Details the poem gives that cut against the verdict, omitted | **None found.** Present: Teiresias's condition (D1); the oath and three statements of the rule; six days of feasting after the omens; the proem's "folly" and "ate"; Eurylochus naming the risk; "I knew a god was planning harm"; he went off alone. On the crew's side: kept the oath while food lasted; "They want to live"; hunted first; wept for the six; Zeus's first-night storm; the seventh day brought by Zeus; Hermes on Athena (hedged). For Odysseus: he did hold back his own spirit, as far as the poem says (did not eat, 211, 260); the proem says he tried to save them (211, 244). |
+| Unlabeled interpretation | One: "made it his task" (264) and "whose task, by the prophet's words" (274) put an interpretive gloss in the prophet's mouth (D10). All other new lines are hedged or labeled: 56 and 134 ("As far as we can find"), 136 ("as far as we can tell from the Greek"), 140 ("In our reading"), 170, 258, 260 ("In our reading ... not as a crime"), card 270 (INTERPRETATION). |
+| Absolutes | One, widened by a v0.2 cut: 34 "all of it reaches us in his voice", with 226 "Everything so far has come through Odysseus", although Exhibit four (182) has already put Calypso's Book V words on record as outside his telling (D11). Others scoped: 38 "never counts in full"; 56, 134, 211, 220, 226, 258, 276 "as far as we can find"; 136 "as far as we can tell"; 150 and 268 "The text never says" (true to the reviewer's knowledge); 209 "as far as the poem tells us". |
+| Figures marked [Book] or [E] | **Pass.** Every narration paragraph with a figure carries a citation, repeats and new lines included (14, 20, 38 [E], 44, 50, 54, 56, 58, 76, 78, 82, 110, 112, 118, 122, 136, 152, 164, 168, 182, 202, 204, 210, 215, 218, 219, 220, 234, 246, 256, 258, 260, 262, 264, 266, 274, 282, 284 [E]). "Four suspects" (188), "Two details" (180), "three things" (234) and "Two things" (268) are structural counts (but see D12 on 268). Ledger V notes cited. |
+| Em dashes (U+2014) | **None** in the script or beat map; no en dashes; both files pure ASCII (byte scan). |
+| Modern-translation or modern-retelling wording | None recognized (judgment, from memory). New wording is original or a literal rendering of short Greek phrases also found in Butler or Murray: "hold back his own spirit, and his companions'" (*thumon erukakeein kai hetairon*; Murray, as recalled, "curb thine own spirit and that of thy comrades"; Butler, as recalled, "restrain yourself and your companions"); "again and again" (*mala poll'*); "you will come to Thrinacia" (*aphixeai*); "you are all forcing me" (*biazete*); "When Zeus brings the seventh day" (*epi Zeus theke*, the common literal rendering). See `compliance.md` re-check. |
+| Packaging stating an open question as fact | Pass for the note (line 6): the three Shorts titles keep the question or the source; "set up to fail?" stays a question; the both-prophets and "he lied" claims are barred. New risk: the Verdict card's "NOT MET, WEIGHS AGAINST HIM" (270) and the closing "whose task ... was to hold them back" (274) would state an interpretation as fact if lifted; compliance C13 amends Condition 5. |
+| Animal harm shown | **None.** V 12, 46, 60: cattle alive and grazing, small or mid-frame, no figures; V 94: text card and distant smoke, no animals; V 108: empty beach, no hides or meat; V 126: bare hook. Content note now adds "never herded by figures", "no fish or bird caught", and the sound rules. |
+
+### Fidelity of changed and new lines
+
+| Line(s) | Claim | Verdict | Approx. Greek lines (from memory) |
+|---|---|---|---|
+| 34 | This case comes from the end of Book Twelve, and all of it reaches us in his voice | True of Book XII; too broad for "this case" now that the qualifier after it is cut (D11) | IX ~1 to 38; XII |
+| 54 | Both warnings: unharmed, home after hardship; harmed, ruin; you, if you escape, late and alone | Correct | XI ~110 to 115; XII ~137 to 141 |
+| 56 | The prophet adds a condition: home possible if he is willing to hold back his own spirit and his companions'; Circe's version lacks it | Correct, hedged. Note: "home is still possible" is right; the prophet's verb is plural (*hikoisthe*, "you [all] may reach home"), which matters at 260 (D10) | XI ~104 to 105; XII ~137 to 141 |
+| 62 | Hears lowing and bleating; remembers the words of the prophet and of Circe | Correct | XII ~264 to 268 |
+| 64 | He will tell them the prophecies of Teiresias and of Circe; Circe told him again and again to avoid the island; worst disaster there; row past | Correct | XII ~271 to 276 |
+| 66 | Eurylochus: hard, made of iron; worn out with toil and want of sleep; night winds; eat by the ship, sail at dawn | Correct, compressed | XII ~277 to 293 |
+| 76 | "you are all forcing me" | Correct (D3) | XII ~297 |
+| 112 | When Zeus brings the seventh day, the wind drops | Correct (D4) | XII ~399 to 400 |
+| 118 | On keel and mast, carried back to the strait; clings to the fig tree above Charybdis until the timbers come up; Zeus kept Scylla from seeing him | Correct, compressed (the south wind and Charybdis swallowing the timbers are implied, not stated; harmless) | XII ~420 to 446 |
+| 122 | Nine days adrift; tenth night; Ogygia; Calypso took him in and cared for him; told yesterday | Correct | XII ~447 to 453 |
+| 134 | Neither tells him not to land; Circe: you will come to Thrinacia; the prophet's "when" clause and condition in one sentence | Correct. Audio note: with the names cut, "neither" follows a card that quotes Circe only (D10, optional) | XI ~104 to 107; XII ~127 |
+| 136, 138, 140 | Circe's charge to shun the island, to crew and hosts; both named, charge Circe's alone; two readings, second likelier (labeled) | Correct (D2) | XII ~266 to 275; ~127 to 141 |
+| 182 | Second source; the text never says how Calypso knew | Correct (D6) | V ~129 to 134 |
+| 209 | "the prophet had told him to hold back his companions" | A condition ("if you are willing") restated as an instruction (D10) | XI ~104 to 105 |
+| 218, 258 | The day Zeus brought; the poem names no one for the month of wind | Correct (D4) | XII ~325 to 326, ~399 to 400 |
+| 260 | "the prophet had made his homecoming turn on holding back his companions" | Imprecise: the homecoming that turns on the condition is plural, theirs together; his own return is foretold either way (as 54 says) (D10). The weighing that follows is labeled and fair | XI ~104 to 115 |
+| 264 | "the prophet had made it his task to hold back his companions" | Interpretive gloss stated as the prophet's (D10); also repeats 260 inside the same section (D13) | XI ~104 to 105 |
+| 268, 270, 262 | Open items: "Two things" (refusal to eat; the sleep) | Undercounts: 262 and card 270 also leave open whether the sentence fits (D12) | n/a |
+| 274 | "the one man whose task, by the prophet's words, was to hold them back was asleep, because, he says, the gods poured sleep over him" | "by the prophet's words" attributes "task" to the prophet (D10); the sleep clause is correct (D5) | XI ~104 to 105; XII ~338 |
+| 282 | "the question this case left open: where was the captain, and what had he told his men?" | This case answers both by his account (asleep inland, 86; told them the rule, swore them, repeated it, 76 to 80, 142); its open items are at 268 (D12) | n/a |
+
+### Cross-episode consistency (v0.2)
+
+| Item | Case 06 v0.2 | Earlier episodes | Result |
+|---|---|---|---|
+| Ledger | V 32, V 276: "plus Elpenor at Aiaia (named), plus six at the strait (unnamed)"; new entries for the wreck and the survivor | S01E05 v0.3 30, 294; Showrunner decision recorded in Writer note 296 | Consistent |
+| Crew estimate | "something under forty" [E], about thirty-eight | S01E02 ("about forty-five" [E]); S01E05 38 ("a little over forty" [E]) | Consistent |
+| What the prophets said | Teiresias: conditions, plus hold back his own spirit and his companions'; Circe: conditions, then (in his telling) the charge to shun the island | S01E04 40, 238 (Teiresias named, prophecy not given); S01E05 78 ("its cattle, not to be touched"), 217 ("The prophet ... spoke of the cattle of the Sun"), 300 ("A prophet and a goddess have warned Odysseus not to touch the cattle") | Consistent; nothing earlier attributes "avoid the island" to Teiresias |
+| Companions at the pit | "as far as the poem tells us, he alone had heard the warnings from the prophet and the goddess themselves" (209) | S01E04 106 (Perimedes and Eurylochus hold the animals), 114 (he tells his men to burn the offering) | Consistent as hedged (the poem does not say the men heard Teiresias) |
+| Case 02 sleep | 168, 260 | S01E02 64, 86, 249 | Consistent |
+| *Atasthalia* | Twist 238, card 240 | S01E03 246 to 252 | Consistent; Case 03 promise paid off |
+| Zeus's Book One complaint | 246, "as we noted in Case 04" | S01E04 210 | Consistent |
+| Proem | Twist, Suspect three | S01E01 318; S01E03 250 | Consistent |
+| Case 05 teaser and reading | 64 ("as Case 05 promised"); 140 ("he passed on less ... Here, in our reading, he passed on more") | S01E05 v0.3 300 to 302; Exhibit two | Consistent |
+| Narrator frame | 22, 34, 266 | S01E01 to S01E05 | Consistent |
+| Case 07 teaser | 282 to 286 | SEASON-1 row 07 | Consistent with the slate; wording of 282 see D12 |
+| Pronunciations | LAMPETIE, TEIRESIAS, HERMES, ATASTHALIA still marked [E] | `styles/true-crime/VOICE.md` lists THRINACIA (line 33) and the others named in v0.1, not these four | Voice agent item still open |
+| SEASON-1 row 06 | Packaging note marks hook and Shorts-bank entries 1 and 3 superseded | `SEASON-1.md` lines 16 and 40 unchanged | Showrunner item still open |
+
+### New defects (v0.2)
+
+- **D10 (S3), lines 209, 260, 264, 274 (optional: 134).** Quotes: "and the prophet had told him to hold back his companions. [XI]" (209); "But the prophet had made his homecoming turn on holding back his companions. [XI]" (260); "the prophet had made it his task to hold back his companions, [XI]" (264); "the one man whose task, by the prophet's words, was to hold them back" (274). **Finding:** Teiresias gives a condition, "if you are willing to hold back your own spirit and your companions'" (*ai k' etheleis*, XI ~104 to 105, from memory), and the script's own Exhibit one rests on the point that the prophecies are conditions, not orders (134, "It is a condition, not a ban"). Three later lines restate the condition as an order (209) or an assigned "task" (264), and 274 attributes "task" to "the prophet's words". 260 says the prophet made **his** homecoming turn on it; the verb in the condition is plural (*hikoisthe*, "you [all] may still reach home"; Murray, as recalled, "ye might still reach home ... if thou wilt curb"), and the prophet foretells that Odysseus himself gets home either way, late and alone (XI ~113 to 115), as line 54 says. Judgment: S3, not S2. The substance (the condition rests on Odysseus, and it was not met) is accurate and the Verdict's weighing is labeled and fair; a typical viewer would not notice. But the episode's last spoken line puts an interpretive word in the prophet's mouth, and 260 contradicts 54 on a close listen. Partly from wording the v0.1 review proposed. **Fix (net about -15 words):** 209: "and the prophet had made their homecoming turn on whether he would hold back his companions. [XI]" 260: "But the prophet had made their homecoming together turn on whether he would hold back his companions. [XI]" 264: cut "the prophet had made it his task to hold back his companions, [XI] and" (260 already weighs it): "Fourth, and against Odysseus: he says he knew a god was planning harm, and still went off alone. [XII]" 274: "And the man on whom the prophet's condition rested was asleep, because, he says, the gods poured sleep over him. [XI, XII]" Optional, 134: restore "neither Circe nor the prophet tells him not to land", since in audio "neither" follows a card that quotes Circe only. Beat map beat 4: note the plural verb, from memory, to verify.
+- **D11 (S3), lines 34 and 226.** Quotes: "This case comes from the end of Book Twelve, and all of it reaches us in his voice. [IX, XII]" (34); "Everything so far has come through Odysseus. Now a witness who is not him" (226). **Finding:** v0.1 followed 34 with "This case also has a witness who is not Odysseus. We will meet that witness in the Twist." The D7 cut removed it, so the Scene now says all of the case reaches us in his voice. The case also rests on the proem (Book I) and on Calypso in Book V, and Exhibit four (182) has already said "One piece of this record does stand outside Odysseus's telling", before the Twist says "Everything so far has come through Odysseus". The Verdict caution (266) has it right: "Almost all of this". 226 was in v0.1 and not flagged then; the cut makes the pair stand out. **Fix (+2 words):** 34: "and almost all of it reaches us in his voice." 226: "Almost everything so far has come through Odysseus."
+- **D12 (S3), lines 268 and 282 (with 262 and card 270).** Quotes: "What remains open? Two things. Did any man refuse to eat? ... And did the gods send the sleep?" (268); "And for each one, the question this case left open: where was the captain, and what had he told his men?" (282). **Finding:** (a) the Verdict leaves three things open, not two: 262 ("Whether death for every man aboard fits a crime of hungry men, the text does not say") and the card (270, "whether it fits: CASE OPEN") add a third; card 270 also omits the refusal-to-eat item. (b) The teaser, new in v0.2, calls "where was the captain, and what had he told his men?" the question this case left open, but this case answers both by his account (asleep inland, 86; the rule told, sworn and repeated, 76 to 80, 142). It is the question this case kept asking. **Fix (about 0 words net):** 268: "What remains open? Three things. Did any man refuse to eat? The text never says. Did the gods send the sleep? Only Odysseus tells us so. And does death for every man fit the crime? The text does not say." and cut the last sentence of 262. Card 270: add "Did any man refuse to eat: CASE OPEN". 282: "the question this case kept asking".
+- **D13 (S3), whole script; footer line 291.** **Finding:** see "Word count and runtime". Inside the 18 to 25 min range and under the word ceiling, but the Verdict is about 1.2 min over its target and the Evidence about 0.8 min (about 1.6 min with W1 to W3 at the cap), and the cap case leaves about 75 words under 3,600. The Verdict states the prophet's condition three times (260, 264, 274) and the night-wind point appears three times across the script (156, 195, 264). **Fix (recommended before lock, about 100 words; not required for G1):** Verdict: the D10 changes at 264 and 274 (about -15); 256, cut "They were warned, they swore, and after the omens they kept feasting for six days. [XII]" (it repeats Suspect two's assessment, 204; about -16); 260, cut "It is the second disaster in this series to happen while he slept, and both times, the account is his. [X, XII]" (Exhibit three, 168, already pays off Case 02; about -21). Evidence: cut 156 (about -29; Suspect one's defense, 195, and the third counter-evidence point, 264, keep it), or the compensation-and-temple sentences of 180 (about -20). With the D10 to D12 fixes this is about 80 to 100 words net and brings the Verdict to about 2.8 min and the Evidence to about 4.6 min (4.5 with the 180 option) before cards. Keep the frame caution (266), Exhibit one's two readings (136 to 140) and the counterweight at 142. Update the footer.
+
+### G1 score (20)
+
+| Criterion | Points | Reason |
+|---|---|---|
+| Hook | 4 / 4 | Unchanged: crime by word 11, open question complete by word 35 (about 14.0 s). |
+| Fidelity | 3 / 4 | D1 and D2 fixed with the poem's own words, hedged and labeled; D3 to D6 fixed correctly; nothing in v0.2 credits "avoid the island" to Teiresias or omits his condition; no invented time, motive, number or witness; the hearsay chain stated. Lost a point for: the prophet's condition restated as an order or task and as "his homecoming" (D10); an absolute widened by a cut (D11); open items miscounted and misnamed (D12); line ranges still unverified (D8). |
+| Style | 4 / 4 | Full case-file structure; three quotation cards in The Evidence, one in the Twist; honesty card (138) and chain-of-witnesses card (176); four complete suspects; verdict labeled in words and on two cards, with counter-evidence, a witness caution and open items; one Greek term (*atasthalia*); persona, plural POV, dry humor (180); the sacrifice in one sentence, never shown; no em dashes. The arrival and first warning now close the Scene as prose: acceptable, and it fixed the Timeline. |
+| Originality | 4 / 4 | Judgment, from memory: all narration original; new wording original or literal renderings shared with Butler or Murray. Assumes W1 to W4 filled verbatim (D9). |
+| Length and flow | 3 / 4 | 22.4 min (23.5 at the cap): inside range and under the ceiling; D7's rebalance worked; clear act turns; teaser about 25 s; labeled verdict and a hook to Case 07. Lost a point: Verdict about 1.2 min and Evidence about 0.8 min (1.6 with cards) over target, about 75 words of headroom, and the condition repeated three times in the Verdict (D13). |
+| **Total** | **18 / 20** | Pass bar (at least 16/20 and zero open S1/S2): **met**. |
+
+### Style bible Section 13 checks (v0.2)
+
+| Check | Result |
+|---|---|
+| Hook within 15 s | **Pass** (about 14.0 s) |
+| At least one "What the text says / What it doesn't" card | **Pass** (138, now correct on both prophets) |
+| On-screen quotations verbatim Butler or Murray, cited | **Pending** (D9); W3 routed to Murray 1919, W4 to Butler; no Teiresias card |
+| No face close-ups requiring lip-sync | **Pass at script level** |
+| Verdict labeled as interpretation | **Pass** (250, 252, 260, 270) |
+
+### Fix requests (v0.3 or pre-lock edit)
+
+1. Writer: D10 (four short rewordings; optional 134), D11 (two words), D12 (268, 270, 282), D13 (trim about 100 words from the Verdict and Evidence; update footer). None blocks G1. Also correct the header's "verbatim verbatim fill" (line 3, not narration).
+2. Showrunner (carried over, still open): mark `SEASON-1.md` row 06 hook (line 16) and Shorts-bank entries 1 and 3 (line 40) superseded.
+3. Voice agent (carried over, still open): add LAMPETIE, TEIRESIAS, HERMES and ATASTHALIA to `styles/true-crime/VOICE.md`.
+4. Researcher: D8 (verify all ranges, including XI ~104 to 105 and the plural *hikoisthe*, XII ~268, ~273 to 275, ~297, ~313, ~399 to 400; tidy the stale beat-map references listed under D8) and D9 (W1 to W4 verbatim; Murray for W3; glosses; no dashes).
+
+**Re-score verdict: G1 PASS, 18/20, zero open S1/S2.** D1 is fixed: Teiresias's condition is in the Scene, Exhibit one, the honesty card, Suspect three and the Verdict, where it is weighed as a condition unmet, labeled, with the sleep left open. D2 is fixed: "avoid the island" is credited to Circe alone, to crew and hosts, with both readings stated. Nothing in v0.2 misstates what either prophet said on the points that blocked v0.1; four new S3s (D10 to D13) tidy how the condition is paraphrased, two absolutes, the open items and the length. No cut is required by the style bible; a trim of about 100 words is recommended before lock. Script may proceed to storyboard. Not lockable until D8 and D9 are closed and compliance Condition 1 is met.
