@@ -105,3 +105,68 @@ Section 9 allows killing "narrated; aftermath implied" and cannibalism "stated p
 - C7: the slate's row 07 hook and twist are internal working lines, not packaging, but Packaging should not lift them; the twist is exactly the claim this case puts on trial.
 
 **Verdict: PASS WITH CONDITIONS.** No High flags; Medium C1 and C2 escalated. The *Iliad* line is outside scope as written and is cut by default unless the Owner approves it in writing before lock. Script may proceed to v0.2 and storyboard; it may not lock until Conditions 1 and 2 are met.
+
+## Re-check of v0.2 (2026-12-10)
+
+**Item reviewed:** `episodes/s01e07/script.md` v0.2 and `beat-map.md` v0.2 (commit f38bc15), against v0.1 by word diff. No shot prompts, voice list, music records or packaging exist yet.
+**Reviewer:** Compliance Reviewer (independent instance; did not write the script, the beat map, or the v0.1 review above). Date: 2026-12-10.
+**Checked against:** the same sources as the v0.1 review: Governance Sections 2, 5, 7 and 11; `sops/BANNED-NAMES.md` (with the Section 2 clarification pending Owner approval); `sops/BANNED-NAMES-PROPOSED.md` (P1 to P3, not in force); `sops/QC-RUBRIC.md` G2; style bible Sections 3, 8, 9, 10, 12; `styles/true-crime/SEASON-1.md` (lines 17, 28, 41); Cases 01 to 06 compliance conditions. Not legal advice; phrase checks against modern translations and retellings are from the reviewer's memory.
+
+### Verdict: **PASS WITH CONDITIONS**
+
+No High flags. C2 is **resolved** by the cut (Condition 2(a) met by default). C1 stays Medium and escalated (witness statements unfilled; dash rule P2 pending). One new Low flag (C13). Script may proceed to storyboard; it may not lock until Condition 1 is met. G1 is scored separately: PASS, 18/20, zero open S1/S2 (`qc.md`, "Re-score of v0.2").
+
+### Flag status
+
+| ID | Grade | Status in v0.2 | Notes |
+|---|---|---|---|
+| C1 | Medium | **Open (pending)** | `{{W1}}` to `{{W4}}` still unfilled; V notes 114, 120, 126 and 212 carry the full rules (verbatim Butler 1900 or Murray 1919 original edition, 40 words, glosses outside the quote, no dash or trim at the dash, never edited toward the narration, W3 paraphrase fallback, W4 a re-show of Case 06's card). Beat map rules (line 110) match. P2 still awaits the Owner. |
+| C2 | Medium | **Resolved (cut)** | The *Iliad* sentence is gone from the Scene; no narration line, card or V note mentions the *Iliad*. The format line no longer carries `[Iliad II]`. Packaging note: "'Iliad' appears nowhere in packaging"; sources line: "no *Iliad* entry". Beat map header, cross-reference row (70) and Writer-unsure 7 record the cut and the Owner-approval route. QC D8 needs no change. The Owner's options in the v0.1 escalation remain open (do nothing, recommended; approve one sentence in writing under C2's limits; or a governance proposal on Homeric cross-references before Cases 09 and 12). |
+| C3 | Low | Compliant | New narration adds no violence detail: the flight and "the king raises a cry through the city" (76); Eurylochus "went down with the last crew" (138); "lost at the strait or in the wreck" (140); the curse's "lose all his companions" (158). Each is one plain clause. Content note now says "at most faint smoke far off, never flames over a town" and keeps "giant figure" in the negative prompt (also in V note 78). |
+| C4 | Low | Compliant | The captives stay one clause (58), never shown, and the packaging note bars them from every title, thumbnail, description, tag and Short. |
+| C5 | Low | Compliant (Condition 2(b) met for v0.2) | Judgment, from memory: all v0.2 rewrites are original or literal renderings of short Greek phrases: "climbs a rocky lookout, sees smoke inland", "raises a cry through the city" (Case 02's own wording; the literal sense of the Greek), "the sea god heard", "went down with the last crew", "the strait or the wreck", "mostly right about where the choices were made, and silent about whose". No phrase recognized as distinctive to Wilson, Fagles, Fitzgerald, Lattimore, Lombardo, Rieu, Green or Mendelsohn; no Pound wording (P3). Any v0.3 rewrites (QC D11 to D15) fall under the same check. |
+| C6 | Low | Compliant | "Something like six hundred" stays in narration only, labeled [E] with its arithmetic (48, 14, 136, 246). The packaging note bars "600", "six hundred", "500", "hundreds of men" and "86 dead" as the whole toll from all packaging even labeled, and bars the musical's song or saga titles, countdown framing, the modernist novel's title and episode titles, and the Latin name form. Section labels still avoid the novel's episode titles. Two protective 2026-film references remain in the notes (content note line 5, packaging note line 6), with the instruction never to copy them into prompts. |
+| C7 | Low | **Writer parts met; Showrunner part open** | (a) Short 2 instruction rewritten to the v0.2 result: question alone, or both halves labeled "our reading", never "proved" or "disproved", the scouting never cut loose from "follow is not cause". (b) Short 3 replaced: "Named by the poem. Where did they die?", with Eurylochus placed with the last crew by the poem's account and Polites and Perimedes never placed at either loss. (c) Short 1 stands on Book IX alone, with "no crew size" said on screen and no figure. (d) Verdict and test-card bar extended ("MOSTLY RIGHT", "PARTLY", "NO KNOWN CHOICE", "A CAPTAIN'S SHARE", "KILLED NONE", "A CITY DEFENDING ITSELF", "ON TRIAL"). (e) The slate card is never clipped without its stamp and the test. (f) **Still open:** `SEASON-1.md` row 07 (line 17, hook "Hundreds of men sailed from Troy with Odysseus" and the twist stated as a finding) and Shorts-bank line 41 ("Hundreds left. One returned.", "Most deaths started on land") are not yet marked superseded. Showrunner, citing C7. |
+| C8 | Low | Compliant | Generic case-file vocabulary; no signature device of any real show or host. |
+| C9 | Low | Compliant | Gods as characters with motives; none as a figure; Poseidon's "heard" kept to his telling with "the text never says" on any hand in the losses. |
+| C10 | Low | Compliant | Calypso as place and question only; Case 08's question untouched. |
+| C11 | Low | Open (carried) | Day 6 brand check (Condition 6). |
+| C12 | Low | Open (carried) | Not made for kids (Condition 7). |
+| **C13** | **Low (new)** | **Open** | Lines 226 and Verdict card 242: "the silences and the sleeps are his"; "A CAPTAIN'S SHARE (... the sleeps)". Case 06's packaging rule keeps "by his account" with the sleep, and Case 06 left the Thrinacia sleep CASE OPEN. Inside the script this is a G1 matter (QC D13, S3); for packaging, any Short, description or chapter that mentions the captain's sleeps keeps "by his account" and never says or implies he was negligent or that the sleeps were his fault. The verdict-card bar already keeps "A CAPTAIN'S SHARE" out of packaging. **Action:** Writer applies QC D13; Packaging follows Case 06's sleep rule (added to Condition 5). |
+
+### Banned-names scan (v0.2, case-insensitive; script / beat map)
+
+"Odysseus" 54 / 24 (the poem's hero; never next to "film", "movie", "trailer", "cast", a studio, director or game title); "Odyssey" 4 / 2 (the poem); "Homer" 2 / 0 (sources line); "2026" 3 / 1 (header dates, false positives; two protective film references in the notes, C6); "film" 4 / 0 (the same protective uses and the sound instruction); "musical" 2 / 0 and "novel" 2 / 0 (protective, unnamed); "Ulysses" 1 / 1 and "Jove" 3 / 3 and "Hyperion" 1 / 0 (gloss instructions only); "Circe" 14 / 11 and "Calypso" 9 / 6 (the poem's characters, Homer context; P1 not triggered); "Iliad" 17 / 2, all in the status line, packaging bar, sources line, Writer notes, changes table and beat map rules recording the cut, none in narration, cards or V notes (C2); "Oxen" 0 / 1 (beat 7, "the time for unyoking oxen", a false positive); "600" and "six hundred" (packaging bar, footer word counts, the [E] note and narration estimate at 48; C6). No inspiration property, modern adaptation title, modern translator, real person, "in the style of" or "voice like" anywhere. No "Pound", "Canto", "Epic", "Joyce", "Nolan", "Percy", "Assassin", "Fagles", "Wilson", "Lattimore", "Lombardo", "Fitzgerald", "Rieu", "Green", "Mendelsohn", "Serial", "Dateline".
+
+**Dashes.** No em dashes (U+2014) or en dashes (U+2013); both files are pure ASCII (byte scan). Quotation cards still open (C1, P2).
+
+### Section 7 rule-by-rule (script stage, v0.2)
+
+| Rule | Status |
+|---|---|
+| Gov 2 Scope (source texts) | **Pass** (the *Iliad* line is cut; C2 resolved) |
+| 7.1 Source text | Pending (W1 to W4, C1) |
+| 7.2 Style as loose inspiration | Pass (C8) |
+| 7.3 Every line original | Pass (judgment; C5, v0.2 rewrites included) |
+| 7.4 No real-person likeness or voice | Pass at script stage; re-check voice list and character sheets |
+| 7.5 No property names in packaging | Not yet applicable; Condition 5 (C6, C7, C13) |
+| 7.6 Music | Not yet applicable; Condition 4 (note wording updated: no animal sound under the cattle lines, no horror stinger) |
+| 7.7 Disclosure | Not yet applicable (Condition 8; sources line now without *Iliad*) |
+| 7.8 Not made for kids | Condition 7 |
+| 7.9 Compliance gate logged | This file |
+
+### Conditions: status
+
+1. **Witness statements:** open. Unchanged; blocks lock.
+2. **The *Iliad* line and v0.2 wording:** (a) **met** (cut; returns only with the Owner's written approval under C2's limits). (b) **met for v0.2** (C5); re-check any v0.3 rewrites (QC D11 to D15).
+3. **Visuals:** open (applies at storyboard). The content note and V notes now carry 3(b) and 3(d) wording and the full negative-prompt list.
+4. **Music and audio:** open (applies at music). Note wording updated.
+5. **Packaging:** Writer parts met in the packaging note (C4, C6, C7(a) to (e)); **add C13** (the sleeps "by his account", never as his fault). Showrunner part open: mark SEASON-1 row 07's hook, twist wording and Shorts-bank entries 1 and 3 superseded (C7(f)).
+6. to 9. Open, unchanged (brand check; not made for kids; disclosure and sources line, now with no *Iliad* entry; re-run G2 on voice list, music records, shot prompts, title, thumbnail, description and tags).
+
+### Escalations to the Owner
+
+- C1 (Medium): unchanged; clears when Condition 1 is met; P2 still awaits a decision.
+- C2: no longer blocking. The line is cut. The Owner may still choose option (b) or (c) from the v0.1 escalation; no action needed if not.
+
+**Verdict: PASS WITH CONDITIONS.** No High flags. The *Iliad* cross-reference is cut with every trace in narration and packaging, so the Governance Section 2 scope issue is closed (Condition 2 met). The v0.2 rewrites are original, the content limits hold, and the packaging note now carries every C4, C6 and C7 bar the Writer controls. Open before lock: Condition 1 (W1 to W4). Open before publish: Conditions 3 to 9, including the Showrunner's SEASON-1 row 07 marking and new Low flag C13 (QC D13).
